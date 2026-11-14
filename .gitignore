@@ -13,6 +13,8 @@ __pycache__/
 # Build output
 _site/
 dist/
+# Regenerated Atlas intermediate from text.txt
+/data/
 
 # Large source dumps (optional local only; site uses books/*/data)
 raw_extract/

@@ -77,6 +77,8 @@ pdftotext -layout "pdfs/_OceanofPDF.com_Things_Hidden_Since_the_Foundation_of_th
 # …or re-extract all as needed
 
 # 2) Structure chapters + catalog
+# Atlas Shrugged's local intermediate is regenerated from text.txt and ignored.
+python3 scripts/build_book.py
 python3 scripts/build_library.py
 
 # 3) Regenerate chapter plates for PDF-imported books

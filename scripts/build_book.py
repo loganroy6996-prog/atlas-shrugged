@@ -233,8 +233,6 @@ def main() -> None:
     chapters_dir = data / "chapters"
     chapters_dir.mkdir(parents=True, exist_ok=True)
 
-    (data / "book.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-
     toc = {
         "title": out["title"],
         "author": out["author"],

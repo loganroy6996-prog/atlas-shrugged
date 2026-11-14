@@ -846,6 +846,7 @@ def book_html(meta: dict) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" sizes="any" />
   <meta name="description" content="{title} by {author} - a clean literary reading experience." />
   <title>{title} - {author}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
