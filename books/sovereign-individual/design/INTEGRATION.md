@@ -9,7 +9,7 @@ Cohorts: A-rupture (p1c1–p1c4) · B-dissolution (p1c5–p1c8) · C-reckoning (
 |---|--------|------|------|-------|
 | 1 | `design/cohort-a.json` (A-rupture) | `design/chapters.json` p1c1–p1c4 | 2026-10-15 | src/class/motif/caption per contract §4 |
 | 2 | `design/cohort-c.json` (C-reckoning) | `design/chapters.json` p1c9–p1c11 | 2026-10-15 | + p1c7 knot-mesh (pre-existing plate) |
-| 3 | `design/prototype-shell.css` | `theme.css` §§1–3,5,11–12 | 2026-10-15 | SPECIE shell: tokens, cover, opener grid, TOC, assay |
+| 3 | Prototype shell study (source removed after merge) | `theme.css` §§1–3,5,11–12 | 2026-10-15 | SPECIE shell: tokens, cover, opener grid, TOC, assay |
 | 4 | `design/cohort-a.css` | `theme.css` §§4,6–8,10–12 | 2026-10-15 | ink leads, heads, epigraphs, A-specials, end-marks, TOC strikes, turners |
 | 5 | `design/cohort-a.classifier.js` | `sovereign.js` | 2026-10-15 | extended: B/C attribution stoplists, C epigraphs/appendix/tail, p1c9 transitions |
 | 6 | `design/cohort-c.json` reading specs | `theme.css` §9, `sovereign.js` | 2026-10-15 | transitions, trade card, assay table, hour ticks, seal findings, archive tail |

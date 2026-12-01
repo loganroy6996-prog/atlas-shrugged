@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "The New World Order"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Hinge: Theodore Roosevelt or Woodrow Wilson"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "From Universality to Equilibrium: Richelieu, William of Orange, and Pitt"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "The Concert of Europe: Great Britain, Austria, and Russia"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Two Revolutionaries: Napoleon III and Bismarck"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Realpolitik Turns on Itself"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "A Political Doomsday Machine: European Diplomacy Before the First World War"
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "Into the Vortex: The Military Doomsday Machine"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "The New Face of Diplomacy: Wilson and the Treaty of Versailles"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Dilemmas of the Victors"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Stresemann and the Re-emergence of the Vanquished"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "The End of Illusion: Hitler and the Destruction of Versailles"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Stalin’s Bazaar"
+    },
+    "p1c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c14",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Nazi-Soviet Pact"
+    },
+    "p1c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c15",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "America Re-enters the Arena: Franklin Delano Roosevelt"
+    },
+    "p1c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c16",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "Three Approaches to Peace: Roosevelt, Stalin, and Churchill in World War II"
+    },
+    "p1c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c17",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "The Beginning of the Cold War"
+    },
+    "p1c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c18",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Success and the Pain of Containment"
+    },
+    "p1c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c19",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "The Dilemma of Containment: The Korean War"
+    },
+    "p1c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c20",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "Negotiating with the Communists: Adenauer, Churchill, and Eisenhower"
+    },
+    "p1c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c21",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Leapfrogging Containment: The Suez Crisis"
+    },
+    "p1c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c22",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Hungary: Upheaval in the Empire"
+    },
+    "p1c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c23",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Khrushchev’s Ultimatum: The Berlin Crisis 1958–63"
+    },
+    "p1c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c24",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "Concepts of Western Unity: Macmillan, de Gaulle, Eisenhower, and Kennedy"
+    },
+    "p1c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c25",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Vietnam: Entry into the Morass; Truman and Eisenhower"
+    },
+    "p1c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c26",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Vietnam: On the Road to Despair; Kennedy and Johnson"
+    },
+    "p1c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c27",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vietnam: The Extrication; Nixon"
+    },
+    "p1c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c28",
+      "class": "plate",
+      "motif": "ship",
+      "caption": "Foreign Policy as Geopolitics: Nixon’s Triangular Diplomacy"
+    },
+    "p1c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c29",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Detente and Its Discontents"
+    },
+    "p1c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c30",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The End of the Cold War: Reagan and Gorbachev"
+    },
+    "p1c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c31",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "The New World Order Reconsidered"
+    }
+  }
+}

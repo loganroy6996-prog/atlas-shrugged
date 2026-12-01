@@ -777,6 +777,9 @@ ART_SLOT_BOOKS = {
     "dubliners", "portrait-of-the-artist", "ulysses", "rubicon", "spqr", "napoleon",
     "the-power-broker", "the-path-to-power", "means-of-ascent", "master-of-the-senate",
     "the-passage-of-power", "the-definitive-fdr", "things-hidden",
+    "zero-to-one", "being-nixon", "bismarck", "deng-xiaoping", "diplomacy", "kissinger",
+    "kissinger-the-negotiator", "nuclear-folly", "richard-nixon", "the-man-who-ran-washington",
+    "thirteen-days", "high-output-management", "the-brothers-karamazov", "black-swan", "antifragile",
 }
 
 ART_SLOT_THEME = """

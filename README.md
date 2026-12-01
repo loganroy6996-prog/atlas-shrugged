@@ -32,6 +32,21 @@ A multi-volume reading site: cleaned text, chapter navigation, and a distinct vi
 | The Passage of Power | Robert A. Caro |
 | The Definitive FDR | James MacGregor Burns |
 | Things Hidden Since the Foundation of the World | René Girard |
+| Zero to One: Notes on Startups, or How to Build the Future | Peter Thiel and Blake Masters |
+| Being Nixon: A Man Divided | Evan Thomas |
+| Bismarck: A Life | Jonathan Steinberg |
+| Deng Xiaoping and the Transformation of China | Ezra F. Vogel |
+| Diplomacy | Henry Kissinger |
+| Kissinger: A Biography | Walter Isaacson |
+| Kissinger the Negotiator: Lessons from Dealmaking at the Highest Level | James K. Sebenius, R. Nicholas Burns, and Robert H. Mnookin |
+| Nuclear Folly: A History of the Cuban Missile Crisis | Serhii Plokhy |
+| Richard Nixon: The Life | John A. Farrell |
+| The Man Who Ran Washington: The Life and Times of James A. Baker III | Peter Baker and Susan Glasser |
+| Thirteen Days: A Memoir of the Cuban Missile Crisis | Robert F. Kennedy |
+| The Brothers Karamazov | Fyodor Dostoevsky |
+| The Black Swan: The Impact of the Highly Improbable | Nassim Nicholas Taleb |
+| Antifragile: Things That Gain from Disorder | Nassim Nicholas Taleb |
+| High Output Management | Andrew S. Grove |
 
 ## Run locally
 
@@ -49,6 +64,14 @@ python3 -m http.server 8080 --directory _site
 ```
 
 ## Rebuild book data from PDFs / EPUBs
+
+For the loose PDF and EPUB sources listed by the importer, run:
+
+```bash
+python3 scripts/import_root_books.py
+```
+
+This validates the source inventory and regenerates the imported books' cleaned text, covers, themes, chapter art, reader pages, and catalog entries.
 
 ```bash
 # 1) Extract sources (once)

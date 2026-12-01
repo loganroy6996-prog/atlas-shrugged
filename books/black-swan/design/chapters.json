@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "Prologue"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "THE APPRENTICESHIP OF AN EMPIRICAL SKEPTIC"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "YEVGENIA’S BLACK SWAN"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "THE SPECULATOR AND THE PROSTITUTE"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "ONE THOUSAND AND ONE DAYS, OR HOW NOT TO BE A SUCKER"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "CONFIRMATION SHMONFIRMATION!"
+    },
+    "p2c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c6",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "THE NARRATIVE FALLACY"
+    },
+    "p2c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c7",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "LIVING IN THE ANTECHAMBER OF HOPE"
+    },
+    "p2c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c8",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "GIACOMO CASANOVA’S UNFAILING LUCK: THE PROBLEM OF SILENT EVIDENCE"
+    },
+    "p2c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c9",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "THE LUDIC FALLACY, OR THE UNCERTAINTY OF THE NERD"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "THE SCANDAL OF PREDICTION"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "HOW TO LOOK FOR BIRD POOP"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "EPISTEMOCRACY, A DREAM"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "APPELLES THE PAINTER, OR WHAT DO YOU DO IF YOU CANNOT PREDICT?*"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "FROM MEDIOCRISTAN TO EXTREMISTAN, AND BACK"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "THE BELL CURVE, THAT GREAT INTELLECTUAL FRAUD*"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "THE AESTHETICS OF RANDOMNESS"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "LOCKE’S MADMEN, OR BELL CURVES IN THE WRONG PLACES*"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "THE UNCERTAINTY OF THE PHONY"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "HALF AND HALF, OR HOW TO GET EVEN WITH THE BLACK SWAN"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "bird",
+      "caption": "Yevgenia’S White Swans"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "feather",
+      "caption": "Glossary"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "cloud",
+      "caption": "Postscript: On Robustness and Fragility"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "Notes"
+    }
+  }
+}

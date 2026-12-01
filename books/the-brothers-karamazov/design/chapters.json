@@ -1,0 +1,698 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Introduction"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "From the Author"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Fyodor Pavlovich Karamazov"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The First Son Sent Packing"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Second Marriage, Second Children"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Third Son, Alyosha"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Elders"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "They Arrive at the Monastery"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The Old Buffoon"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Women of Faith"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Lady of Little Faith"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "So Be It! So Be It!"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Why Is Such a Man Alive!"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "A Seminarist-Careerist"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Scandal"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "In the Servants’ Quarters"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Stinking Lizaveta"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Confession of an Ardent Heart. In Verse"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Confession of an Ardent Heart. In Anecdotes"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Confession of an Ardent Heart. “Heels Up”"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Smerdyakov"
+    },
+    "p4c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c7",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Disputation"
+    },
+    "p4c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Over the Cognac"
+    },
+    "p4c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c9",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Sensualists"
+    },
+    "p4c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c10",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The Two Together"
+    },
+    "p4c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c11",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "One More Ruined Reputation"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Father Ferapont"
+    },
+    "p5c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c2",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "At His Father’s"
+    },
+    "p5c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c3",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "He Gets Involved with Schoolboys"
+    },
+    "p5c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c4",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "At the Khokhlakovs’"
+    },
+    "p5c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c5",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Strain in the Drawing Room"
+    },
+    "p5c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c6",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Strain in the Cottage"
+    },
+    "p5c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c7",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "And in the Fresh Air"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "A Betrothal"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Smerdyakov with a Guitar"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Brothers Get Acquainted :"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Rebellion"
+    },
+    "p6c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c5",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Grand Inquisitor"
+    },
+    "p6c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c6",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Rather Obscure One for the Moment"
+    },
+    "p6c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c7",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "“It’s Always Interesting to Talk with an Intelligent Man”"
+    },
+    "p7c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c1",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The Elder Zosima and His Visitors"
+    },
+    "p7c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c2",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "From the Life of the Hieromonk and Elder Zosima,"
+    },
+    "p7c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c3",
+      "class": "plate",
+      "motif": "door",
+      "caption": "From Talks and Homilies of the Elder Zosima"
+    },
+    "p8c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Odor of Corruption"
+    },
+    "p8c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "An Opportune Moment"
+    },
+    "p8c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "An Onion"
+    },
+    "p8c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Cana of Galilee"
+    },
+    "p9c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Kuzma Samsonov"
+    },
+    "p9c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Lyagavy"
+    },
+    "p9c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Gold Mines"
+    },
+    "p9c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "In the Dark"
+    },
+    "p9c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c5",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "A Sudden Decision"
+    },
+    "p9c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c6",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Here I Come!"
+    },
+    "p9c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c7",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Former and Indisputable One"
+    },
+    "p9c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Delirium"
+    },
+    "p10c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Start of the Official Perkhotin’s Career"
+    },
+    "p10c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The Alarm"
+    },
+    "p10c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Soul’s Journey through Torments. The First Torment"
+    },
+    "p10c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Second Torment"
+    },
+    "p10c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c5",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Third Torment"
+    },
+    "p10c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c6",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The Prosecutor Catches Mitya"
+    },
+    "p10c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c7",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Mitya’s Great Secret. Met with Hisses"
+    },
+    "p10c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Evidence of the Witnesses. The Wee One"
+    },
+    "p10c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c9",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Mitya Is Taken Away"
+    },
+    "p11c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c1",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Kolya Krasotkin"
+    },
+    "p11c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c2",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Kids"
+    },
+    "p11c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c3",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Schoolboy"
+    },
+    "p11c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c4",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Zhuchka"
+    },
+    "p11c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c5",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "At Ilyusha’s Bedside"
+    },
+    "p11c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c6",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Precocity"
+    },
+    "p11c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p11c7",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Ilyusha"
+    },
+    "p12c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "At Grushenka’s"
+    },
+    "p12c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "An Ailing Little Foot"
+    },
+    "p12c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "A Little Demon"
+    },
+    "p12c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Hymn and a Secret"
+    },
+    "p12c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c5",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Not You! Not You!"
+    },
+    "p12c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c6",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "The First Meeting with Smerdyakov"
+    },
+    "p12c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c7",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Second Visit to Smerdyakov"
+    },
+    "p12c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Third and Last Meeting with Smerdyakov"
+    },
+    "p12c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c9",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "The Devil. Ivan Fyodorovich’s Nightmare"
+    },
+    "p12c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p12c10",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "“He Said That!”"
+    },
+    "p13c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c1",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "The Fatal Day"
+    },
+    "p13c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c2",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Dangerous Witnesses"
+    },
+    "p13c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c3",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Medical Expertise and One Pound of Nuts"
+    },
+    "p13c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c4",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "Fortune Smiles on Mitya"
+    },
+    "p13c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c5",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "A Sudden Catastrophe"
+    },
+    "p13c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c6",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Prosecutor’s Speech. Characterizations"
+    },
+    "p13c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c7",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "A Historical Survey"
+    },
+    "p13c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c8",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "A Treatise on Smerdyakov"
+    },
+    "p13c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c9",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Psychology at Full Steam. The Galloping Troika. The Finale of the Prosecutor’s Speech"
+    },
+    "p13c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c10",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Defense Attorney’s Speech. A Stick with Two Ends"
+    },
+    "p13c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c11",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "There Was No Money. There Was No Robbery"
+    },
+    "p13c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c12",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "And There Was No Murder Either"
+    },
+    "p13c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c13",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "An Adulterer of Thought"
+    },
+    "p13c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p13c14",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Our Peasants Stood Up for Themselves"
+    },
+    "p14c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p14c1",
+      "class": "plate",
+      "motif": "moon",
+      "caption": "Plans to Save Mitya"
+    },
+    "p14c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p14c2",
+      "class": "plate",
+      "motif": "flame",
+      "caption": "For a Moment the Lie Became Truth"
+    },
+    "p14c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p14c3",
+      "class": "plate",
+      "motif": "cross",
+      "caption": "Ilyushechka’s Funeral. The Speech at the Stone"
+    }
+  }
+}

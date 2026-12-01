@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "Prologue: The Velvet Hammer"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "In the Magnolia City"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "The Warden’s Son"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "God Came Today"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "A Long Dark Night"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "Miracle Man"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Out of the Back Room"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "The Asterisk Club"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "Troika"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "Shit Detector"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Big Leagues"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "The Witches’ Brew"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "The Ratfuck"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "The Dark Side"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Morning in America"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "Fencing Master"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "Black Monday"
+    },
+    "p4c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c7",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "The Handler"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Jigsaw Puzzle"
+    },
+    "p5c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c2",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "Fly-Fishing with Shevy"
+    },
+    "p5c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c3",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "The Curtain Falls"
+    },
+    "p5c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c4",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "Winners and Losers"
+    },
+    "p5c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c5",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Desert Diplomacy"
+    },
+    "p5c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c6",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "Eyes of a Killer"
+    },
+    "p5c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c7",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "In the Souk"
+    },
+    "p5c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c8",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "A Call to Action"
+    },
+    "p5c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c9",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "The Cruelest Turn"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "The Virus"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "capitol",
+      "caption": "Scorched Earth"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "phone",
+      "caption": "Grave and Deteriorating"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "ledger",
+      "caption": "Epilogue: Three Funerals and an Election"
+    }
+  }
+}

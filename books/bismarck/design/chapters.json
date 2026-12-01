@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "crown",
+      "caption": "Preface"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Introduction: Bismarck’s ‘Sovereign Self’"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "Bismarck: Born Prussian and What That Meant"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "sword",
+      "caption": "Bismarck: The ‘Mad Junker’"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "crown",
+      "caption": "Bismarck Represents Himself, 1847–1851"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Bismarck as Diplomat, 1851–1862"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "Power"
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "sword",
+      "caption": "‘I have beaten them all! All!’"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "crown",
+      "caption": "The Unification of Germany, 1866–1870"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Decline Begins: Liberals and Catholics"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "seal",
+      "caption": "‘The Guest House of the Dead Jew’"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "sword",
+      "caption": "Three Kaisers and Bismarck’s Fall from Power"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "crown",
+      "caption": "Conclusion: Bismarck’s Legacy: Blood and Irony"
+    }
+  }
+}

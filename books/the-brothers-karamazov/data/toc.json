@@ -1,0 +1,805 @@
+{
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoevsky",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "P",
+      "name": "Introduction",
+      "subtitle": "Introduction",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Introduction",
+          "roman": "Introduction",
+          "title": "Introduction",
+          "word_count": 6692
+        },
+        {
+          "id": "p1c2",
+          "number_label": "From the Author",
+          "roman": "From the Author",
+          "title": "From the Author",
+          "word_count": 779
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "roman": "I",
+      "name": "Part I · Book I: A Nice Little Family",
+      "subtitle": "A Nice Little Family",
+      "chapters": [
+        {
+          "id": "p2c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "Fyodor Pavlovich Karamazov",
+          "word_count": 1341
+        },
+        {
+          "id": "p2c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "The First Son Sent Packing",
+          "word_count": 1349
+        },
+        {
+          "id": "p2c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "Second Marriage, Second Children",
+          "word_count": 2854
+        },
+        {
+          "id": "p2c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "The Third Son, Alyosha",
+          "word_count": 3761
+        },
+        {
+          "id": "p2c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "Elders",
+          "word_count": 4116
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "roman": "II",
+      "name": "Part I · Book II: An Inappropriate Gathering",
+      "subtitle": "An Inappropriate Gathering",
+      "chapters": [
+        {
+          "id": "p3c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "They Arrive at the Monastery",
+          "word_count": 1978
+        },
+        {
+          "id": "p3c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "The Old Buffoon",
+          "word_count": 3929
+        },
+        {
+          "id": "p3c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "Women of Faith",
+          "word_count": 3378
+        },
+        {
+          "id": "p3c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "A Lady of Little Faith",
+          "word_count": 3170
+        },
+        {
+          "id": "p3c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "So Be It! So Be It!",
+          "word_count": 3911
+        },
+        {
+          "id": "p3c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "Why Is Such a Man Alive!",
+          "word_count": 4236
+        },
+        {
+          "id": "p3c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "A Seminarist-Careerist",
+          "word_count": 3642
+        },
+        {
+          "id": "p3c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "Scandal",
+          "word_count": 3606
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "roman": "III",
+      "name": "Part I · Book III: The Sensualists",
+      "subtitle": "The Sensualists",
+      "chapters": [
+        {
+          "id": "p4c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "In the Servants’ Quarters",
+          "word_count": 2432
+        },
+        {
+          "id": "p4c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "Stinking Lizaveta",
+          "word_count": 1861
+        },
+        {
+          "id": "p4c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "The Confession of an Ardent Heart. In Verse",
+          "word_count": 3624
+        },
+        {
+          "id": "p4c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "The Confession of an Ardent Heart. In Anecdotes",
+          "word_count": 3487
+        },
+        {
+          "id": "p4c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "The Confession of an Ardent Heart. “Heels Up”",
+          "word_count": 3481
+        },
+        {
+          "id": "p4c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "Smerdyakov",
+          "word_count": 2303
+        },
+        {
+          "id": "p4c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "Disputation",
+          "word_count": 2231
+        },
+        {
+          "id": "p4c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "Over the Cognac",
+          "word_count": 3017
+        },
+        {
+          "id": "p4c9",
+          "number_label": "Chapter 9",
+          "roman": "9",
+          "title": "The Sensualists",
+          "word_count": 2248
+        },
+        {
+          "id": "p4c10",
+          "number_label": "Chapter 10",
+          "roman": "10",
+          "title": "The Two Together",
+          "word_count": 4677
+        },
+        {
+          "id": "p4c11",
+          "number_label": "Chapter 11",
+          "roman": "11",
+          "title": "One More Ruined Reputation",
+          "word_count": 3411
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "roman": "IV",
+      "name": "Part II · Book IV: Strains",
+      "subtitle": "Strains",
+      "chapters": [
+        {
+          "id": "p5c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "Father Ferapont",
+          "word_count": 4398
+        },
+        {
+          "id": "p5c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "At His Father’s",
+          "word_count": 1989
+        },
+        {
+          "id": "p5c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "He Gets Involved with Schoolboys",
+          "word_count": 1901
+        },
+        {
+          "id": "p5c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "At the Khokhlakovs’",
+          "word_count": 2467
+        },
+        {
+          "id": "p5c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "Strain in the Drawing Room",
+          "word_count": 4829
+        },
+        {
+          "id": "p5c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "Strain in the Cottage",
+          "word_count": 3595
+        },
+        {
+          "id": "p5c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "And in the Fresh Air",
+          "word_count": 4824
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "roman": "V",
+      "name": "Part II · Book V: Pro And Contra",
+      "subtitle": "Pro And Contra",
+      "chapters": [
+        {
+          "id": "p6c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "A Betrothal",
+          "word_count": 4629
+        },
+        {
+          "id": "p6c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "Smerdyakov with a Guitar",
+          "word_count": 2622
+        },
+        {
+          "id": "p6c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "The Brothers Get Acquainted :",
+          "word_count": 3972
+        },
+        {
+          "id": "p6c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "Rebellion",
+          "word_count": 5242
+        },
+        {
+          "id": "p6c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "The Grand Inquisitor",
+          "word_count": 9659
+        },
+        {
+          "id": "p6c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "A Rather Obscure One for the Moment",
+          "word_count": 4725
+        },
+        {
+          "id": "p6c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "“It’s Always Interesting to Talk with an Intelligent Man”",
+          "word_count": 3571
+        }
+      ]
+    },
+    {
+      "id": "part-7",
+      "roman": "VI",
+      "name": "Part II · Book VI: The Russian Monk",
+      "subtitle": "The Russian Monk",
+      "chapters": [
+        {
+          "id": "p7c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "The Elder Zosima and His Visitors",
+          "word_count": 1942
+        },
+        {
+          "id": "p7c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "From the Life of the Hieromonk and Elder Zosima,",
+          "word_count": 14182
+        },
+        {
+          "id": "p7c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "From Talks and Homilies of the Elder Zosima",
+          "word_count": 6459
+        }
+      ]
+    },
+    {
+      "id": "part-8",
+      "roman": "VII",
+      "name": "Part III · Book VII: Alyosha",
+      "subtitle": "Alyosha",
+      "chapters": [
+        {
+          "id": "p8c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "The Odor of Corruption",
+          "word_count": 5440
+        },
+        {
+          "id": "p8c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "An Opportune Moment",
+          "word_count": 2588
+        },
+        {
+          "id": "p8c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "An Onion",
+          "word_count": 7805
+        },
+        {
+          "id": "p8c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "Cana of Galilee",
+          "word_count": 2111
+        }
+      ]
+    },
+    {
+      "id": "part-9",
+      "roman": "VIII",
+      "name": "Part III · Book VIII: Mitya",
+      "subtitle": "Mitya",
+      "chapters": [
+        {
+          "id": "p9c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "Kuzma Samsonov",
+          "word_count": 4855
+        },
+        {
+          "id": "p9c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "Lyagavy",
+          "word_count": 3087
+        },
+        {
+          "id": "p9c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "Gold Mines",
+          "word_count": 4801
+        },
+        {
+          "id": "p9c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "In the Dark",
+          "word_count": 2472
+        },
+        {
+          "id": "p9c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "A Sudden Decision",
+          "word_count": 6509
+        },
+        {
+          "id": "p9c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "Here I Come!",
+          "word_count": 3216
+        },
+        {
+          "id": "p9c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "The Former and Indisputable One",
+          "word_count": 6622
+        },
+        {
+          "id": "p9c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "Delirium",
+          "word_count": 5717
+        }
+      ]
+    },
+    {
+      "id": "part-10",
+      "roman": "IX",
+      "name": "Part III · Book IX: The Preliminary Investigation",
+      "subtitle": "The Preliminary Investigation",
+      "chapters": [
+        {
+          "id": "p10c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "The Start of the Official Perkhotin’s Career",
+          "word_count": 3000
+        },
+        {
+          "id": "p10c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "The Alarm",
+          "word_count": 2896
+        },
+        {
+          "id": "p10c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "The Soul’s Journey through Torments. The First Torment",
+          "word_count": 3776
+        },
+        {
+          "id": "p10c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "The Second Torment",
+          "word_count": 3089
+        },
+        {
+          "id": "p10c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "The Third Torment",
+          "word_count": 4501
+        },
+        {
+          "id": "p10c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "The Prosecutor Catches Mitya",
+          "word_count": 3309
+        },
+        {
+          "id": "p10c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "Mitya’s Great Secret. Met with Hisses",
+          "word_count": 4833
+        },
+        {
+          "id": "p10c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "The Evidence of the Witnesses. The Wee One",
+          "word_count": 4100
+        },
+        {
+          "id": "p10c9",
+          "number_label": "Chapter 9",
+          "roman": "9",
+          "title": "Mitya Is Taken Away",
+          "word_count": 1592
+        }
+      ]
+    },
+    {
+      "id": "part-11",
+      "roman": "X",
+      "name": "Part IV · Book X: Boys",
+      "subtitle": "Boys",
+      "chapters": [
+        {
+          "id": "p11c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "Kolya Krasotkin",
+          "word_count": 2320
+        },
+        {
+          "id": "p11c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "Kids",
+          "word_count": 2327
+        },
+        {
+          "id": "p11c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "A Schoolboy",
+          "word_count": 2916
+        },
+        {
+          "id": "p11c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "Zhuchka",
+          "word_count": 3242
+        },
+        {
+          "id": "p11c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "At Ilyusha’s Bedside",
+          "word_count": 6941
+        },
+        {
+          "id": "p11c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "Precocity",
+          "word_count": 2728
+        },
+        {
+          "id": "p11c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "Ilyusha",
+          "word_count": 1485
+        }
+      ]
+    },
+    {
+      "id": "part-12",
+      "roman": "XI",
+      "name": "Part IV · Book XI: Brother Ivan Fyodorovich",
+      "subtitle": "Brother Ivan Fyodorovich",
+      "chapters": [
+        {
+          "id": "p12c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "At Grushenka’s",
+          "word_count": 4142
+        },
+        {
+          "id": "p12c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "An Ailing Little Foot",
+          "word_count": 4410
+        },
+        {
+          "id": "p12c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "A Little Demon",
+          "word_count": 2541
+        },
+        {
+          "id": "p12c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "A Hymn and a Secret",
+          "word_count": 5880
+        },
+        {
+          "id": "p12c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "Not You! Not You!",
+          "word_count": 2358
+        },
+        {
+          "id": "p12c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "The First Meeting with Smerdyakov",
+          "word_count": 4205
+        },
+        {
+          "id": "p12c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "The Second Visit to Smerdyakov",
+          "word_count": 4059
+        },
+        {
+          "id": "p12c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "The Third and Last Meeting with Smerdyakov",
+          "word_count": 6785
+        },
+        {
+          "id": "p12c9",
+          "number_label": "Chapter 9",
+          "roman": "9",
+          "title": "The Devil. Ivan Fyodorovich’s Nightmare",
+          "word_count": 8149
+        },
+        {
+          "id": "p12c10",
+          "number_label": "Chapter 10",
+          "roman": "10",
+          "title": "“He Said That!”",
+          "word_count": 2232
+        }
+      ]
+    },
+    {
+      "id": "part-13",
+      "roman": "XII",
+      "name": "Part IV · Book XII: A Judicial Error",
+      "subtitle": "A Judicial Error",
+      "chapters": [
+        {
+          "id": "p13c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "The Fatal Day",
+          "word_count": 3063
+        },
+        {
+          "id": "p13c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "Dangerous Witnesses",
+          "word_count": 4025
+        },
+        {
+          "id": "p13c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "Medical Expertise and One Pound of Nuts",
+          "word_count": 2399
+        },
+        {
+          "id": "p13c4",
+          "number_label": "Chapter 4",
+          "roman": "4",
+          "title": "Fortune Smiles on Mitya",
+          "word_count": 4190
+        },
+        {
+          "id": "p13c5",
+          "number_label": "Chapter 5",
+          "roman": "5",
+          "title": "A Sudden Catastrophe",
+          "word_count": 4201
+        },
+        {
+          "id": "p13c6",
+          "number_label": "Chapter 6",
+          "roman": "6",
+          "title": "The Prosecutor’s Speech. Characterizations",
+          "word_count": 4477
+        },
+        {
+          "id": "p13c7",
+          "number_label": "Chapter 7",
+          "roman": "7",
+          "title": "A Historical Survey",
+          "word_count": 2330
+        },
+        {
+          "id": "p13c8",
+          "number_label": "Chapter 8",
+          "roman": "8",
+          "title": "A Treatise on Smerdyakov",
+          "word_count": 4597
+        },
+        {
+          "id": "p13c9",
+          "number_label": "Chapter 9",
+          "roman": "9",
+          "title": "Psychology at Full Steam. The Galloping Troika. The Finale of the Prosecutor’s Speech",
+          "word_count": 4836
+        },
+        {
+          "id": "p13c10",
+          "number_label": "Chapter 10",
+          "roman": "10",
+          "title": "The Defense Attorney’s Speech. A Stick with Two Ends",
+          "word_count": 1945
+        },
+        {
+          "id": "p13c11",
+          "number_label": "Chapter 11",
+          "roman": "11",
+          "title": "There Was No Money. There Was No Robbery",
+          "word_count": 3009
+        },
+        {
+          "id": "p13c12",
+          "number_label": "Chapter 12",
+          "roman": "12",
+          "title": "And There Was No Murder Either",
+          "word_count": 3714
+        },
+        {
+          "id": "p13c13",
+          "number_label": "Chapter 13",
+          "roman": "13",
+          "title": "An Adulterer of Thought",
+          "word_count": 3604
+        },
+        {
+          "id": "p13c14",
+          "number_label": "Chapter 14",
+          "roman": "14",
+          "title": "Our Peasants Stood Up for Themselves",
+          "word_count": 2638
+        }
+      ]
+    },
+    {
+      "id": "part-14",
+      "roman": "E",
+      "name": "Epilogue",
+      "subtitle": "Epilogue",
+      "chapters": [
+        {
+          "id": "p14c1",
+          "number_label": "Chapter 1",
+          "roman": "1",
+          "title": "Plans to Save Mitya",
+          "word_count": 2234
+        },
+        {
+          "id": "p14c2",
+          "number_label": "Chapter 2",
+          "roman": "2",
+          "title": "For a Moment the Lie Became Truth",
+          "word_count": 3111
+        },
+        {
+          "id": "p14c3",
+          "number_label": "Chapter 3",
+          "roman": "3",
+          "title": "Ilyushechka’s Funeral. The Speech at the Stone",
+          "word_count": 4131
+        }
+      ]
+    }
+  ]
+}

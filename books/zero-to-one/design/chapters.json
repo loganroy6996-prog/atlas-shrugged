@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "schoolbook",
+      "caption": "Preface: Zero to One"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "compass",
+      "caption": "The Challenge of the Future"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "blueprint",
+      "caption": "Party Like It’s 1999"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "All Happy Companies Are Different"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "schoolbook",
+      "caption": "The Ideology of Competition"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "compass",
+      "caption": "Last Mover Advantage"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "blueprint",
+      "caption": "You Are Not a Lottery Ticket"
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "Follow the Money"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "schoolbook",
+      "caption": "Secrets"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "compass",
+      "caption": "Foundations"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "blueprint",
+      "caption": "The Mechanics of Mafia"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "If You Build It, Will They Come?"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "schoolbook",
+      "caption": "Man and Machine"
+    },
+    "p1c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c14",
+      "class": "plate",
+      "motif": "compass",
+      "caption": "Seeing Green"
+    },
+    "p1c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c15",
+      "class": "plate",
+      "motif": "blueprint",
+      "caption": "The Founder’s Paradox"
+    },
+    "p1c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c16",
+      "class": "plate",
+      "motif": "coin",
+      "caption": "Conclusion: Stagnation or Singularity?"
+    }
+  }
+}

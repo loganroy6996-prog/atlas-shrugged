@@ -921,7 +921,7 @@ body {
 
 .shelf-chips {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 0.55rem;
 }
 
@@ -958,6 +958,7 @@ body {
 .chip[data-category="novels"] { --category-accent: #d08d6b; }
 .chip[data-category="biographies"] { --category-accent: #d0ae70; }
 .chip[data-category="philosophy"] { --category-accent: #a9a1d3; }
+.chip[data-category="economics"] { --category-accent: #87b8a7; }
 .chip[data-category="history"] { --category-accent: #8fb1a2; }
 .chip[data-category="other"] { --category-accent: #92b4ce; }
 .chip[data-category="all"] { --category-accent: var(--accent); }
@@ -1481,7 +1482,7 @@ select:focus-visible,
 /* ── Responsive ── */
 @media (max-width: 960px) {
   .shelf-chips {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .series-summary {

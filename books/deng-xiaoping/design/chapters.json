@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Preface: In Search of Deng"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Introduction: The Man and His Mission"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "door",
+      "caption": "From Revolutionary to Builder to Reformer, 1904–1969"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Banishment and Return, 1969–1974"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Bringing Order under Mao, 1974–1975"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Looking Forward under Mao, 1975"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Sidelined as the Mao Era Ends, 1976"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Return under Hua, 1977–1978"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Three Turning Points, 1978"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Setting the Limits of Freedom, 1978–1979"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Soviet-Vietnamese Threat, 1978–1979"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Opening to Japan, 1978"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Opening to the United States, 1978–1979"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Launching the Deng Administration, 1979–1980"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Deng's Art of Governing"
+    },
+    "p5c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c2",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Experiments in Guangdong and Fujian, 1979–1984"
+    },
+    "p5c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c3",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Economic Readjustment and Rural Reform, 1978–1982"
+    },
+    "p5c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c4",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Accelerating Economic Growth and Opening, 1982–1989"
+    },
+    "p5c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c5",
+      "class": "plate",
+      "motif": "door",
+      "caption": "One Country, Two Systems: Taiwan, Hong Kong, and Tibet"
+    },
+    "p5c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c6",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "The Military: Preparing for Modernization"
+    },
+    "p5c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c7",
+      "class": "plate",
+      "motif": "map",
+      "caption": "The Ebb and Flow of Politics"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "road",
+      "caption": "Beijing Spring, April 15–May 17, 1989"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Tiananmen Tragedy, May 17–June 4, 1989"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "globe",
+      "caption": "Standing Firm, 1989–1992"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "map",
+      "caption": "Deng's Finale: The Southern Journey, 1992"
+    },
+    "p7c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c1",
+      "class": "plate",
+      "motif": "road",
+      "caption": "China Transformed"
+    }
+  }
+}

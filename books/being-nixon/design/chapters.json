@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Introduction: The Fatalistic Optimist"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "Lives of Great Men Remind Us"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Pat and Dick"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Greenest Congressman"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Rock ’Em, Sock ’Em"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "Checkers"
+    },
+    "p2c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c6",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "“El Gringo Tiene Cojones”"
+    },
+    "p2c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c7",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Jack"
+    },
+    "p2c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c8",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Over the Wall We Go"
+    },
+    "p2c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c9",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "The New Nixon"
+    },
+    "p2c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c10",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "October Surprise"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "door",
+      "caption": "“He Loves Being P!”"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Statesman and Madman"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "“Need for Joy”"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Silent Majority"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Moviegoer"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Hippies and Hardhats"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "Department of Dirty Tricks"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Father of the Bride"
+    },
+    "p3c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c9",
+      "class": "plate",
+      "motif": "door",
+      "caption": "“Blow the Safe”"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Big Plays"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "Speak Quietly"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Triumph and Tragedy"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "door",
+      "caption": "“An Exciting Prospect”"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Peace at Last"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "Ides of March"
+    },
+    "p4c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c7",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Praying Not to Wake Up"
+    },
+    "p4c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c8",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Saturday Night Massacre"
+    },
+    "p4c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c9",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "“I Hope I Haven’t Let You Down”"
+    },
+    "p4c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c10",
+      "class": "plate",
+      "motif": "mask",
+      "caption": "“Richard! Wake Up!”"
+    },
+    "p4c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c11",
+      "class": "plate",
+      "motif": "radio",
+      "caption": "Elder Statesman"
+    },
+    "p4c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c12",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Epilogue: Rise Again"
+    }
+  }
+}

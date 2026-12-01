@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "The Dragon Slayer"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "“I Had to Win”"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "door",
+      "caption": "As American as Thanksgiving"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "Death, God, Love, and War"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "A Kind of Man the Country Needs"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "HUAC"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Tragedy of History"
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "The Pink Lady"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "The Great Train Robbery"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "Checkers"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "door",
+      "caption": "A Candidate for the Little Man"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "McCarthy"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "The New Nixon"
+    },
+    "p1c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c14",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "The Desolate Night of Man’s Inhumanity"
+    },
+    "p1c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c15",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Field of Pending Battle"
+    },
+    "p1c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c16",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "Nixon vs. Kennedy"
+    },
+    "p1c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c17",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Wilderness"
+    },
+    "p1c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c18",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "The Greatest Comeback"
+    },
+    "p1c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c19",
+      "class": "plate",
+      "motif": "door",
+      "caption": "Nixon’s War"
+    },
+    "p1c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c20",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "Not Fish nor Fowl"
+    },
+    "p1c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c21",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "Drawing the Sword"
+    },
+    "p1c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c22",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "The Road to Watergate"
+    },
+    "p1c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c23",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Week That Changed the World"
+    },
+    "p1c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c24",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "A Third-Rate Burglary"
+    },
+    "p1c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c25",
+      "class": "plate",
+      "motif": "portrait",
+      "caption": "A Fairly Reasonable Interval"
+    },
+    "p1c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c26",
+      "class": "plate",
+      "motif": "ballot",
+      "caption": "Cancer on the Presidency"
+    },
+    "p1c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c27",
+      "class": "plate",
+      "motif": "door",
+      "caption": "The Final Days"
+    },
+    "p1c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c28",
+      "class": "plate",
+      "motif": "archive",
+      "caption": "Exile"
+    }
+  }
+}

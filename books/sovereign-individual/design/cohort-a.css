@@ -4,8 +4,8 @@
    Unlayered: wins over @layer shared. Every rule is scoped under
    body[data-book="sovereign-individual"] (+ [data-art]/[data-chapter] hooks).
    Tokens --vault/--ledger/--bone/--muted-ink/--faint-ink/--specie/--copper-line/
-   --verdigris/--seal/--font-display/--font-body/--font-micro come from
-   design/prototype-shell.css; local fallbacks keep this file resilient. */
+   --verdigris/--seal/--font-display/--font-body/--font-micro are merged into
+   theme.css; local fallbacks keep this file resilient. */
 
 /* ── §2 per-chapter ink leads (motif key + chapter fallback) ── */
 body[data-book="sovereign-individual"][data-art="asymptote"] {

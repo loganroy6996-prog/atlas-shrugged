@@ -153,16 +153,18 @@
 
       /* ── Subject shelves: a book may live in more than one subject ── */
       const SHELVES = [
-        { id: "novels", name: "Novels", mark: "01", desc: "Fiction across three literary worlds.",
-          slugs: ["atlas-shrugged", "the-fountainhead", "infinite-jest", "dubliners", "portrait-of-the-artist", "ulysses"] },
+        { id: "novels", name: "Novels", mark: "01", desc: "Fiction from the classics to the experimental novel.",
+          slugs: ["atlas-shrugged", "the-fountainhead", "infinite-jest", "dubliners", "portrait-of-the-artist", "ulysses", "the-brothers-karamazov"] },
         { id: "biographies", name: "Biographies", mark: "02", desc: "Lives shaped by power and ambition.",
-          slugs: ["forty-ways-to-look-at-churchill", "napoleon", "the-power-broker", "the-path-to-power", "means-of-ascent", "master-of-the-senate", "the-passage-of-power", "the-definitive-fdr"] },
+          slugs: ["forty-ways-to-look-at-churchill", "napoleon", "the-power-broker", "the-path-to-power", "means-of-ascent", "master-of-the-senate", "the-passage-of-power", "the-definitive-fdr", "being-nixon", "bismarck", "deng-xiaoping", "kissinger", "richard-nixon", "the-man-who-ran-washington", "thirteen-days"] },
         { id: "philosophy", name: "Philosophy", mark: "03", desc: "Being, value, culture, and desire.",
-          slugs: ["beyond-good-and-evil", "thus-spoke-zarathustra", "gay-science", "twilight-of-the-idols", "will-to-power", "being-and-time", "things-hidden"] },
-        { id: "history", name: "History", mark: "04", desc: "Rome, New York, and the American presidency.",
-          slugs: ["rubicon", "spqr", "napoleon", "the-power-broker", "the-path-to-power", "means-of-ascent", "master-of-the-senate", "the-passage-of-power", "the-definitive-fdr"] },
-        { id: "other", name: "Politics & essays", mark: "05", desc: "Modern institutions and political argument.",
-          slugs: ["open-letter", "gentle-introduction", "sovereign-individual"] },
+          slugs: ["beyond-good-and-evil", "thus-spoke-zarathustra", "gay-science", "twilight-of-the-idols", "will-to-power", "being-and-time", "things-hidden", "black-swan", "antifragile"] },
+        { id: "economics", name: "Economics & ideas", mark: "04", desc: "Markets, uncertainty, invention, and risk.",
+          slugs: ["zero-to-one", "high-output-management", "black-swan", "antifragile"] },
+        { id: "history", name: "History", mark: "05", desc: "Empires, statesmen, crises, and political change.",
+          slugs: ["rubicon", "spqr", "napoleon", "the-power-broker", "the-path-to-power", "means-of-ascent", "master-of-the-senate", "the-passage-of-power", "the-definitive-fdr", "being-nixon", "bismarck", "deng-xiaoping", "diplomacy", "kissinger", "kissinger-the-negotiator", "nuclear-folly", "richard-nixon", "the-man-who-ran-washington", "thirteen-days"] },
+        { id: "other", name: "Politics & essays", mark: "06", desc: "Power, negotiation, institutions, and argument.",
+          slugs: ["open-letter", "gentle-introduction", "sovereign-individual", "diplomacy", "kissinger-the-negotiator"] },
       ];
       const shelvesBySlug = new Map();
       SHELVES.forEach((s) => s.slugs.forEach((slug) => {
