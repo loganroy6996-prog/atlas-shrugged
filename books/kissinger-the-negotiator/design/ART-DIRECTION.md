@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #7eaa9a, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around negotiation / design / leverage. Make the table move is the visual thesis. Its palette balances #e4f0ec paper against #0e1716 ink, with #d49a60 reserved for the decisive mark.
 
 ## Reader integration
 

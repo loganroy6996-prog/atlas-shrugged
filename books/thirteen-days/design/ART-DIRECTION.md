@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #d47d60, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around october / 1962 / day by day. A narrow passage through the crisis is the visual thesis. Its palette balances #f4e6df paper against #190f0d ink, with #8fa6a7 reserved for the decisive mark.
 
 ## Reader integration
 

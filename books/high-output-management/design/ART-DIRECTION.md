@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #d49a60, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A measured technical illustration of the breakfast factory: the three-minute egg becomes a clock, and the production line carries coffee, egg, and toast through preparation, timing, and delivery. Pine ink, warm paper, brass machinery, and a restrained signal-red mark give the system a human scale.
 
 ## Reader integration
 

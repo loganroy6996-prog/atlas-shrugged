@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #b59ad5, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around family / faith / freedom. Four brothers / one father / no peace is the visual thesis. Its palette balances #f0eafa paper against #100e18 ink, with #d79a60 reserved for the decisive mark.
 
 ## Reader integration
 

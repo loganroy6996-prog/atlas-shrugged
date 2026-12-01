@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #718ca8, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around ambition / the presidency / fall. A political life recorded in tape is the visual thesis. Its palette balances #e8edf0 paper against #10151b ink, with #be5847 reserved for the decisive mark.
 
 ## Reader integration
 

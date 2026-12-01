@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #df624e, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around cuba / october 1962 / the brink. Thirteen days inside the radar sweep is the visual thesis. Its palette balances #f5e5df paper against #180e0c ink, with #8ca4b2 reserved for the decisive mark.
 
 ## Reader integration
 

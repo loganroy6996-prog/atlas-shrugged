@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #9f8359, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around the statesman / the strategist. Power moves through people is the visual thesis. Its palette balances #f0e5d6 paper against #17120d ink, with #c45b47 reserved for the decisive mark.
 
 ## Reader integration
 

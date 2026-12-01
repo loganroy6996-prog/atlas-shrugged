@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #88b67a, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around stress / adaptation / growth. The fracture becomes a root is the visual thesis. Its palette balances #e9f0e5 paper against #101710 ink, with #d0b55b reserved for the decisive mark.
 
 ## Reader integration
 

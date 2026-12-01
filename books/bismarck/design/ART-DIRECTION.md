@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #b8a06a, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around prussia / empire / realpolitik. Iron, diplomacy, and the new state is the visual thesis. Its palette balances #eee9d8 paper against #14130f ink, with #98554c reserved for the decisive mark.
 
 ## Reader integration
 

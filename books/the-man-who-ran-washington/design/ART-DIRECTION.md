@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #c0a56a, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around washington / cabinet / control room. The work behind the presidency is the visual thesis. Its palette balances #eee9da paper against #15140f ink, with #687a88 reserved for the decisive mark.
 
 ## Reader integration
 

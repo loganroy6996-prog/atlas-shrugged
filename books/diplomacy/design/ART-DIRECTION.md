@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #6c98c5, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around world order / balance / power. The table is never the whole map is the visual thesis. Its palette balances #e5edf3 paper against #0b121a ink, with #d0ad73 reserved for the decisive mark.
 
 ## Reader integration
 

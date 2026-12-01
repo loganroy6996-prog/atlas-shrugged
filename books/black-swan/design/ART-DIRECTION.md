@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #8e9ed1, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around probability / extremes / the unseen. One rare event breaks the curve is the visual thesis. Its palette balances #e9ebf5 paper against #0e1019 ink, with #d46458 reserved for the decisive mark.
 
 ## Reader integration
 

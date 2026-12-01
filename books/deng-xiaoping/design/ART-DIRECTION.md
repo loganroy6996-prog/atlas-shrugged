@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #cf5947, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around china / reform / transformation. A country changes direction is the visual thesis. Its palette balances #f2e5df paper against #180f0d ink, with #d8b977 reserved for the decisive mark.
 
 ## Reader integration
 

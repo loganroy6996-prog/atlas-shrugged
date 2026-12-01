@@ -1,6 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for High Output Management">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#d49a60" stop-opacity=".20"/><stop offset="1" stop-color="#d49a60" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#d49a60" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#d49a60" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#d49a60" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#d49a60" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M145 545V400h110v145m25 0V315h110v230m25 0V230h110v315m25 0V145h110v400"/><path d="M160 330 285 275l105-30 105-75 115-70"/><path d="M555 100h55v55"/><circle cx="200" cy="605" r="12"/><circle cx="400" cy="605" r="12"/><circle cx="600" cy="605" r="12"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#d49a60" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#d49a60" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#d49a60" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Breakfast factory production line for High Output Management">
+<defs>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#1c2d25"/><stop offset="1" stop-color="#111a16"/></linearGradient>
+  <radialGradient id="worklight"><stop stop-color="#d49a60" stop-opacity=".16"/><stop offset="1" stop-color="#d49a60" stop-opacity="0"/></radialGradient>
+  <pattern id="draft" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#91a08a" stroke-opacity=".07" stroke-width="1"/><circle cx="0" cy="0" r="1.2" fill="#d49a60" fill-opacity=".25"/></pattern>
+  <pattern id="hatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#e8dcc3" stroke-opacity=".12" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="1000" fill="#101915"/>
+<rect width="800" height="1000" fill="url(#worklight)"/>
+<rect width="800" height="1000" fill="url(#draft)"/>
+<path d="M40 54H760V946H40z" fill="none" stroke="#d49a60" stroke-opacity=".55" stroke-width="2"/>
+<path d="M55 68h70m550 0h70M55 932h70m550 0h70" stroke="#d49a60" stroke-width="3"/>
+<text x="80" y="111" fill="#d9c8a5" font-family="Georgia,serif" font-size="15" letter-spacing="3">THE BREAKFAST FACTORY</text>
+<text x="720" y="111" text-anchor="end" fill="#869485" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A SYSTEM IN MOTION</text>
+<path d="M80 132H720" stroke="#8c9b88" stroke-opacity=".38"/>
+
+<!-- The factory is drawn as a cutaway, with the three-minute egg as its clock. -->
+<circle cx="431" cy="408" r="208" fill="url(#worklight)"/>
+<g fill="#1b2c24" stroke="#839582" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M98 566V384l107-62v49l98-57v48l103-59v263z"/>
+  <path d="M128 384v-94h48v66M151 290v-25h23v25" fill="#24382e"/>
+  <path d="M302 322v-70h43v45M314 252v-23h20v23" fill="#24382e"/>
+  <path d="M98 566h308v35H98z" fill="#15221c"/>
+</g>
+<g fill="url(#hatch)" stroke="#839582" stroke-width="1.5" opacity=".8">
+  <path d="M120 496h54v48h-54zM198 496h54v48h-54zM276 496h54v48h-54zM354 496h33v48h-33z"/>
+  <path d="M158 420h33v52h-33zM218 420h33v52h-33zM278 420h33v52h-33zM338 420h33v52h-33z"/>
+</g>
+<path d="M91 384h-22v182h22M404 376h25v190h-25" fill="none" stroke="#d49a60" stroke-width="3"/>
+<g stroke="#d49a60" stroke-width="2" fill="none" opacity=".8">
+  <path d="M121 375h46m91-27h45m81-30h40"/>
+  <circle cx="140" cy="375" r="4" fill="#d49a60"/><circle cx="280" cy="348" r="4" fill="#d49a60"/><circle cx="383" cy="318" r="4" fill="#d49a60"/>
+</g>
+
+<!-- A clock-face turns into the egg itself: timing is part of the process. -->
+<g transform="translate(474 420)">
+  <circle r="132" fill="#111b17" fill-opacity=".9" stroke="#d49a60" stroke-width="3"/>
+  <circle r="116" fill="none" stroke="#8d9d89" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="2 8"/>
+  <path d="M0-126v18m63-108-9 16m72 47-18 5m-108 0-18-5m-45-47-9-16" stroke="#e6d6b7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0-90C-28-53-57-12-57 28a57 57 0 0 0 114 0C57-12 28-53 0-90z" fill="#e7d8ba" stroke="#d49a60" stroke-width="3"/>
+  <path d="M0-45v42l39 19" fill="none" stroke="#273a30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="7" fill="#d9654d"/>
+  <path d="M-16-104q16-16 32 0" fill="none" stroke="#d9654d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-98 0h20m156 0h20M0-98v20m0 156v20" stroke="#d49a60" stroke-width="2"/>
+</g>
+
+<!-- The line carries coffee, egg, and toast through three linked stations. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M88 636H712M88 656H712" stroke="#d49a60" stroke-width="4"/>
+  <path d="M96 646H700" stroke="#839582" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <path d="M116 657v28m568-28v28M156 657v18m488-18v18" stroke="#839582" stroke-width="2"/>
+  <path d="m646 624 19 12-19 12" stroke="#d9654d" stroke-width="4"/>
+</g>
+<g fill="#d49a60" stroke="#101915" stroke-width="3"><circle cx="154" cy="646" r="10"/><circle cx="260" cy="646" r="10"/><circle cx="366" cy="646" r="10"/><circle cx="472" cy="646" r="10"/><circle cx="578" cy="646" r="10"/></g>
+<g stroke="#e7d8ba" stroke-width="3" stroke-linejoin="round">
+  <!-- coffee cup -->
+  <path d="M206 577h62l-7 43h-48z" fill="#d49a60"/><path d="M261 585h17a13 13 0 0 1 0 25h-13" fill="none"/>
+  <path d="M218 565q-10-12 0-24m20 24q-10-12 0-24m20 24q-10-12 0-24" fill="none" stroke="#d9654d" stroke-width="2.5"/>
+  <!-- egg cup -->
+  <path d="M390 593h71l-10 28h-51z" fill="#587464"/><path d="M402 593c-2-23 12-43 24-43s26 20 24 43z" fill="#e7d8ba"/>
+  <circle cx="426" cy="584" r="7" fill="#d9654d" stroke="none"/>
+  <!-- toast on a small tray -->
+  <path d="M516 612v-38q0-15 14-15 9-18 26 0 14 0 14 15v38z" fill="#d49a60"/>
+  <path d="M528 588h30m-28 12h26" fill="none" stroke="#8e583e" stroke-width="2"/>
+  <path d="M502 620h81" fill="none" stroke="#e7d8ba"/>
+</g>
+<g fill="#d9c8a5" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">
+  <text x="241" y="722" text-anchor="middle">PREPARE</text>
+  <text x="426" y="722" text-anchor="middle">TIME</text>
+  <text x="545" y="722" text-anchor="middle">DELIVER</text>
+</g>
+<path d="M95 742H705" stroke="#839582" stroke-opacity=".45"/>
+<g fill="none" stroke="#d49a60" stroke-width="2">
+  <path d="M126 789h176l42-28 42 28h288"/>
+  <circle cx="126" cy="789" r="5" fill="#d9654d"/><circle cx="674" cy="789" r="5" fill="#d9654d"/>
+  <path d="M180 778v22m36-22v22m36-22v22m324-22v22m36-22v22m36-22v22" stroke-opacity=".55"/>
+</g>
+<text x="400" y="844" text-anchor="middle" fill="#e7d8ba" font-family="Georgia,serif" font-size="18" letter-spacing="4">OUTPUT IS THE WORK OF A SYSTEM</text>
+<path d="M80 875H720" stroke="#d49a60" stroke-opacity=".5"/>
+<g fill="#d49a60"><circle cx="80" cy="68" r="4"/><circle cx="720" cy="68" r="4"/><circle cx="80" cy="932" r="4"/><circle cx="720" cy="932" r="4"/></g>
+<g fill="#879888" font-family="Arial,sans-serif" font-size="9" letter-spacing="2"><text x="80" y="908">INPUT</text><text x="400" y="908" text-anchor="middle">PROCESS</text><text x="720" y="908" text-anchor="end">OUTPUT</text></g>
+</svg>

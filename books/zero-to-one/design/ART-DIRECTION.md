@@ -2,7 +2,7 @@
 
 ## Identity
 
-A restrained, book-specific line drawing in #66d2c1, set against a dark archival surface. The emblem carries the book’s subject; the reader remains quiet and legible.
+A title-specific archival illustration built around invention / advantage / future. Build what has never existed is the visual thesis. Its palette balances #d9eee9 paper against #0c1714 ink, with #d49a60 reserved for the decisive mark.
 
 ## Reader integration
 
