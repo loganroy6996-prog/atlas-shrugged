@@ -1,0 +1,85 @@
+{
+  "title": "Der Doktor Faust",
+  "author": "Heinrich Heine",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "I",
+      "name": "Text",
+      "subtitle": "Text",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Einleitende Bemerkung",
+          "roman": "1",
+          "title": "Einleitende Bemerkung",
+          "word_count": 998
+        },
+        {
+          "id": "p1c2",
+          "number_label": "Erster Akt",
+          "roman": "2",
+          "title": "Erster Akt",
+          "word_count": 1181
+        },
+        {
+          "id": "p1c3",
+          "number_label": "Zweiter Akt",
+          "roman": "3",
+          "title": "Zweiter Akt",
+          "word_count": 765
+        },
+        {
+          "id": "p1c4",
+          "number_label": "Dritter Akt",
+          "roman": "4",
+          "title": "Dritter Akt",
+          "word_count": 951
+        },
+        {
+          "id": "p1c5",
+          "number_label": "Vierter Akt",
+          "roman": "5",
+          "title": "Vierter Akt",
+          "word_count": 845
+        },
+        {
+          "id": "p1c6",
+          "number_label": "Fünfter Akt",
+          "roman": "6",
+          "title": "Fünfter Akt",
+          "word_count": 783
+        },
+        {
+          "id": "p1c7",
+          "number_label": "Erläuterungen",
+          "roman": "7",
+          "title": "Erläuterungen",
+          "word_count": 1717
+        },
+        {
+          "id": "p1c8",
+          "number_label": "Erläuterungen — Fortsetzung 1",
+          "roman": "8",
+          "title": "Erläuterungen — Fortsetzung 1",
+          "word_count": 1962
+        },
+        {
+          "id": "p1c9",
+          "number_label": "Erläuterungen — Fortsetzung 2",
+          "roman": "9",
+          "title": "Erläuterungen — Fortsetzung 2",
+          "word_count": 2118
+        },
+        {
+          "id": "p1c10",
+          "number_label": "Erläuterungen — Fortsetzung 3",
+          "roman": "10",
+          "title": "Erläuterungen — Fortsetzung 3",
+          "word_count": 1899
+        }
+      ]
+    }
+  ]
+}

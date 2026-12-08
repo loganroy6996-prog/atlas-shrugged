@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Vorwort"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput I"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput II"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput III"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput IV"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput V"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput VI"
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput VII"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput VIII"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput IX"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput X"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput XI"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput XII"
+    },
+    "p1c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c14",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput XIII"
+    },
+    "p1c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c15",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput XIV"
+    },
+    "p1c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c16",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput XV"
+    },
+    "p1c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c17",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput XVI"
+    },
+    "p1c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c18",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput XVII"
+    },
+    "p1c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c19",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput XVIII"
+    },
+    "p1c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c20",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput XIX"
+    },
+    "p1c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c21",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput XX"
+    },
+    "p1c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c22",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput XXI"
+    },
+    "p1c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c23",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput XXII"
+    },
+    "p1c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c24",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput XXIII"
+    },
+    "p1c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c25",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Caput XXIV"
+    },
+    "p1c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c26",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Caput XXV"
+    },
+    "p1c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c27",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Caput XXVI"
+    },
+    "p1c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c28",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Caput XXVII"
+    }
+  }
+}

@@ -1,0 +1,3162 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vorrede zur zweiten Ausgabe"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Einladung"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mein Glück"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Unverzagt"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zwiegespräch"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "An die Tugendsamen"
+    },
+    "p2c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Welt-Klugheit"
+    },
+    "p2c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vademecum—Vadetecum"
+    },
+    "p2c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Bei der dritten Häutung"
+    },
+    "p2c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Meine Rosen"
+    },
+    "p2c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c10",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Verächter"
+    },
+    "p2c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c11",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Das Sprüchwort spricht"
+    },
+    "p2c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "An einen Lichtfreund"
+    },
+    "p2c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Für Tänzer"
+    },
+    "p2c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c14",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Brave"
+    },
+    "p2c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c15",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Rost"
+    },
+    "p2c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c16",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Aufwärts"
+    },
+    "p2c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c17",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Spruch des Gewaltmenschen"
+    },
+    "p2c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c18",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Schmale Seelen"
+    },
+    "p2c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c19",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der unfreiwillige Verführer"
+    },
+    "p2c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c20",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zur Erwägung"
+    },
+    "p2c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c21",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gegen die Hoffahrt"
+    },
+    "p2c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c22",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Mann und Weib"
+    },
+    "p2c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c23",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Interpretation"
+    },
+    "p2c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c24",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Pessimisten-Arznei"
+    },
+    "p2c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c25",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Bitte"
+    },
+    "p2c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c26",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Meine Härte"
+    },
+    "p2c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c27",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Wanderer"
+    },
+    "p2c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c28",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Trost für Anfänger"
+    },
+    "p2c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c29",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sternen-Egoismus"
+    },
+    "p2c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c30",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Nächste"
+    },
+    "p2c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c31",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der verkappte Heilige"
+    },
+    "p2c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c32",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Unfreie"
+    },
+    "p2c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c33",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Einsame"
+    },
+    "p2c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c34",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Seneca et hoc genus omne"
+    },
+    "p2c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c35",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Eis"
+    },
+    "p2c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c36",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Jugendschriften"
+    },
+    "p2c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c37",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vorsicht"
+    },
+    "p2c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c38",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Fromme spricht"
+    },
+    "p2c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c39",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Im Sommer"
+    },
+    "p2c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c40",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ohne Neid"
+    },
+    "p2c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c41",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Heraklitismus"
+    },
+    "p2c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c42",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Grundsatz der Allzufeinen"
+    },
+    "p2c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c43",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zuspruch"
+    },
+    "p2c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c44",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Gründliche"
+    },
+    "p2c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c45",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Für immer"
+    },
+    "p2c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c46",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Urtheile der Müden"
+    },
+    "p2c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c47",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Niedergang"
+    },
+    "p2c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c48",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gegen die Gesetze"
+    },
+    "p2c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c49",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Weise spricht"
+    },
+    "p2c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c50",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Den Kopf verloren"
+    },
+    "p2c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c51",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Fromme Wünsche"
+    },
+    "p2c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c52",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mit dem Fusse schreiben"
+    },
+    "p2c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c53",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "“Menschliches, Allzumenschliches.”"
+    },
+    "p2c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c54",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Meinem Leser"
+    },
+    "p2c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c55",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der realistische Maler"
+    },
+    "p2c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c56",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Dichter-Eitelkeit"
+    },
+    "p2c57": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c57",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wählerischer Geschmack"
+    },
+    "p2c58": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c58",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die krumme Nase"
+    },
+    "p2c59": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c59",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Feder kritzelt"
+    },
+    "p2c60": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c60",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Höhere Menschen"
+    },
+    "p2c61": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c61",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Skeptiker spricht"
+    },
+    "p2c62": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c62",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ecce homo"
+    },
+    "p2c63": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c63",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sternen-Moral"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Lehrer vom Zwecke des Daseins"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das intellectuale Gewissen"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Edel und Gemein"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Das Arterhaltende"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Unbedingte Pflichten"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Verlust an Würde"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Etwas für Arbeitsame"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Unbewusste Tugenden"
+    },
+    "p3c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c9",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Unsere Eruptionen"
+    },
+    "p3c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Eine Art von Atavismus"
+    },
+    "p3c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das Bewusstsein"
+    },
+    "p3c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vom Ziele der Wissenschaft"
+    },
+    "p3c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Zur Lehre vom Machtgefühl"
+    },
+    "p3c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c14",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Was Alles Liebe genannt wird"
+    },
+    "p3c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c15",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Aus der Ferne"
+    },
+    "p3c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c16",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ueber den Steg"
+    },
+    "p3c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c17",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Seine Armuth motiviren"
+    },
+    "p3c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c18",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Antiker Stolz"
+    },
+    "p3c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c19",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Das Böse"
+    },
+    "p3c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c20",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Würde der Thorheit"
+    },
+    "p3c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c21",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "An die Lehrer der Selbstlosigkeit"
+    },
+    "p3c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c22",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "L’ordre du jour pour le roi"
+    },
+    "p3c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c23",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Anzeichen der Corruption"
+    },
+    "p3c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c24",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Verschiedene Unzufriedenheit"
+    },
+    "p3c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c25",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nicht zur Erkenntniss vorausbestimmt"
+    },
+    "p3c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c26",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 26"
+    },
+    "p3c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c27",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Entsagende"
+    },
+    "p3c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c28",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mit seinem Besten schaden"
+    },
+    "p3c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c29",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Hinzu-Lügner"
+    },
+    "p3c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c30",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Komödienspiel der Berühmten"
+    },
+    "p3c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c31",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Handel und Adel"
+    },
+    "p3c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c32",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Unerwünschte Jünger"
+    },
+    "p3c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c33",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ausserhalb des Hörsaales"
+    },
+    "p3c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c34",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Historia abscondita"
+    },
+    "p3c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c35",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ketzerei und Hexerei"
+    },
+    "p3c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c36",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Letzte Worte"
+    },
+    "p3c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c37",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Aus drei Irrthümern"
+    },
+    "p3c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c38",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Explosiven"
+    },
+    "p3c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c39",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Veränderter Geschmack"
+    },
+    "p3c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c40",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vom Mangel der vornehmen Form"
+    },
+    "p3c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c41",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gegen die Reue"
+    },
+    "p3c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c42",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Arbeit und Langeweile"
+    },
+    "p3c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c43",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Was die Gesetze verrathen"
+    },
+    "p3c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c44",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die geglaubten Motive"
+    },
+    "p3c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c45",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Epikur"
+    },
+    "p3c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c46",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Unser Erstaunen"
+    },
+    "p3c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c47",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Von der Unterdrückung der Leidenschaften"
+    },
+    "p3c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c48",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Kenntniss der Noth"
+    },
+    "p3c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c49",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Grossmuth und Verwandtes"
+    },
+    "p3c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c50",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das Argument der Vereinsamung"
+    },
+    "p3c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c51",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wahrheitssinn"
+    },
+    "p3c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c52",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Was Andere von uns wissen"
+    },
+    "p3c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c53",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wo das Gute beginnt"
+    },
+    "p3c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c54",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Das Bewusstsein vom Scheine"
+    },
+    "p3c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c55",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der letzte Edelsinn"
+    },
+    "p3c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c56",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Begierde nach Leiden"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "An die Realisten"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gedanke 58"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 59"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Frauen und ihre Wirkung in die Ferne"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zu Ehren der Freundschaft"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Liebe"
+    },
+    "p4c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das Weib in der Musik"
+    },
+    "p4c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Skeptiker"
+    },
+    "p4c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c9",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Hingebung"
+    },
+    "p4c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c10",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Stärke der Schwachen"
+    },
+    "p4c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c11",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sich selber heucheln"
+    },
+    "p4c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c12",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wille und Willigkeit"
+    },
+    "p4c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Fähigkeit zur Rache"
+    },
+    "p4c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c14",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Herrinnen der Herren"
+    },
+    "p4c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c15",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Von der weiblichen Keuschheit"
+    },
+    "p4c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c16",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Mütter"
+    },
+    "p4c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c17",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Heilige Grausamkeit"
+    },
+    "p4c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c18",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Erfolglosen"
+    },
+    "p4c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c19",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das dritte Geschlecht"
+    },
+    "p4c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c20",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die grösste Gefahr"
+    },
+    "p4c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c21",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das Thier mit gutem Gewissen"
+    },
+    "p4c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c22",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wofür wir dankbar sein sollen"
+    },
+    "p4c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c23",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Reiz der Unvollkommenheit"
+    },
+    "p4c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c24",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Kunst und Natur"
+    },
+    "p4c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c25",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Griechischer Geschmack"
+    },
+    "p4c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c26",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der esprit ungriechisch"
+    },
+    "p4c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c27",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Uebersetzungen"
+    },
+    "p4c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c28",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vom Ursprunge der Poesie"
+    },
+    "p4c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c29",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das Gute und das Schöne"
+    },
+    "p4c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c30",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vom Theater"
+    },
+    "p4c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c31",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Von der Eitelkeit der Künstler"
+    },
+    "p4c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c32",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Ernst um die Wahrheit"
+    },
+    "p4c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c33",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Jetzt und ehedem"
+    },
+    "p4c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c34",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Lichter und Schatten"
+    },
+    "p4c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c35",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vorsicht"
+    },
+    "p4c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c36",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Prosa und Poesie"
+    },
+    "p4c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c37",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 93"
+    },
+    "p4c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c38",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wachsthum nach dem Tode"
+    },
+    "p4c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c39",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Chamfort"
+    },
+    "p4c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c40",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Zwei Redner"
+    },
+    "p4c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c41",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Von der Geschwätzigkeit der Schriftsteller"
+    },
+    "p4c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c42",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zum Ruhme Shakespeare’s"
+    },
+    "p4c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c43",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Anhänger Schopenhauer’s"
+    },
+    "p4c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c44",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Huldigen lernen"
+    },
+    "p4c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c45",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Voltaire"
+    },
+    "p4c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c46",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ein Wort für die Philologen"
+    },
+    "p4c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c47",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Von der deutschen Musik"
+    },
+    "p4c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c48",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vom Klange der deutschen Sprache"
+    },
+    "p4c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c49",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Deutschen als Künstler"
+    },
+    "p4c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c50",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Musik als Fürsprecherin"
+    },
+    "p4c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c51",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Unsere letzte Dankbarkeit gegen die Kunst"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Neue Kämpfe"
+    },
+    "p5c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Hüten wir uns"
+    },
+    "p5c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c3",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ursprung der Erkenntniss"
+    },
+    "p5c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c4",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Herkunft des Logischen"
+    },
+    "p5c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ursache und Wirkung"
+    },
+    "p5c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zur Lehre von den Giften"
+    },
+    "p5c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Umfang des Moralischen"
+    },
+    "p5c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c8",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die vier Irrthümer"
+    },
+    "p5c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Heerden-Instinct"
+    },
+    "p5c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Heerden-Gewissensbiss"
+    },
+    "p5c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wohlwollen"
+    },
+    "p5c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c12",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 119"
+    },
+    "p5c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c13",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gesundheit der Seele"
+    },
+    "p5c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c14",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Das Leben kein Argument"
+    },
+    "p5c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c15",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die moralische Skepsis im Christenthum"
+    },
+    "p5c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c16",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Erkenntniss mehr, als ein Mittel"
+    },
+    "p5c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c17",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Im Horizont des Unendlichen"
+    },
+    "p5c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c18",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der tolle Mensch"
+    },
+    "p5c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c19",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mystische Erklärungen"
+    },
+    "p5c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c20",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Nachwirkung der ältesten Religiosität"
+    },
+    "p5c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c21",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Werth des Gebetes"
+    },
+    "p5c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c22",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Bedingungen Gottes"
+    },
+    "p5c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c23",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ein gefährlicher Entschluss"
+    },
+    "p5c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c24",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Christenthum und Selbstmord"
+    },
+    "p5c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c25",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gegen das Christenthum"
+    },
+    "p5c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c26",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Grundsatz"
+    },
+    "p5c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c27",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Pessimisten als Opfer"
+    },
+    "p5c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c28",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Herkunft der Sünde"
+    },
+    "p5c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c29",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das auserwählte Volk"
+    },
+    "p5c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c30",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Im Gleichniss gesprochen"
+    },
+    "p5c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c31",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Irrthum Christi"
+    },
+    "p5c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c32",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Farbe der Leidenschaften"
+    },
+    "p5c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c33",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Zu jüdisch"
+    },
+    "p5c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c34",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zu orientalisch"
+    },
+    "p5c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c35",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Räucherwerk"
+    },
+    "p5c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c36",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Grösster Nutzen des Polytheismus"
+    },
+    "p5c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c37",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Religionskriege"
+    },
+    "p5c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c38",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gefahr der Vegetarianer"
+    },
+    "p5c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c39",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Deutsche Hoffnungen"
+    },
+    "p5c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c40",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Frage und Antwort"
+    },
+    "p5c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c41",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wo die Reformationen entstehen"
+    },
+    "p5c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c42",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Misslingen der Reformationen"
+    },
+    "p5c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c43",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zur Kritik der Heiligen"
+    },
+    "p5c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c44",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vom Ursprunge der Religion"
+    },
+    "p5c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c45",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die grösste Veränderung"
+    },
+    "p5c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c46",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Homo poeta"
+    },
+    "p5c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c47",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Verschiedene Gefährlichkeit des Lebens"
+    },
+    "p5c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c48",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Was uns fehlt"
+    },
+    "p5c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c49",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Einflussreichste"
+    },
+    "p5c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c50",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mentiri"
+    },
+    "p5c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c51",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Unbequeme Eigenschaft"
+    },
+    "p5c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c52",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Jede Tugend hat ihre Zeit"
+    },
+    "p5c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c53",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Verkehre mit Tugenden"
+    },
+    "p5c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c54",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "An die Liebhaber der Zeit"
+    },
+    "p5c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c55",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Egoismus"
+    },
+    "p5c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c56",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nach einem grossen Siege"
+    },
+    "p5c57": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c57",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Ruhesuchenden"
+    },
+    "p5c58": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c58",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vom Glücke der Entsagenden"
+    },
+    "p5c59": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c59",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Immer in unserer Gesellschaft"
+    },
+    "p5c60": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c60",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Misanthropie und Liebe"
+    },
+    "p5c61": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c61",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Von einem Kranken"
+    },
+    "p5c62": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c62",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Offene Feinde"
+    },
+    "p5c63": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c63",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Mit der Menge"
+    },
+    "p5c64": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c64",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ruhm"
+    },
+    "p5c65": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c65",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Geschmacks-Verderber"
+    },
+    "p5c66": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c66",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Tief sein und tief scheinen"
+    },
+    "p5c67": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c67",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Abseits"
+    },
+    "p5c68": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c68",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Von der Beredtsamkeit"
+    },
+    "p5c69": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c69",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mitleiden"
+    },
+    "p5c70": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c70",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gedanke 177"
+    },
+    "p5c71": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c71",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zur moralischen Aufklärung"
+    },
+    "p5c72": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c72",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanken"
+    },
+    "p5c73": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c73",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die gute Zeit der freien Geister"
+    },
+    "p5c74": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c74",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Folgen und Vorangehen"
+    },
+    "p5c75": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c75",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "In der Einsamkeit"
+    },
+    "p5c76": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c76",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Musik der besten Zukunft"
+    },
+    "p5c77": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c77",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Justiz"
+    },
+    "p5c78": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c78",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Arm"
+    },
+    "p5c79": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c79",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Schlechtes Gewissen"
+    },
+    "p5c80": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c80",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das Beleidigende im Vortrage"
+    },
+    "p5c81": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c81",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Arbeit"
+    },
+    "p5c82": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c82",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Denker"
+    },
+    "p5c83": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c83",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gegen die Lobenden"
+    },
+    "p5c84": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c84",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gegen manche Vertheidigung"
+    },
+    "p5c85": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c85",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Gutmüthigen"
+    },
+    "p5c86": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c86",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Kant’s Witz"
+    },
+    "p5c87": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c87",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gedanke 194"
+    },
+    "p5c88": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c88",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gedanke 195"
+    },
+    "p5c89": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c89",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Grenze unseres Hörsinns"
+    },
+    "p5c90": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c90",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gedanke 197"
+    },
+    "p5c91": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c91",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Verdruss des Stolzen"
+    },
+    "p5c92": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c92",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Freigebigkeit"
+    },
+    "p5c93": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c93",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Lachen"
+    },
+    "p5c94": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c94",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Beifall"
+    },
+    "p5c95": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c95",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ein Verschwender"
+    },
+    "p5c96": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c96",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Hic niger est"
+    },
+    "p5c97": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c97",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Bettler und die Höflichkeit"
+    },
+    "p5c98": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c98",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Bedürfniss"
+    },
+    "p5c99": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c99",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Beim Regen"
+    },
+    "p5c100": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c100",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Neidbold"
+    },
+    "p5c101": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c101",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 208"
+    },
+    "p5c102": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c102",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Eine Art, nach Gründen zu fragen"
+    },
+    "p5c103": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c103",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Maass im Fleisse"
+    },
+    "p5c104": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c104",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Geheime Feinde"
+    },
+    "p5c105": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c105",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sich nicht täuschen lassen"
+    },
+    "p5c106": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c106",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Weg zum Glücke"
+    },
+    "p5c107": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c107",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Glaube macht selig"
+    },
+    "p5c108": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c108",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ideal und Stoff"
+    },
+    "p5c109": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c109",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gefahr in der Stimme"
+    },
+    "p5c110": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c110",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ursache und Wirkung"
+    },
+    "p5c111": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c111",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Meine Antipathie"
+    },
+    "p5c112": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c112",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zweck der Strafe"
+    },
+    "p5c113": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c113",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Opfer"
+    },
+    "p5c114": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c114",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Schonung"
+    },
+    "p5c115": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c115",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Dichter und Lügner"
+    },
+    "p5c116": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c116",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vicariat der Sinne"
+    },
+    "p5c117": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c117",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Kritik der Thiere"
+    },
+    "p5c118": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c118",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Natürlichen"
+    },
+    "p5c119": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c119",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Misstrauischen und der Stil"
+    },
+    "p5c120": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c120",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Fehlschluss, Fehlschuss"
+    },
+    "p5c121": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c121",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gegen die Vermittelnden"
+    },
+    "p5c122": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c122",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Trotz und Treue"
+    },
+    "p5c123": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c123",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Mangel an Schweigsamkeit"
+    },
+    "p5c124": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c124",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 231"
+    },
+    "p5c125": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c125",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Träumen"
+    },
+    "p5c126": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c126",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gefährlichster Gesichtspunct"
+    },
+    "p5c127": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c127",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Trostrede eines Musicanten"
+    },
+    "p5c128": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c128",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Geist und Charakter"
+    },
+    "p5c129": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c129",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Um die Menge zu bewegen"
+    },
+    "p5c130": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c130",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Höfliche"
+    },
+    "p5c131": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c131",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Neidlos"
+    },
+    "p5c132": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c132",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Freudlose"
+    },
+    "p5c133": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c133",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Am Meere"
+    },
+    "p5c134": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c134",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Werk und Künstler"
+    },
+    "p5c135": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c135",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Suum cuique"
+    },
+    "p5c136": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c136",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 243"
+    },
+    "p5c137": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c137",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanken und Worte"
+    },
+    "p5c138": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c138",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Lob in der Wahl"
+    },
+    "p5c139": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c139",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Mathematik"
+    },
+    "p5c140": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c140",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gewohnheit"
+    },
+    "p5c141": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c141",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Bücher"
+    },
+    "p5c142": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c142",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Seufzer des Erkennenden"
+    },
+    "p5c143": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c143",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Schuld"
+    },
+    "p5c144": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c144",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Verkannte Leidende"
+    },
+    "p5c145": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c145",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Lieber schuldig"
+    },
+    "p5c146": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c146",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Immer zu Hause"
+    },
+    "p5c147": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c147",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gegen die Verlegenheit"
+    },
+    "p5c148": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c148",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Nachahmer"
+    },
+    "p5c149": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c149",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Hautlichkeit"
+    },
+    "p5c150": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c150",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Aus der Erfahrung"
+    },
+    "p5c151": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c151",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Leugner des Zufalls"
+    },
+    "p5c152": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c152",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Aus dem Paradiese"
+    },
+    "p5c153": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c153",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ein Mal eins"
+    },
+    "p5c154": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c154",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Originalität"
+    },
+    "p5c155": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c155",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sub specie aeterni"
+    },
+    "p5c156": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c156",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ohne Eitelkeit"
+    },
+    "p5c157": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c157",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Was wir thun"
+    },
+    "p5c158": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c158",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Letzte Skepsis"
+    },
+    "p5c159": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c159",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wo Grausamkeit noth thut"
+    },
+    "p5c160": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c160",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mit einem grossen Ziele"
+    },
+    "p5c161": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c161",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 268"
+    },
+    "p5c162": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c162",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 269"
+    },
+    "p5c163": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c163",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Was sagt dein Gewissen?— “Du sollst der werden, der du bist.”"
+    },
+    "p5c164": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c164",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wo liegen deine grössten Gefahren?— Im Mitleiden."
+    },
+    "p5c165": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c165",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Was liebst du an Anderen?— Meine Hoffnungen."
+    },
+    "p5c166": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c166",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wen nennst du schlecht?— Den, der immer beschämen will."
+    },
+    "p5c167": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c167",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Was ist dir das Menschlichste?— Jemandem Scham ersparen."
+    },
+    "p5c168": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c168",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 275"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sanctus Januarius"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zum neuen Jahre"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Persönliche Providenz"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Gedanke an den Tod"
+    },
+    "p6c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Sternen-Freundschaft"
+    },
+    "p6c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c6",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Architektur der Erkennenden"
+    },
+    "p6c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c7",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das Ende zu finden wissen"
+    },
+    "p6c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c8",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Gang"
+    },
+    "p6c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vorbereitende Menschen"
+    },
+    "p6c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Glaube an sich"
+    },
+    "p6c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gedanke 285"
+    },
+    "p6c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zwischenrede"
+    },
+    "p6c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c13",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Lust an der Blindheit"
+    },
+    "p6c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c14",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Hohe Stimmungen"
+    },
+    "p6c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c15",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gedanke 289"
+    },
+    "p6c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c16",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Eins ist Noth"
+    },
+    "p6c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c17",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Genua"
+    },
+    "p6c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c18",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "An die Moral-Prediger"
+    },
+    "p6c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c19",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Unsere Luft"
+    },
+    "p6c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c20",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gegen die Verleumder der Natur"
+    },
+    "p6c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c21",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Kurze Gewohnheiten"
+    },
+    "p6c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c22",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der feste Ruf"
+    },
+    "p6c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c23",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Widersprechen können"
+    },
+    "p6c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c24",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Seufzer"
+    },
+    "p6c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c25",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Was man den Künstlern ablernen soll"
+    },
+    "p6c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c26",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Vorspiele der Wissenschaft"
+    },
+    "p6c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c27",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wahn der Contemplativen"
+    },
+    "p6c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c28",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gefahr des Glücklichsten"
+    },
+    "p6c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c29",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zwei Glückliche"
+    },
+    "p6c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c30",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Indem wir thun, lassen wir"
+    },
+    "p6c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c31",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Selbstbeherrschung"
+    },
+    "p6c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c32",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Stoiker und Epikureer"
+    },
+    "p6c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c33",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zu Gunsten der Kritik"
+    },
+    "p6c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c34",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die Geschichte jedes Tages"
+    },
+    "p6c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c35",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Aus der siebenten Einsamkeit"
+    },
+    "p6c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c36",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wille und Welle"
+    },
+    "p6c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c37",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gebrochenes Licht"
+    },
+    "p6c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c38",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Mein Hund"
+    },
+    "p6c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c39",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Kein Marterbild"
+    },
+    "p6c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c40",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Neue Hausthiere"
+    },
+    "p6c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c41",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Vom letzten Stündlein"
+    },
+    "p6c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c42",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Prophetische Menschen"
+    },
+    "p6c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c43",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Rückblick"
+    },
+    "p6c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c44",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Weisheit im Schmerz"
+    },
+    "p6c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c45",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Als Interpreten unserer Erlebnisse"
+    },
+    "p6c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c46",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Beim Wiedersehen"
+    },
+    "p6c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c47",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Neue Vorsicht"
+    },
+    "p6c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c48",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gleichniss"
+    },
+    "p6c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c49",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Glück im Schicksal"
+    },
+    "p6c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c50",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "In media vita"
+    },
+    "p6c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c51",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Was zur Grösse gehört"
+    },
+    "p6c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c52",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Seelen-Aerzte und der Schmerz"
+    },
+    "p6c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c53",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ernst nehmen"
+    },
+    "p6c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c54",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Dummheit Schaden thun"
+    },
+    "p6c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c55",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Musse und Müssiggang"
+    },
+    "p6c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c56",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Beifall"
+    },
+    "p6c57": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c57",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Lieber taub, als betäubt"
+    },
+    "p6c58": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c58",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die böse Stunde"
+    },
+    "p6c59": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c59",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Was heisst erkennen"
+    },
+    "p6c60": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c60",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Man muss lieben lernen"
+    },
+    "p6c61": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c61",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Hoch die Physik"
+    },
+    "p6c62": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c62",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Geiz der Natur"
+    },
+    "p6c63": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c63",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Gedanke 337"
+    },
+    "p6c64": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c64",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Wille zum Leiden und die Mitleidigen"
+    },
+    "p6c65": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c65",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vita femina"
+    },
+    "p6c66": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c66",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der sterbende Sokrates"
+    },
+    "p6c67": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c67",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Das grösste Schwergewicht"
+    },
+    "p6c68": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c68",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Incipit tragoedia"
+    },
+    "p7c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wir Furchtlosen — Motto"
+    },
+    "p7c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Was es mit unserer Heiterkeit auf sich hat"
+    },
+    "p7c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c3",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Inwiefern auch wir noch fromm sind"
+    },
+    "p7c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Moral als Problem"
+    },
+    "p7c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c5",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Unser Fragezeichen"
+    },
+    "p7c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Gläubigen und ihr Bedürfniss nach Glauben"
+    },
+    "p7c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Von der Herkunft der Gelehrten"
+    },
+    "p7c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c8",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Noch einmal die Herkunft der Gelehrten"
+    },
+    "p7c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c9",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zu Ehren der homines religiosi"
+    },
+    "p7c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c10",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zu Ehren der priesterlichen Naturen"
+    },
+    "p7c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c11",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Inwiefern Moral kaum entbehrlich ist"
+    },
+    "p7c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c12",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vom Ursprung der Religionen"
+    },
+    "p7c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c13",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 354"
+    },
+    "p7c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c14",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 355"
+    },
+    "p7c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c15",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Inwiefern es in Europa immer ”künstlerischer“ zugehn wird"
+    },
+    "p7c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c16",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gedanke 357"
+    },
+    "p7c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c17",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Bauernaufstand des Geistes"
+    },
+    "p7c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c18",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Rache am Geist und andere Hintergründe der Moral"
+    },
+    "p7c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c19",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Zwei Arten Ursache, die man verwechselt"
+    },
+    "p7c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c20",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vom Probleme des Schauspielers"
+    },
+    "p7c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c21",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Unser Glaube an eine Vermännlichung Europa’s"
+    },
+    "p7c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c22",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wie jedes Geschlecht über die Liebe sein Vorurtheil hat"
+    },
+    "p7c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c23",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Einsiedler redet"
+    },
+    "p7c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c24",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Einsiedler spricht noch einmal"
+    },
+    "p7c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c25",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Angesichts eines gelehrten Buches"
+    },
+    "p7c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c26",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wie man zuerst bei Kunstwerken zu unterscheiden hat"
+    },
+    "p7c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c27",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Cyniker redet"
+    },
+    "p7c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c28",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Unser Nebeneinander"
+    },
+    "p7c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c29",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Gedanke 370"
+    },
+    "p7c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c30",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wir Unverständlichen"
+    },
+    "p7c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c31",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Warum wir keine Idealisten sind"
+    },
+    "p7c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c32",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "“Wissenschaft“ als Vorurtheil"
+    },
+    "p7c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c33",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gedanke 374"
+    },
+    "p7c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c34",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Warum wir Epikureer scheinen"
+    },
+    "p7c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c35",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Unsre langsamen Zeiten"
+    },
+    "p7c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c36",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wir Heimatlosen"
+    },
+    "p7c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c37",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Gedanke 378"
+    },
+    "p7c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c38",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zwischenrede des Narren"
+    },
+    "p7c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c39",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "“Der Wanderer“ redet"
+    },
+    "p7c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c40",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zur Frage der Verständlichkeit"
+    },
+    "p7c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c41",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die grosse Gesundheit"
+    },
+    "p7c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c42",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Epilog"
+    },
+    "p8c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Lieder des Prinzen Vogelfrei"
+    }
+  }
+}

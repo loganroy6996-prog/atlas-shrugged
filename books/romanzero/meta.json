@@ -1,0 +1,19 @@
+{
+  "title": "Romanzero",
+  "author": "Heinrich Heine",
+  "year": "1851",
+  "tagline": "Gedichte in drei Büchern",
+  "blurb": "Heinrich Heines späte Gedichtsammlung, einschließlich des Nachworts.",
+  "accent": "#be8eaf",
+  "subjects": [
+    "poetry"
+  ],
+  "language": "de",
+  "slug": "romanzero",
+  "theme": "romanzero",
+  "source_file": "romanzero.epub",
+  "source_sha256": "29518b299ff3f981df3d2f407abbf7d1072a9387f2c8b156ab23e2bf7fbb3b76",
+  "chapters": 49,
+  "words": 25114,
+  "parts": 3
+}

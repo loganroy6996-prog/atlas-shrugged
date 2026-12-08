@@ -1,0 +1,374 @@
+{
+  "title": "Romanzero",
+  "author": "Heinrich Heine",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "I",
+      "name": "Historien",
+      "subtitle": "Historien",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Erstes Buch",
+          "roman": "1",
+          "title": "Erstes Buch",
+          "word_count": 41
+        },
+        {
+          "id": "p1c2",
+          "number_label": "Rhampsenit",
+          "roman": "2",
+          "title": "Rhampsenit",
+          "word_count": 350
+        },
+        {
+          "id": "p1c3",
+          "number_label": "Der weiße Elefant",
+          "roman": "3",
+          "title": "Der weiße Elefant",
+          "word_count": 1009
+        },
+        {
+          "id": "p1c4",
+          "number_label": "Schelm von Bergen",
+          "roman": "4",
+          "title": "Schelm von Bergen",
+          "word_count": 297
+        },
+        {
+          "id": "p1c5",
+          "number_label": "Valkyren",
+          "roman": "5",
+          "title": "Valkyren",
+          "word_count": 125
+        },
+        {
+          "id": "p1c6",
+          "number_label": "Schlachtfeld bei Hastings",
+          "roman": "6",
+          "title": "Schlachtfeld bei Hastings",
+          "word_count": 639
+        },
+        {
+          "id": "p1c7",
+          "number_label": "Karl I.",
+          "roman": "7",
+          "title": "Karl I.",
+          "word_count": 216
+        },
+        {
+          "id": "p1c8",
+          "number_label": "Maria Antoinette",
+          "roman": "8",
+          "title": "Maria Antoinette",
+          "word_count": 294
+        },
+        {
+          "id": "p1c9",
+          "number_label": "Pomare",
+          "roman": "I",
+          "title": "Pomare",
+          "word_count": 473
+        },
+        {
+          "id": "p1c10",
+          "number_label": "Der Apollogott",
+          "roman": "I",
+          "title": "Der Apollogott",
+          "word_count": 648
+        },
+        {
+          "id": "p1c11",
+          "number_label": "Kleines Volk",
+          "roman": "11",
+          "title": "Kleines Volk",
+          "word_count": 174
+        },
+        {
+          "id": "p1c12",
+          "number_label": "Zwei Ritter",
+          "roman": "12",
+          "title": "Zwei Ritter",
+          "word_count": 261
+        },
+        {
+          "id": "p1c13",
+          "number_label": "Das goldne Kalb",
+          "roman": "13",
+          "title": "Das goldne Kalb",
+          "word_count": 75
+        },
+        {
+          "id": "p1c14",
+          "number_label": "König David",
+          "roman": "14",
+          "title": "König David",
+          "word_count": 93
+        },
+        {
+          "id": "p1c15",
+          "number_label": "König Richard",
+          "roman": "15",
+          "title": "König Richard",
+          "word_count": 88
+        },
+        {
+          "id": "p1c16",
+          "number_label": "Der Asra",
+          "roman": "16",
+          "title": "Der Asra",
+          "word_count": 81
+        },
+        {
+          "id": "p1c17",
+          "number_label": "Himmelsbräute",
+          "roman": "17",
+          "title": "Himmelsbräute",
+          "word_count": 227
+        },
+        {
+          "id": "p1c18",
+          "number_label": "Pfalzgräfin Jutta",
+          "roman": "18",
+          "title": "Pfalzgräfin Jutta",
+          "word_count": 112
+        },
+        {
+          "id": "p1c19",
+          "number_label": "Der Mohrenkönig",
+          "roman": "19",
+          "title": "Der Mohrenkönig",
+          "word_count": 317
+        },
+        {
+          "id": "p1c20",
+          "number_label": "Geoffroy Rudèl und Melisande von Tripoli",
+          "roman": "20",
+          "title": "Geoffroy Rudèl und Melisande von Tripoli",
+          "word_count": 330
+        },
+        {
+          "id": "p1c21",
+          "number_label": "Der Dichter Firdusi",
+          "roman": "I",
+          "title": "Der Dichter Firdusi",
+          "word_count": 795
+        },
+        {
+          "id": "p1c22",
+          "number_label": "Nächtliche Fahrt",
+          "roman": "22",
+          "title": "Nächtliche Fahrt",
+          "word_count": 249
+        },
+        {
+          "id": "p1c23",
+          "number_label": "Vitzliputzli",
+          "roman": "I",
+          "title": "Vitzliputzli",
+          "word_count": 2772
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "roman": "II",
+      "name": "Lamentationen",
+      "subtitle": "Lamentationen",
+      "chapters": [
+        {
+          "id": "p2c1",
+          "number_label": "Zweites Buch",
+          "roman": "1",
+          "title": "Zweites Buch",
+          "word_count": 52
+        },
+        {
+          "id": "p2c2",
+          "number_label": "Waldeinsamkeit",
+          "roman": "2",
+          "title": "Waldeinsamkeit",
+          "word_count": 933
+        },
+        {
+          "id": "p2c3",
+          "number_label": "Spanische Atriden",
+          "roman": "3",
+          "title": "Spanische Atriden",
+          "word_count": 1333
+        },
+        {
+          "id": "p2c4",
+          "number_label": "Der Ex-Lebendige",
+          "roman": "4",
+          "title": "Der Ex-Lebendige",
+          "word_count": 106
+        },
+        {
+          "id": "p2c5",
+          "number_label": "Der Ex-Nachtwächter",
+          "roman": "5",
+          "title": "Der Ex-Nachtwächter",
+          "word_count": 577
+        },
+        {
+          "id": "p2c6",
+          "number_label": "Plateniden",
+          "roman": "6",
+          "title": "Plateniden",
+          "word_count": 130
+        },
+        {
+          "id": "p2c7",
+          "number_label": "Mythologie",
+          "roman": "7",
+          "title": "Mythologie",
+          "word_count": 58
+        },
+        {
+          "id": "p2c8",
+          "number_label": "In Mathildens Stammbuch",
+          "roman": "8",
+          "title": "In Mathildens Stammbuch",
+          "word_count": 62
+        },
+        {
+          "id": "p2c9",
+          "number_label": "An die Jungen",
+          "roman": "9",
+          "title": "An die Jungen",
+          "word_count": 73
+        },
+        {
+          "id": "p2c10",
+          "number_label": "Der Ungläubige",
+          "roman": "10",
+          "title": "Der Ungläubige",
+          "word_count": 83
+        },
+        {
+          "id": "p2c11",
+          "number_label": "K.-Jammer",
+          "roman": "11",
+          "title": "K.-Jammer",
+          "word_count": 37
+        },
+        {
+          "id": "p2c12",
+          "number_label": "Zum Hausfrieden",
+          "roman": "12",
+          "title": "Zum Hausfrieden",
+          "word_count": 44
+        },
+        {
+          "id": "p2c13",
+          "number_label": "Jetzt wohin?",
+          "roman": "13",
+          "title": "Jetzt wohin?",
+          "word_count": 177
+        },
+        {
+          "id": "p2c14",
+          "number_label": "Altes Lied",
+          "roman": "14",
+          "title": "Altes Lied",
+          "word_count": 114
+        },
+        {
+          "id": "p2c15",
+          "number_label": "Solidität",
+          "roman": "15",
+          "title": "Solidität",
+          "word_count": 64
+        },
+        {
+          "id": "p2c16",
+          "number_label": "Alte Rose",
+          "roman": "16",
+          "title": "Alte Rose",
+          "word_count": 106
+        },
+        {
+          "id": "p2c17",
+          "number_label": "Auto-da-fé",
+          "roman": "17",
+          "title": "Auto-da-fé",
+          "word_count": 74
+        },
+        {
+          "id": "p2c18",
+          "number_label": "Lazarus",
+          "roman": "18",
+          "title": "Lazarus",
+          "word_count": 2391
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "roman": "III",
+      "name": "Hebräische Melodien",
+      "subtitle": "Hebräische Melodien",
+      "chapters": [
+        {
+          "id": "p3c1",
+          "number_label": "Drittes Buch",
+          "roman": "1",
+          "title": "Drittes Buch",
+          "word_count": 45
+        },
+        {
+          "id": "p3c2",
+          "number_label": "Prinzessin Sabbath",
+          "roman": "2",
+          "title": "Prinzessin Sabbath",
+          "word_count": 676
+        },
+        {
+          "id": "p3c3",
+          "number_label": "Jehuda ben Halevy",
+          "roman": "I",
+          "title": "Jehuda ben Halevy",
+          "word_count": 798
+        },
+        {
+          "id": "p3c4",
+          "number_label": "Kapitel 46",
+          "roman": "II",
+          "title": "Kapitel 46",
+          "word_count": 866
+        },
+        {
+          "id": "p3c5",
+          "number_label": "Kapitel 47",
+          "roman": "III",
+          "title": "Kapitel 47",
+          "word_count": 1093
+        },
+        {
+          "id": "p3c6",
+          "number_label": "Kapitel 48",
+          "roman": "IV",
+          "title": "Kapitel 48",
+          "word_count": 1302
+        },
+        {
+          "id": "p3c7",
+          "number_label": "Disputation",
+          "roman": "7",
+          "title": "Disputation",
+          "word_count": 2033
+        },
+        {
+          "id": "p3c8",
+          "number_label": "Nachwort zum »Romanzero«",
+          "roman": "8",
+          "title": "Nachwort zum »Romanzero«",
+          "word_count": 2221
+        }
+      ]
+    }
+  ]
+}

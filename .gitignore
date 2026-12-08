@@ -13,13 +13,12 @@ __pycache__/
 # Build output
 _site/
 dist/
-# Regenerated Atlas intermediate from text.txt
-/data/
 
-# Large source dumps (optional local only; site uses books/*/data)
+# Local source material and extraction output
 raw_extract/
 *.pdf
 *.epub
+/dr_faust.txt
 
 # Optional local env
 .env

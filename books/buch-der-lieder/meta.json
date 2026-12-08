@@ -1,0 +1,19 @@
+{
+  "title": "Buch der Lieder",
+  "author": "Heinrich Heine",
+  "year": "1827",
+  "tagline": "Gedichte aus Heines frühen Sammlungen",
+  "blurb": "Heinrich Heines Gedichtsammlung in der deutschen Originalsprache.",
+  "accent": "#d7838c",
+  "subjects": [
+    "poetry"
+  ],
+  "language": "de",
+  "slug": "buch-der-lieder",
+  "theme": "buch-der-lieder",
+  "source_file": "heinrich-heine-buch-der-lieder.epub",
+  "source_sha256": "7fdd3125c1b5b7e50155f6547da66e789ab7c19f6c5c233de12044f570855de5",
+  "chapters": 224,
+  "words": 29388,
+  "parts": 10
+}

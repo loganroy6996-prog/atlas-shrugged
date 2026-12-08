@@ -1,0 +1,226 @@
+{
+  "title": "Einführung in die Systemtheorie",
+  "author": "Niklas Luhmann",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "Vorwort",
+      "name": "Vorwort",
+      "subtitle": "Vorwort",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Vorwort",
+          "roman": "V",
+          "title": "Vorwort",
+          "word_count": 1124
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "roman": "I",
+      "name": "I. Soziologie und Systemtheorie",
+      "subtitle": "I. Soziologie und Systemtheorie",
+      "chapters": [
+        {
+          "id": "p2c1",
+          "number_label": "Funktionalismus der Systemerhaltung",
+          "roman": "1",
+          "title": "Funktionalismus der Systemerhaltung",
+          "word_count": 2171
+        },
+        {
+          "id": "p2c2",
+          "number_label": "Parsons",
+          "roman": "2",
+          "title": "Parsons",
+          "word_count": 6814
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "roman": "II",
+      "name": "II. Allgemeine Systemtheorie",
+      "subtitle": "II. Allgemeine Systemtheorie",
+      "chapters": [
+        {
+          "id": "p3c1",
+          "number_label": "Theorie offener Systeme",
+          "roman": "1",
+          "title": "Theorie offener Systeme",
+          "word_count": 7874
+        },
+        {
+          "id": "p3c2",
+          "number_label": "System als Differenz (Formanalyse)",
+          "roman": "2",
+          "title": "System als Differenz (Formanalyse)",
+          "word_count": 8224
+        },
+        {
+          "id": "p3c3",
+          "number_label": "Operative Geschlossenheit",
+          "roman": "3",
+          "title": "Operative Geschlossenheit",
+          "word_count": 3057
+        },
+        {
+          "id": "p3c4",
+          "number_label": "Selbstorganisation, Autopoiesis",
+          "roman": "4",
+          "title": "Selbstorganisation, Autopoiesis",
+          "word_count": 5814
+        },
+        {
+          "id": "p3c5",
+          "number_label": "Strukturelle Kopplung",
+          "roman": "5",
+          "title": "Strukturelle Kopplung",
+          "word_count": 7888
+        },
+        {
+          "id": "p3c6",
+          "number_label": "Beobachten",
+          "roman": "6",
+          "title": "Beobachten",
+          "word_count": 8641
+        },
+        {
+          "id": "p3c7",
+          "number_label": "Reentry",
+          "roman": "7",
+          "title": "Reentry",
+          "word_count": 243
+        },
+        {
+          "id": "p3c8",
+          "number_label": "Komplexität",
+          "roman": "8",
+          "title": "Komplexität",
+          "word_count": 4756
+        },
+        {
+          "id": "p3c9",
+          "number_label": "Idee der Rationalität",
+          "roman": "9",
+          "title": "Idee der Rationalität",
+          "word_count": 3875
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "roman": "III",
+      "name": "III. Zeit",
+      "subtitle": "III. Zeit",
+      "chapters": [
+        {
+          "id": "p4c1",
+          "number_label": "Zeit",
+          "roman": "1",
+          "title": "Zeit",
+          "word_count": 8446
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "roman": "IV",
+      "name": "IV. Sinn",
+      "subtitle": "IV. Sinn",
+      "chapters": [
+        {
+          "id": "p5c1",
+          "number_label": "Sinn",
+          "roman": "1",
+          "title": "Sinn",
+          "word_count": 8861
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "roman": "V",
+      "name": "V. Psychische und soziale Systeme",
+      "subtitle": "V. Psychische und soziale Systeme",
+      "chapters": [
+        {
+          "id": "p6c1",
+          "number_label": "Probleme der Handlungstheorie",
+          "roman": "1",
+          "title": "Probleme der Handlungstheorie",
+          "word_count": 3539
+        },
+        {
+          "id": "p6c2",
+          "number_label": "Zwei Operationsweisen der Autopoiesis",
+          "roman": "2",
+          "title": "Zwei Operationsweisen der Autopoiesis",
+          "word_count": 10519
+        }
+      ]
+    },
+    {
+      "id": "part-7",
+      "roman": "VI",
+      "name": "VI. Kommunikation als selbstbeobachtende Operation",
+      "subtitle": "VI. Kommunikation als selbstbeobachtende Operation",
+      "chapters": [
+        {
+          "id": "p7c1",
+          "number_label": "Kommunikation als selbstbeobachtende Operation",
+          "roman": "1",
+          "title": "Kommunikation als selbstbeobachtende Operation",
+          "word_count": 9143
+        }
+      ]
+    },
+    {
+      "id": "part-8",
+      "roman": "VII",
+      "name": "VII. Doppelte Kontingenz, Struktur, Konflikt",
+      "subtitle": "VII. Doppelte Kontingenz, Struktur, Konflikt",
+      "chapters": [
+        {
+          "id": "p8c1",
+          "number_label": "Doppelte Kontingenz, Struktur, Konflikt",
+          "roman": "1",
+          "title": "Doppelte Kontingenz, Struktur, Konflikt",
+          "word_count": 9504
+        }
+      ]
+    },
+    {
+      "id": "part-9",
+      "roman": "Anhang",
+      "name": "Anhang",
+      "subtitle": "Anhang",
+      "chapters": [
+        {
+          "id": "p9c1",
+          "number_label": "Anmerkungen",
+          "roman": "A",
+          "title": "Anmerkungen",
+          "word_count": 3940
+        },
+        {
+          "id": "p9c2",
+          "number_label": "Index",
+          "roman": "I",
+          "title": "Index",
+          "word_count": 469
+        },
+        {
+          "id": "p9c3",
+          "number_label": "Über den Autor",
+          "roman": "A",
+          "title": "Über den Autor",
+          "word_count": 118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Die romantische Schule",
+  "author": "Heinrich Heine",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "I",
+      "name": "Text",
+      "subtitle": "Text",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Vorbericht zur ersten Auflage",
+          "roman": "1",
+          "title": "Vorbericht zur ersten Auflage",
+          "word_count": 551
+        },
+        {
+          "id": "p1c2",
+          "number_label": "Vorrede zur ersten Auflage",
+          "roman": "2",
+          "title": "Vorrede zur ersten Auflage",
+          "word_count": 216
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "roman": "II",
+      "name": "Erstes Buch",
+      "subtitle": "Erstes Buch",
+      "chapters": [
+        {
+          "id": "p2c1",
+          "number_label": "Erstes Buch",
+          "roman": "1",
+          "title": "Erstes Buch",
+          "word_count": 15028
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "roman": "III",
+      "name": "Zweites Buch",
+      "subtitle": "Zweites Buch",
+      "chapters": [
+        {
+          "id": "p3c1",
+          "number_label": "Zweites Buch",
+          "roman": "I",
+          "title": "Zweites Buch",
+          "word_count": 12511
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "roman": "IV",
+      "name": "Drittes Buch",
+      "subtitle": "Drittes Buch",
+      "chapters": [
+        {
+          "id": "p4c1",
+          "number_label": "Drittes Buch",
+          "roman": "I",
+          "title": "Drittes Buch",
+          "word_count": 15444
+        }
+      ]
+    }
+  ]
+}

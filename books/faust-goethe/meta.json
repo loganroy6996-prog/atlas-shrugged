@@ -1,0 +1,20 @@
+{
+  "title": "Faust: Der Tragödie erster Teil",
+  "author": "Johann Wolfgang von Goethe",
+  "year": "1808",
+  "tagline": "Eine Tragödie",
+  "blurb": "Goethes erster Teil der Faust-Tragödie, in der deutschen Originalsprache.",
+  "accent": "#b78365",
+  "subjects": [
+    "drama",
+    "poetry"
+  ],
+  "language": "de",
+  "slug": "faust-goethe",
+  "theme": "faust-goethe",
+  "source_file": "dr_faust.txt",
+  "source_sha256": "d1bc2614162bc21d99a6273cabebb8ddc8e8dd0fee9909bbb67f867288e18ca5",
+  "chapters": 28,
+  "words": 30535,
+  "parts": 1
+}

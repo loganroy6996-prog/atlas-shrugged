@@ -1,0 +1,67 @@
+{
+  "title": "Zur Geschichte der Religion und Philosophie in Deutschland",
+  "author": "Heinrich Heine",
+  "dedication": "",
+  "parts": [
+    {
+      "id": "part-1",
+      "roman": "I",
+      "name": "Vorrede",
+      "subtitle": "Vorrede",
+      "chapters": [
+        {
+          "id": "p1c1",
+          "number_label": "Vorrede",
+          "roman": "1",
+          "title": "Vorrede",
+          "word_count": 153
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "roman": "II",
+      "name": "Erstes Buch",
+      "subtitle": "Erstes Buch",
+      "chapters": [
+        {
+          "id": "p2c1",
+          "number_label": "Erstes Buch",
+          "roman": "1",
+          "title": "Erstes Buch",
+          "word_count": 11585
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "roman": "III",
+      "name": "Zweites Buch",
+      "subtitle": "Zweites Buch",
+      "chapters": [
+        {
+          "id": "p3c1",
+          "number_label": "Zweites Buch",
+          "roman": "1",
+          "title": "Zweites Buch",
+          "word_count": 12329
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "roman": "IV",
+      "name": "Drittes Buch",
+      "subtitle": "Drittes Buch",
+      "chapters": [
+        {
+          "id": "p4c1",
+          "number_label": "Drittes Buch",
+          "roman": "1",
+          "title": "Drittes Buch",
+          "word_count": 16073
+        }
+      ]
+    }
+  ]
+}

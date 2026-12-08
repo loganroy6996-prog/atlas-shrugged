@@ -1,0 +1,1580 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vorrede"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vorrede zur dritten Auflage"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vorrede zur fünften Auflage"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mir träumte einst von wildem Liebesglühn,"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ein Traum, gar seltsam schauerlich,"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Im nächtgen Traum hab ich mich selbst geschaut,"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Traum sah ich ein Männchen klein und putzig,"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Was treibt und tobt mein tolles Blut?"
+    },
+    "p2c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Im süßen Traum, bei stiller Nacht,"
+    },
+    "p2c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nun hast du das Kaufgeld, nun zögerst du doch?"
+    },
+    "p2c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich kam von meiner Herrin Haus"
+    },
+    "p2c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c9",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich lag und schlief, und schlief recht mild,"
+    },
+    "p2c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c10",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Da hab ich viel blasse Leichen"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Morgens steh ich auf und frage:"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Es treibt mich hin, es treibt mich her!"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ich wandelte unter den Bäumen"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Lieb Liebchen, legs Händchen aufs Herze mein; –"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Schöne Wiege meiner Leiden,"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Warte, warte, wilde Schiffsmann,"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Berg und Burgen schaun herunter"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mit Rosen, Zypressen und Flittergold"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Allen tut es weh im Herzen,"
+    },
+    "p4c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ein Reiter durch das Bergtal zieht,"
+    },
+    "p4c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Oben auf der Bergesspitze"
+    },
+    "p4c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c4",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Hans und die Grete tanzen herum,"
+    },
+    "p4c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c5",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Als meine Großmutter die Lise behext,"
+    },
+    "p4c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Nach Frankreich zogen zwei Grenadier,"
+    },
+    "p4c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c7",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Mein Knecht! steh auf und sattle schnell,"
+    },
+    "p4c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich geh nicht allein, mein feines Lieb,"
+    },
+    "p4c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c9",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "»Donna Clara! Donna Clara!"
+    },
+    "p4c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c10",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Mitternacht zog näher schon;"
+    },
+    "p4c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c11",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zu dem Wettgesange schreiten"
+    },
+    "p4c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c12",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der bleiche Heinrich ging vorbei,"
+    },
+    "p4c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich weiß eine alte Kunde,"
+    },
+    "p4c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c14",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich stand gelehnet an den Mast,"
+    },
+    "p4c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c15",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Herr Ulrich reitet im grünen Wald,"
+    },
+    "p4c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c16",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Als sie eine alte Romanze sang"
+    },
+    "p4c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c17",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Meine güldenen Dukaten,"
+    },
+    "p4c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c18",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Hörst du nicht die fernen Töne,"
+    },
+    "p4c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c19",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "(Stammbuchblatt)"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Reifrockputz mit Blumen reich verzieret,"
+    },
+    "p5c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c2",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "1"
+    },
+    "p5c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c3",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "2"
+    },
+    "p5c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wie ich dein Büchlein hastig aufgeschlagen,"
+    },
+    "p5c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "1"
+    },
+    "p5c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "2"
+    },
+    "p5c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "3"
+    },
+    "p5c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "4"
+    },
+    "p5c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c9",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "5"
+    },
+    "p5c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "6"
+    },
+    "p5c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c11",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "7"
+    },
+    "p5c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c12",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "8"
+    },
+    "p5c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c13",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "9"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Es war mal ein Ritter trübselig und stumm,"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Im wunderschönen Monat Mai,"
+    },
+    "p6c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c3",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Aus meinen Tränen sprießen"
+    },
+    "p6c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wenn ich in deine Augen seh,"
+    },
+    "p6c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c5",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Dein Angesicht so lieb und schön,"
+    },
+    "p6c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Lehn deine Wang an meine Wang,"
+    },
+    "p6c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c7",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich will meine Seele tauchen"
+    },
+    "p6c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Es stehen unbeweglich"
+    },
+    "p6c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c9",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Auf Flügeln des Gesanges,"
+    },
+    "p6c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c10",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Lotosblume ängstigt"
+    },
+    "p6c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c11",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Rhein, im schönen Strome,"
+    },
+    "p6c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Du liebst mich nicht, du liebst mich nicht,"
+    },
+    "p6c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c13",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Welt ist dumm, die Welt ist blind,"
+    },
+    "p6c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c14",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Liebste, sollst mir heute sagen:"
+    },
+    "p6c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c15",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wie die Wellenschaumgeborene"
+    },
+    "p6c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c16",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich grolle nicht, und wenn das Herz auch bricht,"
+    },
+    "p6c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c17",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ja, du bist elend, und ich grolle nicht; –"
+    },
+    "p6c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c18",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Das ist ein Flöten und Geigen,"
+    },
+    "p6c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c19",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "So hast du ganz und gar vergessen,"
+    },
+    "p6c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c20",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Und wüßtens die Blumen, die kleinen,"
+    },
+    "p6c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c21",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Warum sind denn die Rosen so blaß,"
+    },
+    "p6c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c22",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Sie haben dir viel erzählet,"
+    },
+    "p6c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c23",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Linde blühte, die Nachtigall sang,"
+    },
+    "p6c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c24",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Du bliebest mir treu am längsten,"
+    },
+    "p6c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c25",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Die Erde war so lange geizig,"
+    },
+    "p6c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c26",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Und als ich so lange, so lange gesäumt,"
+    },
+    "p6c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c27",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mein süßes Lieb, wenn du im Grab,"
+    },
+    "p6c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c28",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ein Fichtenbaum steht einsam"
+    },
+    "p6c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c29",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Seit die Liebste war entfernt,"
+    },
+    "p6c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c30",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Aus meinen großen Schmerzen"
+    },
+    "p6c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c31",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Philister in Sonntagsröcklein"
+    },
+    "p6c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c32",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Manch Bild vergessener Zeiten"
+    },
+    "p6c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c33",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ein Jüngling liebt ein Mädchen,"
+    },
+    "p6c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c34",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Lyrisches Intermezzo"
+    },
+    "p6c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c35",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mir träumte von einem Königskind,"
+    },
+    "p6c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c36",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mein Liebchen, wir saßen beisammen,"
+    },
+    "p6c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c37",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Aus alten Märchen winkt es"
+    },
+    "p6c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c38",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Am leuchtenden Sommermorgen"
+    },
+    "p6c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c39",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Es leuchtet meine Liebe,"
+    },
+    "p6c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c40",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Sie haben mich gequälet,"
+    },
+    "p6c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c41",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Es liegt der heiße Sommer"
+    },
+    "p6c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c42",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wenn zwei voneinander scheiden,"
+    },
+    "p6c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c43",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Sie saßen und tranken am Teetisch,"
+    },
+    "p6c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c44",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Vergiftet sind meine Lieder; –"
+    },
+    "p6c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c45",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mir träumte wieder der alte Traum:"
+    },
+    "p6c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c46",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich steh auf des Berges Spitze,"
+    },
+    "p6c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c47",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Mein Wagen rollet langsam"
+    },
+    "p6c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c48",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ich hab im Traum geweinet,"
+    },
+    "p6c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c49",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Allnächtlich im Traume seh ich dich,"
+    },
+    "p6c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c50",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Das ist ein Brausen und Heulen,"
+    },
+    "p6c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c51",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Herbstwind rüttelt die Bäume,"
+    },
+    "p6c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c52",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Es fällt ein Stern herunter"
+    },
+    "p6c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c53",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Traumgott bracht mich in ein Riesenschloß,"
+    },
+    "p6c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c54",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Am Kreuzweg wird begraben"
+    },
+    "p6c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c55",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wo ich bin, mich rings umdunkelt"
+    },
+    "p6c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c56",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nacht lag auf meinen Augen,"
+    },
+    "p6c57": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c57",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die alten bösen Lieder"
+    },
+    "p7c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "In mein gar zu dunkles Leben"
+    },
+    "p7c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c2",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich weiß nicht was soll es bedeuten,"
+    },
+    "p7c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c3",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Mein Herz, mein Herz ist traurig,"
+    },
+    "p7c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c4",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Walde wandl ich und weine,"
+    },
+    "p7c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Nacht ist feucht und stürmisch,"
+    },
+    "p7c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Als ich, auf der Reise, zufällig"
+    },
+    "p7c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c7",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wir saßen am Fischerhause,"
+    },
+    "p7c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c8",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Du schönes Fischermädchen,"
+    },
+    "p7c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Mond ist aufgegangen"
+    },
+    "p7c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c10",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Wind zieht seine Hosen an,"
+    },
+    "p7c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c11",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Sturm spielt auf zum Tanze,"
+    },
+    "p7c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c12",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Abend kommt gezogen,"
+    },
+    "p7c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wenn ich an deinem Hause"
+    },
+    "p7c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c14",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das Meer erglänzte weit hinaus,"
+    },
+    "p7c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c15",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Da droben auf jenem Berge,"
+    },
+    "p7c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c16",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Am fernen Horizonte"
+    },
+    "p7c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c17",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Sei mir gegrüßt, du große,"
+    },
+    "p7c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c18",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "So wandl ich wieder den alten Weg,"
+    },
+    "p7c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c19",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Still ist die Nacht, es ruhen die Gassen,"
+    },
+    "p7c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c20",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Wie kannst du ruhig schlafen,"
+    },
+    "p7c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c21",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "»Die Jungfrau schläft in der Kammer,"
+    },
+    "p7c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c22",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich stand in dunkeln Träumen"
+    },
+    "p7c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c23",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ich unglückselger Atlas! eine Welt,"
+    },
+    "p7c24": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c24",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Die Jahre kommen und gehen,"
+    },
+    "p7c25": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c25",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Mir träumte: traurig schaute der Mond,"
+    },
+    "p7c26": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c26",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Was will die einsame Träne?"
+    },
+    "p7c27": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c27",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der bleiche, herbstliche Halbmond"
+    },
+    "p7c28": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c28",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das ist ein schlechtes Wetter,"
+    },
+    "p7c29": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c29",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Man glaubt, daß ich mich gräme,"
+    },
+    "p7c30": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c30",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Deine weißen Liljenfinger,"
+    },
+    "p7c31": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c31",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "»Hat sie sich denn nie geäußert"
+    },
+    "p7c32": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c32",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Sie liebten sich beide, doch keiner"
+    },
+    "p7c33": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c33",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Mensch, verspotte nicht den Teufel,"
+    },
+    "p7c34": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c34",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die heilgen drei Könige aus Morgenland,"
+    },
+    "p7c35": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c35",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Mein Kind, wir waren Kinder,"
+    },
+    "p7c36": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c36",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Das Herz ist mir bedrückt, und sehnlich"
+    },
+    "p7c37": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c37",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wie der Mond sich leuchtend dränget"
+    },
+    "p7c38": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c38",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Im Traum sah ich die Geliebte,"
+    },
+    "p7c39": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c39",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "»Teurer Freund! Was soll es nützen,"
+    },
+    "p7c40": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c40",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Werdet nur nicht ungeduldig,"
+    },
+    "p7c41": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c41",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nun ist es Zeit, daß ich mit Verstand"
+    },
+    "p7c42": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c42",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Den König Wiswamitra,"
+    },
+    "p7c43": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c43",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Herz, mein Herz, sei nicht beklommen,"
+    },
+    "p7c44": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c44",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Du bist wie eine Blume,"
+    },
+    "p7c45": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c45",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Kind! Es wäre dein Verderben,"
+    },
+    "p7c46": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c46",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Wenn ich auf dem Lager liege,"
+    },
+    "p7c47": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c47",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mädchen mit dem roten Mündchen,"
+    },
+    "p7c48": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c48",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Andre beten zur Madonne,"
+    },
+    "p7c49": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c49",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Verriet mein blasses Angesicht"
+    },
+    "p7c50": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c50",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Teurer Freund, du bist verliebt,"
+    },
+    "p7c51": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c51",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich wollte bei dir weilen"
+    },
+    "p7c52": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c52",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Saphire sind die Augen dein,"
+    },
+    "p7c53": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c53",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Habe mich mit Liebesreden"
+    },
+    "p7c54": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c54",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich hab mir lang den Kopf zerbrochen,"
+    },
+    "p7c55": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c55",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Sie haben heut abend Gesellschaft,"
+    },
+    "p7c56": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c56",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Ich wollt, meine Schmerzen ergössen"
+    },
+    "p7c57": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c57",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Du hast Diamanten und Perlen,"
+    },
+    "p7c58": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c58",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wer zum ersten Male liebt,"
+    },
+    "p7c59": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c59",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Gaben mir Rat und gute Lehren,"
+    },
+    "p7c60": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c60",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Diesen liebenswürdgen Jüngling"
+    },
+    "p7c61": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c61",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mir träumt': ich bin der liebe Gott,"
+    },
+    "p7c62": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c62",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich hab Euch im besten Juli verlassen,"
+    },
+    "p7c63": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c63",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Von schönen Lippen fortgedrängt, getrieben"
+    },
+    "p7c64": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c64",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Wir fuhren allein im dunkeln"
+    },
+    "p7c65": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c65",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Das weiß Gott, wo sich die tolle"
+    },
+    "p7c66": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c66",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wie dunkle Träume stehen"
+    },
+    "p7c67": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c67",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Und bist du erst mein ehlich Weib,"
+    },
+    "p7c68": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c68",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "An deine schneeweiße Schulter"
+    },
+    "p7c69": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c69",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Es blasen die blauen Husaren,"
+    },
+    "p7c70": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c70",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Habe auch, in jungen Jahren,"
+    },
+    "p7c71": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c71",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Bist du wirklich mir so feindlich,"
+    },
+    "p7c72": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c72",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Ach, die Augen sind es wieder,"
+    },
+    "p7c73": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c73",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Doch die Kastraten klagten,"
+    },
+    "p7c74": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c74",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Auf den Wällen Salamankas"
+    },
+    "p7c75": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c75",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Neben mir wohnt Don Henriques,"
+    },
+    "p7c76": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c76",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Kaum sahen wir uns, und an Augen und Stimme"
+    },
+    "p7c77": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c77",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Über die Berge steigt schon die Sonne,"
+    },
+    "p7c78": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c78",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Zu Halle auf dem Markt,"
+    },
+    "p7c79": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c79",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Dämmernd liegt der Sommerabend"
+    },
+    "p7c80": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c80",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nacht liegt auf den fremden Wegen,"
+    },
+    "p7c81": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c81",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Tod das ist die kühle Nacht,"
+    },
+    "p7c82": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c82",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "»Sag, wo ist dein schönes Liebchen,"
+    },
+    "p7c83": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c83",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Mai ist da mit seinen goldnen Lichtern"
+    },
+    "p7c84": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c84",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Traumgott brachte mich in eine Landschaft,"
+    },
+    "p7c85": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c85",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "In dem abendlichen Garten"
+    },
+    "p7c86": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c86",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "In dem Dome zu Corduva"
+    },
+    "p7c87": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c87",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Am Fenster stand die Mutter,"
+    },
+    "p8c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Schwarze Röcke, seidne Strümpfe,"
+    },
+    "p8c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Bergidylle"
+    },
+    "p8c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Tannenbaum, mit grünen Fingern,"
+    },
+    "p8c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c4",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Still versteckt der Mond sich draußen"
+    },
+    "p8c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "König ist der Hirtenknabe,"
+    },
+    "p8c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Heller wird es schon im Osten"
+    },
+    "p8c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ich bin die Prinzessin Ilse,"
+    },
+    "p9c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Ihr Lieder! Ihr meine guten Lieder!"
+    },
+    "p9c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die glühend rote Sonne steigt"
+    },
+    "p9c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c3",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Sternlos und kalt ist die Nacht,"
+    },
+    "p9c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c4",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Die Sonnenlichter spielten"
+    },
+    "p9c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Herangedämmert kam der Abend,"
+    },
+    "p9c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das Meer hat seine Perlen,"
+    },
+    "p9c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c7",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Es wütet der Sturm,"
+    },
+    "p9c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c8",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Meeresstille! Ihre Strahlen"
+    },
+    "p9c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Ich aber lag am Rande des Schiffes,"
+    },
+    "p9c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c10",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Hoch am Himmel stand die Sonne,"
+    },
+    "p10c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Thalatta! Thalatta!"
+    },
+    "p10c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Dumpf liegt auf dem Meer das Gewitter,"
+    },
+    "p10c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c3",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Hoffnung und Liebe! Alles zertrümmert!"
+    },
+    "p10c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c4",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Die schöne Sonne"
+    },
+    "p10c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c5",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Abendlich blasser wird es am Meer,"
+    },
+    "p10c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Vollblühender Mond! In deinem Licht,"
+    },
+    "p10c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Am Meer, am wüsten, nächtlichen Meer"
+    },
+    "p10c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Es kommt ein Vogel geflogen aus Westen,"
+    },
+    "p10c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c9",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Glücklich der Mann, der den Hafen erreicht hat"
+    },
+    "p10c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p10c10",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Wie auf dem Felde die Weizenhalmen,"
+    }
+  }
+}

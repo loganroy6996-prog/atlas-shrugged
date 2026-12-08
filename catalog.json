@@ -40,7 +40,10 @@
       "slug": "beyond-good-and-evil",
       "chapters": 11,
       "words": 62658,
-      "parts": 1
+      "parts": 1,
+      "source_file": "Beyond good and evil.pdf",
+      "source_sha256": "fd0e32b33ef435b6418633252fb47f5e2cafa927f0c8aaf79fb60e256f849843",
+      "source": "Helen Zimmern translation, 1909–1913 edition (PDF)"
     },
     {
       "title": "Thus Spoke Zarathustra",
@@ -675,6 +678,221 @@
       "subjects": [
         "economics"
       ]
+    },
+    {
+      "title": "Die fröhliche Wissenschaft",
+      "author": "Friedrich Nietzsche",
+      "year": "1882 / 1887",
+      "tagline": "Vorspiel in deutschen Reimen und Lieder des Prinzen Vogelfrei",
+      "blurb": "Nietzsches aphoristische Untersuchung von Erkenntnis, Kunst und Lebensfreude in der deutschen Originalsprache.",
+      "accent": "#55c6b0",
+      "subjects": [
+        "philosophy"
+      ],
+      "language": "de",
+      "slug": "gay-science-german",
+      "theme": "gay-science-german",
+      "source_file": "Die_froehliche_Wissenschaft_Friedrich_Nietzsche_1897.pdf",
+      "source_sha256": "d8a0016f2a83930339954edf631dd3e9eed94474f314aaca3aec949587e2e7b7",
+      "chapters": 450,
+      "words": 74869,
+      "parts": 8
+    },
+    {
+      "title": "Einführung in die Systemtheorie",
+      "author": "Niklas Luhmann",
+      "year": "2004",
+      "tagline": "Vorlesungen im Wintersemester 1991/92",
+      "blurb": "Niklas Luhmanns Vorlesungen zur allgemeinen und soziologischen Systemtheorie, herausgegeben von Dirk Baecker.",
+      "accent": "#8ab4d0",
+      "subjects": [
+        "philosophy",
+        "other"
+      ],
+      "language": "de",
+      "slug": "introduction-to-systems-theory",
+      "theme": "introduction-to-systems-theory",
+      "source_file": "Einfuhrung-in-die-Systemtheorie.pdf",
+      "source_sha256": "bc872208e7a830889d8b4770e0bab21feb5bedb6817899337c9031824c35b1ff",
+      "chapters": 21,
+      "words": 115020,
+      "parts": 9
+    },
+    {
+      "title": "Atta Troll",
+      "author": "Heinrich Heine",
+      "year": "1843–1844",
+      "tagline": "Ein Sommernachtstraum",
+      "blurb": "Ein Versepos von Heinrich Heine.",
+      "accent": "#d7a95c",
+      "subjects": [
+        "poetry"
+      ],
+      "language": "de",
+      "slug": "atta-troll",
+      "theme": "atta-troll",
+      "source_file": "atta-troll.epub",
+      "source_sha256": "c9c6dc98c05811f6447c2a9da7da8b102b44607a9b222eacb7cd43bc21b13f23",
+      "chapters": 29,
+      "words": 12867,
+      "parts": 1
+    },
+    {
+      "title": "Die romantische Schule",
+      "author": "Heinrich Heine",
+      "year": "1836",
+      "tagline": "Heines kritische Geschichte der deutschen Romantik",
+      "blurb": "Heinrich Heines Essays über die romantische Literatur und das geistige Leben Deutschlands.",
+      "accent": "#af8bc3",
+      "subjects": [
+        "philosophy",
+        "history"
+      ],
+      "language": "de",
+      "slug": "romantische-schule",
+      "theme": "romantische-schule",
+      "source_file": "die-romantische-schule.epub",
+      "source_sha256": "3d71a61d97c1e58113ed467d886f4955b59f33c15811d9076d9376e89a4369b3",
+      "chapters": 5,
+      "words": 43750,
+      "parts": 4
+    },
+    {
+      "title": "Buch der Lieder",
+      "author": "Heinrich Heine",
+      "year": "1827",
+      "tagline": "Gedichte aus Heines frühen Sammlungen",
+      "blurb": "Heinrich Heines Gedichtsammlung in der deutschen Originalsprache.",
+      "accent": "#d7838c",
+      "subjects": [
+        "poetry"
+      ],
+      "language": "de",
+      "slug": "buch-der-lieder",
+      "theme": "buch-der-lieder",
+      "source_file": "heinrich-heine-buch-der-lieder.epub",
+      "source_sha256": "7fdd3125c1b5b7e50155f6547da66e789ab7c19f6c5c233de12044f570855de5",
+      "chapters": 224,
+      "words": 29388,
+      "parts": 10
+    },
+    {
+      "title": "Der Doktor Faust",
+      "author": "Heinrich Heine",
+      "year": "1847",
+      "tagline": "Ein Tanzpoem in fünf Akten",
+      "blurb": "Heinrich Heines Tanzpoem über die Faust-Sage, mit Erläuterungen.",
+      "accent": "#b89967",
+      "subjects": [
+        "poetry",
+        "drama"
+      ],
+      "language": "de",
+      "slug": "der-doktor-faust",
+      "theme": "der-doktor-faust",
+      "source_file": "heinrich-heine-der-doktor-faust.epub",
+      "source_sha256": "1abf5cb6c7e3525037b53cc4cc671011e82408a79aac2a3a3c9877c3596b9592",
+      "chapters": 10,
+      "words": 13219,
+      "parts": 1
+    },
+    {
+      "title": "Ideen. Das Buch Le Grand",
+      "author": "Heinrich Heine",
+      "year": "1827",
+      "tagline": "Erinnerungen, Lieder und Gedanken",
+      "blurb": "Heinrich Heines autobiographisch geprägte Prosaskizzen und Gedichte.",
+      "accent": "#d79b64",
+      "subjects": [
+        "poetry",
+        "fiction"
+      ],
+      "language": "de",
+      "slug": "ideen-das-buch-le-grand",
+      "theme": "ideen-das-buch-le-grand",
+      "source_file": "ideen-das-buch-le-grand.epub",
+      "source_sha256": "2b4f5b1f551c96dad0118947f549d0a422d76ffae9c3da8425566618cd4ff251",
+      "chapters": 21,
+      "words": 20748,
+      "parts": 2
+    },
+    {
+      "title": "Deutschland. Ein Wintermärchen",
+      "author": "Heinrich Heine",
+      "year": "1844",
+      "tagline": "Ein Versepos in siebenundzwanzig Caput",
+      "blurb": "Heinrich Heines satirische Reise durch Deutschland in Versen.",
+      "accent": "#94b5d6",
+      "subjects": [
+        "poetry"
+      ],
+      "language": "de",
+      "slug": "deutschland-ein-wintermaerchen",
+      "theme": "deutschland-ein-wintermaerchen",
+      "source_file": "pg6079-images-3.epub",
+      "source_sha256": "69aafaf8debd9548fcf8743d3f78c381c6b4ba74608f65d628c893bdf3a0e71f",
+      "chapters": 28,
+      "words": 11869,
+      "parts": 1
+    },
+    {
+      "title": "Romanzero",
+      "author": "Heinrich Heine",
+      "year": "1851",
+      "tagline": "Gedichte in drei Büchern",
+      "blurb": "Heinrich Heines späte Gedichtsammlung, einschließlich des Nachworts.",
+      "accent": "#be8eaf",
+      "subjects": [
+        "poetry"
+      ],
+      "language": "de",
+      "slug": "romanzero",
+      "theme": "romanzero",
+      "source_file": "romanzero.epub",
+      "source_sha256": "29518b299ff3f981df3d2f407abbf7d1072a9387f2c8b156ab23e2bf7fbb3b76",
+      "chapters": 49,
+      "words": 25114,
+      "parts": 3
+    },
+    {
+      "title": "Zur Geschichte der Religion und Philosophie in Deutschland",
+      "author": "Heinrich Heine",
+      "year": "1834–1835",
+      "tagline": "Drei Bücher deutscher Geistesgeschichte",
+      "blurb": "Heinrich Heines Darstellung der Entwicklung von Religion und Philosophie in Deutschland.",
+      "accent": "#83aa9a",
+      "subjects": [
+        "philosophy",
+        "history"
+      ],
+      "language": "de",
+      "slug": "geschichte-religion-philosophie",
+      "theme": "geschichte-religion-philosophie",
+      "source_file": "zur-geschichte-der-religion-philosophie-in-deutschland.epub",
+      "source_sha256": "15577da1751b58ae574cf30d0c05c97b1ae2086cc5651d55f1bfd8f96dfec6f6",
+      "chapters": 4,
+      "words": 40140,
+      "parts": 4
+    },
+    {
+      "title": "Faust: Der Tragödie erster Teil",
+      "author": "Johann Wolfgang von Goethe",
+      "year": "1808",
+      "tagline": "Eine Tragödie",
+      "blurb": "Goethes erster Teil der Faust-Tragödie, in der deutschen Originalsprache.",
+      "accent": "#b78365",
+      "subjects": [
+        "drama",
+        "poetry"
+      ],
+      "language": "de",
+      "slug": "faust-goethe",
+      "theme": "faust-goethe",
+      "source_file": "dr_faust.txt",
+      "source_sha256": "d1bc2614162bc21d99a6273cabebb8ddc8e8dd0fee9909bbb67f867288e18ca5",
+      "chapters": 28,
+      "words": 30535,
+      "parts": 1
     }
   ]
 }

@@ -271,6 +271,11 @@
     return (n || 0).toLocaleString("en-US");
   }
 
+  function formatPartLabel(roman) {
+    const value = String(roman || "");
+    return value === "Vorwort" || value === "Anhang" ? value : `Part ${value}`;
+  }
+
   function fmtDuration(words) {
     const mins = Math.max(1, Math.round((words || 0) / WORDS_PER_MINUTE));
     if (mins < 90) return `\u2248${mins} min`;
@@ -677,8 +682,12 @@
       const header = document.createElement("div");
       header.className = "toc-part-header";
       const countLabel = `${part.chapters.length} chapter${part.chapters.length === 1 ? "" : "s"}`;
-      header.innerHTML = `Part ${escapeHtml(part.roman)}<span class="toc-part-sub">${escapeHtml(
-        [part.subtitle || part.name || "", countLabel].filter(Boolean).join(" \u00b7 ")
+      const partLabel = formatPartLabel(part.roman);
+      const partDescription = part.roman === "Vorwort" || part.roman === "Anhang"
+        ? countLabel
+        : [part.subtitle || part.name || "", countLabel].filter(Boolean).join(" \u00b7 ");
+      header.innerHTML = `${escapeHtml(partLabel)}<span class="toc-part-sub">${escapeHtml(
+        partDescription
       )}</span>`;
       section.appendChild(header);
       part.chapters.forEach((ch, i) => {
@@ -865,12 +874,14 @@
   }
 
   function paintChapterMeta(flat, words) {
-    $("#meta-part").textContent = `Part ${flat.part_roman}${
-      flat.part_subtitle ? " \u00b7 " + flat.part_subtitle : ""
+    const partLabel = formatPartLabel(flat.part_roman);
+    const partSubtitle = flat.part_subtitle === flat.part_roman ? "" : flat.part_subtitle;
+    $("#meta-part").textContent = `${partLabel}${
+      partSubtitle ? " \u00b7 " + partSubtitle : ""
     }`;
     $("#meta-title").textContent = flat.title;
     $("#meta-number").textContent = flat.number_label || "";
-    $("#header-part").textContent = `Part ${flat.part_roman}`;
+    $("#header-part").textContent = partLabel;
     $("#header-chapter").textContent = flat.title;
     if (metaSub) {
       metaSub.textContent = words
@@ -1151,13 +1162,35 @@
       },
       words
     );
-    $("#header-part").textContent = `Part ${ch.part_roman || flat.part_roman}`;
+    $("#header-part").textContent = formatPartLabel(ch.part_roman || flat.part_roman);
     $("#header-chapter").textContent = ch.title;
 
     const paras = Array.isArray(ch.paragraphs) ? ch.paragraphs : [];
     if (chapterText) chapterText.dataset.paras = String(paras.length);
+    const figuresAt = new Map();
+    for (const figure of Array.isArray(ch.figures) ? ch.figures : []) {
+      const position = Number(figure?.before_paragraph);
+      if (!Number.isInteger(position) || position < 0 || !figure?.src) continue;
+      if (!figuresAt.has(position)) figuresAt.set(position, []);
+      figuresAt.get(position).push(figure);
+    }
     const inNotes = isNotesChapter(ch);
     const frag = document.createDocumentFragment();
+    const appendFigures = (position) => {
+      for (const item of figuresAt.get(position) || []) {
+        const figure = document.createElement("figure");
+        figure.className = "reader-source-figure";
+        const image = document.createElement("img");
+        image.src = item.src;
+        image.alt = item.alt || "";
+        image.loading = "lazy";
+        image.decoding = "async";
+        const width = Number(item.width);
+        if (Number.isFinite(width) && width > 0) image.style.width = `${width}px`;
+        figure.appendChild(image);
+        frag.appendChild(figure);
+      }
+    };
     // Optional curator epigraph (§5): rendered above the first paragraph.
     if (ch.epigraph && typeof ch.epigraph === "object" && ch.epigraph.text) {
       const epi = document.createElement("blockquote");
@@ -1172,6 +1205,7 @@
     }
     let lastNoteNum = null;
     paras.forEach((text, i) => {
+      appendFigures(i);
       const p = document.createElement("p");
       p.textContent = String(text ?? "");
       // Drop-caps only suit a plain letter opener: short lines look cramped,
@@ -1209,6 +1243,7 @@
       }
       frag.appendChild(p);
     });
+    appendFigures(paras.length);
     chapterText.innerHTML = "";
     chapterText.appendChild(frag);
     // Contract §6.2–6.3: note→note idioms + curated body→note refs.

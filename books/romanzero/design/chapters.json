@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Erstes Buch"
+    },
+    "p1c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Rhampsenit"
+    },
+    "p1c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c3",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der weiße Elefant"
+    },
+    "p1c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c4",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Schelm von Bergen"
+    },
+    "p1c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c5",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Valkyren"
+    },
+    "p1c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c6",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Schlachtfeld bei Hastings"
+    },
+    "p1c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c7",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Karl I."
+    },
+    "p1c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c8",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Maria Antoinette"
+    },
+    "p1c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Pomare"
+    },
+    "p1c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c10",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Apollogott"
+    },
+    "p1c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c11",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Kleines Volk"
+    },
+    "p1c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zwei Ritter"
+    },
+    "p1c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Das goldne Kalb"
+    },
+    "p1c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c14",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "König David"
+    },
+    "p1c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c15",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "König Richard"
+    },
+    "p1c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c16",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Der Asra"
+    },
+    "p1c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c17",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Himmelsbräute"
+    },
+    "p1c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c18",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Pfalzgräfin Jutta"
+    },
+    "p1c19": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c19",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Mohrenkönig"
+    },
+    "p1c20": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c20",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Geoffroy Rudèl und Melisande von Tripoli"
+    },
+    "p1c21": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c21",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Dichter Firdusi"
+    },
+    "p1c22": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c22",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Nächtliche Fahrt"
+    },
+    "p1c23": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c23",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Vitzliputzli"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zweites Buch"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Waldeinsamkeit"
+    },
+    "p2c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Spanische Atriden"
+    },
+    "p2c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Der Ex-Lebendige"
+    },
+    "p2c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Der Ex-Nachtwächter"
+    },
+    "p2c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c6",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Plateniden"
+    },
+    "p2c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c7",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Mythologie"
+    },
+    "p2c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "In Mathildens Stammbuch"
+    },
+    "p2c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c9",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "An die Jungen"
+    },
+    "p2c10": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c10",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Der Ungläubige"
+    },
+    "p2c11": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c11",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "K.-Jammer"
+    },
+    "p2c12": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c12",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zum Hausfrieden"
+    },
+    "p2c13": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c13",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Jetzt wohin?"
+    },
+    "p2c14": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c14",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Altes Lied"
+    },
+    "p2c15": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c15",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Solidität"
+    },
+    "p2c16": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c16",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Alte Rose"
+    },
+    "p2c17": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c17",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Auto-da-fé"
+    },
+    "p2c18": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c18",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Lazarus"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Drittes Buch"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Prinzessin Sabbath"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Jehuda ben Halevy"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Kapitel 46"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Kapitel 47"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Kapitel 48"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Disputation"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Nachwort zum »Romanzero«"
+    }
+  }
+}

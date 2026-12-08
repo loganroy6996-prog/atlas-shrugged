@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "cover": {
+    "src": "art/cover.svg",
+    "class": "plate"
+  },
+  "default": {
+    "class": "plate"
+  },
+  "chapters": {
+    "p1c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p1c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Vorwort"
+    },
+    "p2c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Funktionalismus der Systemerhaltung"
+    },
+    "p2c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p2c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Parsons"
+    },
+    "p3c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Theorie offener Systeme"
+    },
+    "p3c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c2",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "System als Differenz (Formanalyse)"
+    },
+    "p3c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Operative Geschlossenheit"
+    },
+    "p3c4": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c4",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Selbstorganisation, Autopoiesis"
+    },
+    "p3c5": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c5",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Strukturelle Kopplung"
+    },
+    "p3c6": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c6",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Beobachten"
+    },
+    "p3c7": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c7",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Reentry"
+    },
+    "p3c8": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c8",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Komplexität"
+    },
+    "p3c9": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p3c9",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Idee der Rationalität"
+    },
+    "p4c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p4c1",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Zeit"
+    },
+    "p5c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p5c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Sinn"
+    },
+    "p6c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Probleme der Handlungstheorie"
+    },
+    "p6c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p6c2",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Zwei Operationsweisen der Autopoiesis"
+    },
+    "p7c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p7c1",
+      "class": "plate",
+      "motif": "scroll",
+      "caption": "Kommunikation als selbstbeobachtende Operation"
+    },
+    "p8c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p8c1",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Doppelte Kontingenz, Struktur, Konflikt"
+    },
+    "p9c1": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c1",
+      "class": "plate",
+      "motif": "laurel",
+      "caption": "Anmerkungen"
+    },
+    "p9c2": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c2",
+      "class": "plate",
+      "motif": "quill",
+      "caption": "Index"
+    },
+    "p9c3": {
+      "src": "art/chapter-plates.svg",
+      "symbol": "chapter-p9c3",
+      "class": "plate",
+      "motif": "lamp",
+      "caption": "Über den Autor"
+    }
+  }
+}

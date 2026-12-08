@@ -29,6 +29,10 @@ for book in "$ROOT"/books/*/; do
     mkdir -p "$OUT/books/$slug/art"
     cp -r "$book/art/." "$OUT/books/$slug/art/"
   fi
+  if [ -d "$book/figures" ]; then
+    mkdir -p "$OUT/books/$slug/figures"
+    cp -r "$book/figures/." "$OUT/books/$slug/figures/"
+  fi
   if [ -d "$book/design" ]; then
     mkdir -p "$OUT/books/$slug/design"
     cp -r "$book/design/." "$OUT/books/$slug/design/"
