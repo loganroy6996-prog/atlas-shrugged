@@ -1,6 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for Deutschland. Ein Wintermärchen">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#94b5d6" stop-opacity=".20"/><stop offset="1" stop-color="#94b5d6" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#94b5d6" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#94b5d6" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#94b5d6" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#94b5d6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M130 490h540M180 490V310h90v180m40 0V220h90v270m40 0V290h90v200m40 0V180h90v310"/><path d="M165 565q235-115 470 0"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#94b5d6" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#94b5d6" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#94b5d6" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Deutschland. Ein Wintermärchen — a traveller with staff on a snow road toward a distant village spire, bare trees, falling snow</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Winter-night ground #0D141B -->
+<rect width="800" height="1000" fill="#0d141b"/>
+<!-- pale winter sun low over the horizon -->
+<circle cx="560" cy="430" r="92" fill="#e8eef2" opacity=".92"/>
+<circle cx="560" cy="430" r="92" fill="none" stroke="#94b5d6" stroke-width="2.4" opacity=".6"/>
+<circle cx="560" cy="430" r="118" fill="none" stroke="#94b5d6" stroke-width="1.8" stroke-dasharray="3 12" opacity=".5"/>
+<!-- distant village silhouette at the horizon -->
+<g fill="#060a0e">
+<polygon points="120,520 150,520 135,478"/>
+<rect x="118" y="440" width="34" height="80"/>
+<polygon points="112,442 158,442 135,400"/>
+<line x1="135" y1="400" x2="135" y2="382" stroke="#060a0e" stroke-width="4"/>
+<rect x="162" y="488" width="70" height="32"/><polygon points="156,490 238,490 197,460"/>
+<rect x="242" y="496" width="56" height="24"/><polygon points="236,498 304,498 270,472"/>
+</g>
+<g fill="#e8a33d"><rect x="128" y="462" width="9" height="14"/><rect x="185" y="498" width="8" height="10"/><rect x="258" y="504" width="8" height="9"/></g>
+<!-- snow fields -->
+<path d="M0,520 Q200,495 400,515 Q600,535 800,505 L800,1000 L0,1000 Z" fill="#16222e"/>
+<!-- the snow road converging to the village -->
+<polygon points="290,1000 510,1000 434,525 372,525" fill="#cfdde8"/>
+<polygon points="372,525 434,525 510,1000 290,1000" fill="none" stroke="#e8eef2" stroke-width="2.4" opacity=".7"/>
+<g stroke="#8fb0cc" stroke-width="3" opacity=".6">
+<line x1="378" y1="545" x2="432" y2="545"/><line x1="368" y1="620" x2="442" y2="620"/><line x1="352" y1="730" x2="458" y2="730"/><line x1="330" y1="880" x2="480" y2="880"/>
+</g>
+<!-- THE TRAVELLER: back-view cloak figure mid-road with staff and bundle -->
+<g transform="translate(402 700) scale(1.28) translate(-402 -700)">
+<ellipse cx="402" cy="796" rx="74" ry="12" fill="#060a0e" opacity=".45"/>
+<polygon points="374,618 430,618 452,790 352,790" fill="#060a0e"/>
+<path d="M374,618 Q360,700 366,790 L438,790 Q444,700 430,618 Q402,600 374,618 Z" fill="#060a0e"/>
+<circle cx="402" cy="596" r="24" fill="#060a0e"/>
+<path d="M376,592 Q402,570 428,592 L428,600 L376,600 Z" fill="#060a0e"/>
+<rect x="382" y="638" width="40" height="52" rx="10" fill="#0d141b" stroke="#94b5d6" stroke-width="2.2"/>
+<path d="M382,656 L422,656" stroke="#e8a33d" stroke-width="4"/>
+<line x1="448" y1="640" x2="472" y2="792" stroke="#3a2c1c" stroke-width="6"/>
+<line x1="448" y1="640" x2="430" y2="620" stroke="#060a0e" stroke-width="9" stroke-linecap="round"/>
+</g>
+<!-- footprints trailing behind the traveller -->
+<g fill="#7d99b5" opacity=".8">
+<ellipse cx="392" cy="824" rx="9" ry="15" transform="rotate(-8 392 824)"/><ellipse cx="416" cy="848" rx="9" ry="15" transform="rotate(8 416 848)"/>
+<ellipse cx="394" cy="876" rx="10" ry="16" transform="rotate(-8 394 876)"/><ellipse cx="418" cy="904" rx="10" ry="16" transform="rotate(8 418 904)"/>
+<ellipse cx="396" cy="936" rx="11" ry="17" transform="rotate(-8 396 936)"/><ellipse cx="420" cy="966" rx="11" ry="17" transform="rotate(8 420 966)"/>
+</g>
+<!-- bare trees flanking the road -->
+<g stroke="#060a0e" stroke-linecap="round" fill="none">
+<path d="M150,760 L158,560 M158,640 L110,580 M158,610 L205,555 M158,700 L118,660 M158,575 L150,520" stroke-width="13"/>
+<path d="M150,760 L158,560 M158,640 L110,580 M158,610 L205,555" stroke-width="5"/>
+<path d="M652,790 L644,575 M644,660 L692,600 M644,625 L600,570 M644,720 L684,680 M644,590 L636,535" stroke-width="12"/>
+<path d="M644,660 L692,600 M644,625 L600,570" stroke-width="4.4"/>
+<path d="M252,640 L258,530 M258,590 L222,548 M258,565 L292,525" stroke-width="8"/>
+<path d="M556,650 L550,545 M550,600 L518,562 M550,578 L582,540" stroke-width="8"/>
+</g>
+<!-- snow banks and sparkle -->
+<g fill="#2a3d52">
+<path d="M0,760 Q120,730 250,765 L250,1000 L0,1000 Z"/>
+<path d="M800,780 Q680,750 555,785 L555,1000 L800,1000 Z"/>
+</g>
+<g fill="#e8eef2"><circle cx="120" cy="820" r="3"/><circle cx="690" cy="840" r="3"/><circle cx="180" cy="920" r="3"/><circle cx="640" cy="930" r="3"/></g>
+<!-- falling snow -->
+<g fill="#e8eef2" opacity=".9">
+<circle cx="90" cy="150" r="3.4"/><circle cx="210" cy="230" r="2.8"/><circle cx="330" cy="140" r="3.2"/><circle cx="470" cy="200" r="2.7"/><circle cx="660" cy="130" r="3.3"/><circle cx="730" cy="260" r="2.8"/><circle cx="140" cy="360" r="2.9"/><circle cx="520" cy="320" r="2.6"/><circle cx="260" cy="430" r="2.7"/><circle cx="690" cy="420" r="2.9"/><circle cx="80" cy="500" r="2.6"/><circle cx="440" cy="470" r="2.5"/>
+</g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#94b5d6" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
+</svg>

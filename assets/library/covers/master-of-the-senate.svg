@@ -1,7 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for master of the senate">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#b58b55" stop-opacity=".13"/><stop offset="1" stop-color="#101419" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#b58b55" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#101419"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#b58b55" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#b58b55" stroke-width="2" opacity=".24"/>
-<path d="M110 350Q400 80 690 350V710H110z" fill="#1b2227" stroke="#c7a873" stroke-width="8"/><path d="M155 370Q400 155 645 370V660H155z" fill="#11161a" stroke="#64727b" stroke-width="4"/><g fill="#53606a" stroke="#d5b67b" stroke-width="3"><path d="M190 405h80v70h-80zM290 375h80v70h-80zM390 360h80v70h-80zM490 375h80v70h-80zM590 405h50v70h-50z"/><path d="M180 510h85v70h-85zM285 480h85v70h-85zM390 465h85v70h-85zM495 480h85v70h-85zM600 510h50v70h-50z"/><path d="M200 610h110v58H200zM345 585h110v58H345zM490 610h110v58H490z"/></g><path d="M320 300V210H480V300M340 210L400 150 460 210" fill="none" stroke="#d5b67b" stroke-width="8"/><circle cx="400" cy="180" r="20" fill="#d5b67b"/><path d="M400 740V870M330 870H470" stroke="#c7a873" stroke-width="5"/>
-<g fill="#b58b55" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Master of the Senate — the chamber in tiers: three curved bench rows of desks, a great podium with raised gavel, columns and dome behind</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Chamber ground #130D08 -->
+<rect width="800" height="1000" fill="#130d08"/>
+<!-- dome arcs behind -->
+<path d="M110,430 A300,300 0 0 1 690,430" fill="none" stroke="#92400e" stroke-width="3" opacity=".7"/>
+<path d="M165,430 A245,245 0 0 1 635,430" fill="none" stroke="#92400e" stroke-width="1.8" opacity=".4"/>
+<!-- columns: broad shafts with capitals and bases -->
+<g fill="#0a0603" stroke="#92400e" stroke-width="2.2">
+<rect x="112" y="310" width="34" height="310"/><rect x="232" y="292" width="34" height="328"/><rect x="381" y="284" width="38" height="336"/><rect x="534" y="292" width="34" height="328"/><rect x="654" y="310" width="34" height="310"/>
+</g>
+<g fill="#92400e">
+<rect x="104" y="294" width="50" height="16"/><rect x="224" y="276" width="50" height="16"/><rect x="372" y="268" width="56" height="16"/><rect x="526" y="276" width="50" height="16"/><rect x="646" y="294" width="50" height="16"/>
+<rect x="104" y="614" width="50" height="12"/><rect x="224" y="614" width="50" height="12"/><rect x="372" y="614" width="56" height="12"/><rect x="526" y="614" width="50" height="12"/><rect x="646" y="614" width="50" height="12"/>
+</g>
+<!-- crimson drape panels at the edges -->
+<path d="M0,110 L80,110 L66,620 L0,620 Z" fill="#3c1212"/>
+<path d="M800,110 L720,110 L734,620 L800,620 Z" fill="#3c1212"/>
+<g stroke="#5d1f1f" stroke-width="3" fill="none"><path d="M26,120 L20,610"/><path d="M52,120 L44,610"/><path d="M774,120 L780,610"/><path d="M748,120 L756,610"/></g>
+<!-- chamber floor -->
+<path d="M50,790 L750,790 L800,1000 L0,1000 Z" fill="#0d0805"/>
+<line x1="50" y1="790" x2="750" y2="790" stroke="#92400e" stroke-width="2.6" opacity=".8"/>
+<!-- tier bench bands so each desk row reads as one curved tier -->
+<g fill="none" stroke="#1e1206" stroke-width="30">
+<path d="M135,560 A290,290 0 0 1 665,560"/>
+<path d="M190,582 A230,230 0 0 1 610,582"/>
+<path d="M245,604 A170,170 0 0 1 555,604"/>
+</g>
+<g fill="none" stroke="#92400e" stroke-width="2" opacity=".55">
+<path d="M135,542 A290,290 0 0 1 665,542"/>
+<path d="M190,564 A230,230 0 0 1 610,564"/>
+<path d="M245,586 A170,170 0 0 1 555,586"/>
+</g>
+<!-- desks with front faces, riding each tier -->
+<g>
+<g fill="#2e1c0c" stroke="#c9a86a" stroke-width="2.2">
+<rect x="114" y="518" width="42" height="24" transform="rotate(-66 135 530)"/><rect x="178" y="428" width="42" height="24" transform="rotate(-44 199 440)"/><rect x="270" y="368" width="42" height="24" transform="rotate(-22 291 380)"/>
+<rect x="488" y="368" width="42" height="24" transform="rotate(22 509 380)"/><rect x="580" y="428" width="42" height="24" transform="rotate(44 601 440)"/><rect x="644" y="518" width="42" height="24" transform="rotate(66 665 530)"/>
+</g>
+<g fill="#2e1c0c" stroke="#c9a86a" stroke-width="2.2">
+<rect x="169" y="542" width="42" height="24" transform="rotate(-66 190 554)"/><rect x="219" y="472" width="42" height="24" transform="rotate(-44 240 484)"/><rect x="293" y="424" width="42" height="24" transform="rotate(-22 314 436)"/>
+<rect x="465" y="424" width="42" height="24" transform="rotate(22 486 436)"/><rect x="539" y="472" width="42" height="24" transform="rotate(44 560 484)"/><rect x="589" y="542" width="42" height="24" transform="rotate(66 610 554)"/>
+</g>
+<g fill="#2e1c0c" stroke="#c9a86a" stroke-width="2.2">
+<rect x="224" y="566" width="42" height="24" transform="rotate(-66 245 578)"/><rect x="261" y="514" width="42" height="24" transform="rotate(-44 282 526)"/><rect x="315" y="478" width="42" height="24" transform="rotate(-22 336 490)"/>
+<rect x="443" y="478" width="42" height="24" transform="rotate(22 464 490)"/><rect x="497" y="514" width="42" height="24" transform="rotate(44 518 526)"/><rect x="534" y="566" width="42" height="24" transform="rotate(66 555 578)"/>
+</g>
+<rect x="379" y="348" width="42" height="24" fill="#2e1c0c" stroke="#c9a86a" stroke-width="2.2"/>
+</g>
+<!-- papers resting on the near desks -->
+<g fill="#e8d9b0"><rect x="328" y="482" width="22" height="14" transform="rotate(-14 339 489)"/><rect x="452" y="482" width="22" height="14" transform="rotate(14 463 489)"/><rect x="272" y="516" width="20" height="13" transform="rotate(-40 282 522)"/></g>
+<!-- THE PODIUM: large, centre foreground, gavel raised -->
+<g>
+<ellipse cx="400" cy="838" rx="150" ry="18" fill="#040302" opacity=".55"/>
+<polygon points="318,800 482,800 468,664 332,664" fill="#2a1a0e" stroke="#c9a86a" stroke-width="3"/>
+<rect x="306" y="632" width="188" height="34" fill="#171008" stroke="#c9a86a" stroke-width="3"/>
+<rect x="362" y="708" width="76" height="44" fill="#c9a227" stroke="#7a5f14" stroke-width="2.4"/>
+<path d="M376,722 L424,722 M376,736 L424,736" stroke="#4a3a0a" stroke-width="3.4"/>
+<!-- open papers on the podium top -->
+<polygon points="352,632 400,620 400,652 352,660" fill="#ece0d2"/>
+<polygon points="400,620 448,632 448,660 400,652" fill="#dfd0bd"/>
+<!-- gavel raised high right, sounding block below -->
+<rect x="500" y="584" width="66" height="28" fill="#171008" stroke="#c9a86a" stroke-width="3" transform="rotate(-16 533 598)"/>
+<line x1="533" y1="610" x2="486" y2="678" stroke="#3a2412" stroke-width="9"/>
+<rect x="472" y="670" width="58" height="14" fill="#241708" stroke="#c9a86a" stroke-width="2.4" transform="rotate(-8 501 677)"/>
+</g>
+<!-- foot hatch -->
+<g stroke="#33270f" stroke-width="3.2">
+<line x1="170" y1="938" x2="630" y2="938"/>
+<line x1="215" y1="908" x2="250" y2="944"/><line x1="545" y1="908" x2="580" y2="944"/>
+</g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#92400e" stroke-width="3" opacity=".8"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>

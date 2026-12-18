@@ -1,6 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for Einführung in die Systemtheorie">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#8ab4d0" stop-opacity=".20"/><stop offset="1" stop-color="#8ab4d0" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#8ab4d0" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#8ab4d0" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#8ab4d0" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#8ab4d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><circle cx="400" cy="330" r="70"/><circle cx="400" cy="330" r="160"/><circle cx="400" cy="330" r="250"/><path d="M400 80v500M150 330h500"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#8ab4d0" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#8ab4d0" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#8ab4d0" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Einführung in die Systemtheorie — nested recursive systems: a membrane-bound centre system orbited by smaller systems on looping arrows</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Systems-black ground #0D151D -->
+<rect width="800" height="1000" fill="#0d151d"/>
+<!-- faint environment ring -->
+<circle cx="400" cy="490" r="300" fill="none" stroke="#8ab4d0" stroke-width="2" opacity=".18"/>
+<circle cx="400" cy="490" r="262" fill="none" stroke="#8ab4d0" stroke-width="1.6" opacity=".12"/>
+<!-- sparse environment dots -->
+<g fill="#cfe2ef" opacity=".7"><circle cx="120" cy="140" r="3"/><circle cx="680" cy="120" r="2.6"/><circle cx="720" cy="330" r="3"/><circle cx="90" cy="360" r="2.6"/><circle cx="180" cy="770" r="2.8"/><circle cx="640" cy="800" r="2.8"/><circle cx="400" cy="95" r="2.4"/></g>
+<!-- orbit path -->
+<circle cx="400" cy="490" r="215" fill="none" stroke="#8ab4d0" stroke-width="2" stroke-dasharray="3 10" opacity=".55"/>
+<!-- recursive loop arrows between systems -->
+<g fill="none" stroke="#8ab4d0" stroke-width="3.2" opacity=".9">
+<path d="M470,400 C560,360 620,320 660,260"/>
+<path d="M300,610 C220,660 160,700 120,760"/>
+<path d="M520,620 C580,660 640,680 690,700"/>
+</g>
+<g fill="#8ab4d0">
+<polygon points="660,260 640,258 652,278"/>
+<polygon points="120,760 140,762 128,742"/>
+<polygon points="690,700 670,702 682,682"/>
+</g>
+<!-- satellite system, upper right: the person -->
+<g>
+<circle cx="618" cy="252" r="58" fill="#16283a" stroke="#8ab4d0" stroke-width="3.4"/>
+<circle cx="618" cy="252" r="58" fill="none" stroke="#8ab4d0" stroke-width="9" stroke-dasharray="3 30" opacity=".55"/>
+<circle cx="618" cy="252" r="26" fill="#cfe2ef"/>
+<circle cx="618" cy="252" r="11" fill="#d9a441"/>
+</g>
+<!-- satellite system, lower left: society -->
+<g>
+<circle cx="185" cy="712" r="72" fill="#142434" stroke="#8ab4d0" stroke-width="3.4"/>
+<g fill="#cfe2ef">
+<circle cx="155" cy="690" r="8"/><circle cx="185" cy="676" r="8"/><circle cx="215" cy="690" r="8"/>
+<circle cx="160" cy="720" r="8"/><circle cx="190" cy="726" r="8"/><circle cx="218" cy="718" r="8"/>
+<circle cx="178" cy="748" r="8"/>
+</g>
+<path d="M155,690 L185,676 L215,690 M160,720 L190,726 M178,748 L190,726" stroke="#8ab4d0" stroke-width="2.2" opacity=".8"/>
+</g>
+<!-- THE CENTRE SYSTEM: membrane disc with nucleus, distinction divide -->
+<g>
+<circle cx="400" cy="490" r="132" fill="#16283a"/>
+<circle cx="400" cy="490" r="132" fill="none" stroke="#8ab4d0" stroke-width="4"/>
+<circle cx="400" cy="490" r="152" fill="none" stroke="#8ab4d0" stroke-width="2.4" stroke-dasharray="10 12" opacity=".7"/>
+<!-- distinction: marked side dotted, unmarked side blank -->
+<line x1="400" y1="358" x2="400" y2="622" stroke="#cfe2ef" stroke-width="3"/>
+<g fill="#cfe2ef">
+<path d="M330,430 h34 M330,450 h44 M330,470 h30 M330,490 h40 M330,510 h28 M330,530 h38 M330,550 h24"/>
+<path d="M436,430 h34 M436,450 h44 M436,470 h30 M436,490 h40 M436,510 h28 M436,530 h38 M436,550 h24" opacity=".28"/>
+</g>
+<circle cx="400" cy="490" r="34" fill="#cfe2ef"/>
+<circle cx="400" cy="490" r="17" fill="#d9a441"/>
+<circle cx="400" cy="490" r="6" fill="#0d151d"/>
+</g>
+<!-- observation nodes on the orbit -->
+<g fill="#d9a441"><circle cx="400" cy="275" r="7"/><circle cx="586" cy="597" r="7"/><circle cx="214" cy="597" r="7"/></g>
+<g stroke="#d9a441" stroke-width="2.2" opacity=".8">
+<line x1="400" y1="255" x2="400" y2="268"/><line x1="586" y1="577" x2="586" y2="590"/><line x1="214" y1="577" x2="214" y2="590"/>
+</g>
+<!-- foot: three communication ticks -->
+<g stroke="#8ab4d0" stroke-width="3" opacity=".75">
+<line x1="240" y1="920" x2="330" y2="920"/><line x1="360" y1="920" x2="440" y2="920"/><line x1="470" y1="920" x2="560" y2="920"/>
+</g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#8ab4d0" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
+</svg>

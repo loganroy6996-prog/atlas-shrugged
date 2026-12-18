@@ -1,6 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for Der Doktor Faust">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#b89967" stop-opacity=".20"/><stop offset="1" stop-color="#b89967" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#b89967" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#b89967" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#b89967" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#b89967" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M400 120 520 330 400 540 280 330z"/><path d="M350 274q50-58 100 0v100q-50 58-100 0zM365 318h18m34 0h18M370 390q30 18 60 0"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#b89967" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#b89967" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#b89967" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Der Doktor Faust — a dance-poem stage: crimson curtains, spotlight cone, deco dancer, footlights and theatre masks</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Stage-black ground #120E0A -->
+<rect width="800" height="1000" fill="#120e0a"/>
+<!-- spotlight cone from the top -->
+<polygon points="400,40 235,730 565,730" fill="#e8d9b0" opacity=".16"/>
+<polygon points="400,40 320,730 480,730" fill="#e8d9b0" opacity=".14"/>
+<!-- stage boards -->
+<polygon points="90,730 710,730 760,980 40,980" fill="#171008"/>
+<line x1="90" y1="730" x2="710" y2="730" stroke="#3a2b18" stroke-width="3"/>
+<g stroke="#2a2016" stroke-width="2.4">
+<line x1="400" y1="730" x2="240" y2="980"/><line x1="400" y1="730" x2="400" y2="980"/><line x1="400" y1="730" x2="560" y2="980"/>
+<line x1="120" y1="815" x2="680" y2="815"/><line x1="85" y1="895" x2="715" y2="895"/>
+</g>
+<!-- crimson curtains with fold lines -->
+<path d="M0,0 L168,0 Q150,180 172,360 Q188,520 150,730 L0,730 Z" fill="#4a1616"/>
+<path d="M800,0 L632,0 Q650,180 628,360 Q612,520 650,730 L800,730 Z" fill="#4a1616"/>
+<g stroke="#2e0d0d" stroke-width="4" fill="none" opacity=".8">
+<path d="M44,10 Q36,300 52,700"/><path d="M92,10 Q84,320 100,690"/><path d="M138,10 Q132,300 146,640"/>
+<path d="M756,10 Q764,300 748,700"/><path d="M708,10 Q716,320 700,690"/><path d="M662,10 Q668,300 654,640"/>
+</g>
+<g stroke="#7a3430" stroke-width="2.4" fill="none" opacity=".9">
+<path d="M20,8 Q14,300 28,710"/><path d="M780,8 Q786,300 772,710"/>
+</g>
+<!-- gold valance with scalloped hem -->
+<path d="M0,0 L800,0 L800,58 Q740,104 680,64 Q620,104 560,64 Q500,104 440,64 Q380,104 320,64 Q260,104 200,64 Q140,104 80,64 Q40,92 0,58 Z" fill="#3c1212" stroke="#b89967" stroke-width="2.6"/>
+<g fill="#b89967"><circle cx="140" cy="76" r="4"/><circle cx="320" cy="76" r="4"/><circle cx="500" cy="76" r="4"/><circle cx="680" cy="76" r="4"/></g>
+<!-- theatre masks at the curtain edges -->
+<g>
+<ellipse cx="196" cy="330" rx="27" ry="36" fill="#e9ddc4" stroke="#b89967" stroke-width="2.4"/>
+<path d="M182,322 q6,-6 12,0 M202,322 q6,-6 12,0" stroke="#2a1a0e" stroke-width="2.6" fill="none"/>
+<path d="M184,348 q12,10 24,0" stroke="#2a1a0e" stroke-width="2.6" fill="none"/>
+<ellipse cx="604" cy="330" rx="27" ry="36" fill="#e9ddc4" stroke="#b89967" stroke-width="2.4"/>
+<path d="M590,326 q6,-6 12,0 M610,326 q6,-6 12,0" stroke="#2a1a0e" stroke-width="2.6" fill="none"/>
+<path d="M592,352 q12,-10 24,0" stroke="#2a1a0e" stroke-width="2.6" fill="none"/>
+</g>
+<!-- THE DANCER: deco silhouette mid-leap in the spotlight -->
+<g>
+<ellipse cx="405" cy="752" rx="120" ry="13" fill="#050403" opacity=".5"/>
+<path d="M388,490 Q318,448 292,388" stroke="#d8c9a8" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M412,490 Q482,448 508,388" stroke="#d8c9a8" stroke-width="14" fill="none" stroke-linecap="round"/>
+<circle cx="290" cy="384" r="9" fill="#d8c9a8"/><circle cx="510" cy="384" r="9" fill="#d8c9a8"/>
+<line x1="438" y1="700" x2="512" y2="738" stroke="#2a1a0e" stroke-width="12" stroke-linecap="round"/>
+<line x1="396" y1="706" x2="392" y2="746" stroke="#2a1a0e" stroke-width="12" stroke-linecap="round"/>
+<polygon points="512,738 534,744 514,752" fill="#120e0a"/>
+<polygon points="392,746 392,762 378,760" fill="#120e0a"/>
+<polygon points="400,562 326,706 356,722 382,694 400,714 418,694 444,722 474,706" fill="#a63a2e"/>
+<polygon points="400,562 326,706 356,722 382,694 400,714 418,694 444,722 474,706" fill="none" stroke="#d8c9a8" stroke-width="2.2" opacity=".7"/>
+<polygon points="386,478 414,478 408,566 392,566" fill="#d8c9a8"/>
+<rect x="386" y="554" width="28" height="14" fill="#b89967"/>
+<circle cx="400" cy="454" r="18" fill="#d8c9a8"/>
+<circle cx="400" cy="434" r="9" fill="#2a1a0e"/>
+<path d="M388,462 q12,8 24,0" stroke="#2a1a0e" stroke-width="3" fill="none"/>
+</g>
+<!-- footlights along the stage front -->
+<g>
+<rect x="88" y="730" width="624" height="14" fill="#241a0e" stroke="#b89967" stroke-width="2"/>
+<g fill="#e3a82b">
+<path d="M168,712 C176,726 177,734 168,742 C159,734 160,726 168,712 Z"/>
+<path d="M288,712 C296,726 297,734 288,742 C279,734 280,726 288,712 Z"/>
+<path d="M408,712 C416,726 417,734 408,742 C399,734 400,726 408,712 Z"/>
+<path d="M528,712 C536,726 537,734 528,742 C519,734 520,726 528,712 Z"/>
+<path d="M648,712 C656,726 657,734 648,742 C639,734 640,726 648,712 Z"/>
+</g>
+<g fill="#fff3d0"><circle cx="168" cy="734" r="3"/><circle cx="288" cy="734" r="3"/><circle cx="408" cy="734" r="3"/><circle cx="528" cy="734" r="3"/><circle cx="648" cy="734" r="3"/></g>
+</g>
+<!-- scattered petals / confetti from the dance -->
+<g fill="#e8d9b0" opacity=".8"><ellipse cx="300" cy="620" rx="12" ry="5" transform="rotate(-26 300 620)"/><ellipse cx="505" cy="640" rx="12" ry="5" transform="rotate(22 505 640)"/><ellipse cx="345" cy="700" rx="10" ry="4.4" transform="rotate(14 345 700)"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#b89967" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
+</svg>

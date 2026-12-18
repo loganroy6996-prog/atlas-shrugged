@@ -1,7 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for the path to power">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#b8843f" stop-opacity=".13"/><stop offset="1" stop-color="#19130d" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#b8843f" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#19130d"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#b8843f" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#b8843f" stroke-width="2" opacity=".24"/>
-<path d="M0 630Q130 590 260 630T520 630T800 630V1000H0z" fill="#3b2b1b"/><path d="M0 740H800M0 825H800M0 910H800" stroke="#715332" stroke-width="3" opacity=".7"/><path d="M300 1000L365 680H435L500 1000z" fill="#c59a50" opacity=".68"/><path d="M365 1000L390 700H410L435 1000z" fill="#f0d89b" opacity=".85"/><path d="M330 1000L400 650 470 1000" fill="none" stroke="#dfbd78" stroke-width="4"/><g stroke="#d7b26e" fill="none"><path d="M120 680V280M120 300L45 220M120 300L200 215M120 300V180" stroke-width="12"/><circle cx="120" cy="300" r="25" stroke-width="8"/><path d="M680 710V575H735V710M650 575L707 515 765 575M670 625H716M670 660H716" stroke-width="8"/><path d="M625 710H770" stroke-width="8"/></g><path d="M0 580Q110 510 220 570L280 635M520 640L600 565Q700 520 800 585" fill="#171914"/><circle cx="400" cy="165" r="66" fill="none" stroke="#d7b26e" stroke-width="4"/><path d="M400 118V212M353 165H447" stroke="#d7b26e" stroke-width="4"/>
-<g fill="#b8843f" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">The Path to Power — a young man with a suitcase on a winding Texas hill-country road, telegraph poles to the horizon sunrise</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Hill-country ground #150F08 -->
+<rect width="800" height="1000" fill="#150f08"/>
+<!-- sunrise disc at the horizon, left of the road's end -->
+<circle cx="305" cy="498" r="86" fill="#e8c96a" opacity=".92"/>
+<circle cx="305" cy="498" r="86" fill="none" stroke="#f2e3b8" stroke-width="3"/>
+<!-- morning stars fading -->
+<g fill="#ece0d2" opacity=".7"><circle cx="120" cy="125" r="3"/><circle cx="680" cy="115" r="2.6"/><circle cx="540" cy="190" r="2.8"/><circle cx="250" cy="200" r="2.4"/></g>
+<!-- scrub hill bands -->
+<path d="M0,520 Q200,480 400,515 Q600,550 800,505 L800,640 L0,640 Z" fill="#241708"/>
+<path d="M0,600 Q220,565 440,598 Q640,628 800,590 L800,760 L0,760 Z" fill="#1a1106"/>
+<!-- telegraph poles diminishing to the horizon, with sagging wires -->
+<g stroke="#050403">
+<line x1="600" y1="760" x2="600" y2="540" stroke-width="9"/><line x1="560" y1="575" x2="640" y2="575" stroke-width="7"/>
+<line x1="530" y1="680" x2="530" y2="520" stroke-width="7"/><line x1="500" y1="548" x2="560" y2="548" stroke-width="5"/>
+<line x1="478" y1="620" x2="478" y2="518" stroke-width="5"/><line x1="458" y1="540" x2="498" y2="540" stroke-width="4"/>
+<line x1="445" y1="580" x2="445" y2="522" stroke-width="4"/><line x1="430" y1="538" x2="460" y2="538" stroke-width="3"/>
+</g>
+<g fill="none" stroke="#050403" stroke-width="2.4" opacity=".85">
+<path d="M568,575 Q565,610 535,548"/><path d="M632,575 Q595,600 560,548"/>
+<path d="M508,548 Q490,580 483,540"/><path d="M552,548 Q515,572 498,540"/>
+</g>
+<!-- THE ROAD: an S-curve from the foot to the horizon -->
+<path d="M250,1000 C320,840 300,740 360,650 C390,605 400,565 402,528 L438,528 C436,575 420,625 390,675 C340,760 370,880 460,1000 Z" fill="#6b4a2f"/>
+<path d="M250,1000 C320,840 300,740 360,650 C390,605 400,565 402,528 M438,528 C436,575 420,625 390,675 C340,760 370,880 460,1000" fill="none" stroke="#e8c96a" stroke-width="2.6" opacity=".7"/>
+<g stroke="#4a3118" stroke-width="3" opacity=".8">
+<line x1="310" y1="830" x2="400" y2="830"/><line x1="345" y1="740" x2="405" y2="745"/><line x1="385" y1="660" x2="425" y2="660"/>
+</g>
+<!-- THE YOUNG MAN on the road with a suitcase, nearer centre, shirt catching the light -->
+<g>
+<ellipse cx="368" cy="738" rx="26" ry="5" fill="#2a1a0e" opacity=".7"/>
+<path d="M350,672 Q344,706 352,734 L386,734 Q394,706 388,672 Q369,660 350,672 Z" fill="#0a0603"/>
+<path d="M354,676 Q368,668 384,676 L382,706 L356,706 Z" fill="#e8d9b0"/>
+<circle cx="369" cy="656" r="14" fill="#0a0603"/>
+<rect x="390" y="696" width="36" height="26" rx="4" fill="#0a0603"/>
+<path d="M388,694 Q406,700 416,714" stroke="#0a0603" stroke-width="8" fill="none" stroke-linecap="round"/>
+<line x1="356" y1="734" x2="352" y2="748" stroke="#0a0603" stroke-width="7"/>
+</g>
+<!-- mesquite scrub blobs on the banks -->
+<g fill="#050403">
+<ellipse cx="150" cy="700" rx="52" ry="26"/><rect x="146" y="716" width="8" height="30"/>
+<ellipse cx="680" cy="720" rx="58" ry="28"/><rect x="676" y="736" width="8" height="32"/>
+<ellipse cx="205" cy="600" rx="34" ry="18"/><ellipse cx="655" cy="585" rx="36" ry="19"/>
+</g>
+<!-- foreground stones and dust ticks on the verges -->
+<g fill="#3d2812"><ellipse cx="170" cy="900" rx="26" ry="12"/><ellipse cx="610" cy="920" rx="30" ry="13"/><ellipse cx="250" cy="960" rx="20" ry="9"/></g>
+<g stroke="#e8c96a" stroke-width="2.4" opacity=".5"><line x1="150" y1="850" x2="240" y2="850"/><line x1="560" y1="870" x2="650" y2="870"/><line x1="200" y1="800" x2="270" y2="800"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#92400e" stroke-width="3" opacity=".8"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>

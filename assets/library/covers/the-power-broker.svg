@@ -1,7 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for the power broker">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#8fa2ad" stop-opacity=".13"/><stop offset="1" stop-color="#14171b" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#8fa2ad" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#14171b"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#8fa2ad" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#8fa2ad" stroke-width="2" opacity=".24"/>
-<g stroke="#8596a2" fill="none" opacity=".75"><path d="M190 80V890M300 80V890M410 80V890M520 80V890M630 80V890" stroke-width="2"/><path d="M80 190H720M80 300H720M80 410H720M80 520H720M80 630H720M80 740H720" stroke-width="2"/></g><path d="M380 150L460 150 470 310 525 365 500 890H300L275 365 330 310z" fill="#262c32" stroke="#b5a58b" stroke-width="7"/><g fill="#a9bac4"><rect x="350" y="220" width="28" height="42"/><rect x="410" y="220" width="28" height="42"/><rect x="350" y="295" width="28" height="42"/><rect x="410" y="295" width="28" height="42"/><rect x="350" y="395" width="28" height="42"/><rect x="410" y="395" width="28" height="42"/></g><path d="M90 680Q225 610 290 565L360 530M710 760Q575 690 510 640L450 585" fill="none" stroke="#d4a856" stroke-width="12"/><path d="M80 735Q400 850 720 735" fill="none" stroke="#d4a856" stroke-width="5"/><path d="M110 710Q400 810 690 710" fill="none" stroke="#d4a856" stroke-width="3" opacity=".8"/><circle cx="400" cy="530" r="19" fill="#d4a856"/>
-<g fill="#8fa2ad" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">The Power Broker — a suspension bridge over the city grid, highway interchanges looping below, one figure on the deck</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Slate-night ground #0E1319 -->
+<rect width="800" height="1000" fill="#0e1319"/>
+<!-- sparse window stars / aircraft dots -->
+<g fill="#cfe2ef" opacity=".7"><circle cx="110" cy="120" r="2.8"/><circle cx="690" cy="110" r="2.5"/><circle cx="560" cy="180" r="2.7"/><circle cx="230" cy="195" r="2.4"/></g>
+<!-- city skyline silhouette behind the deck -->
+<g fill="#060a0e">
+<rect x="0" y="430" width="70" height="190"/><rect x="78" y="380" width="56" height="240"/>
+<rect x="142" y="460" width="80" height="160"/><rect x="230" y="400" width="60" height="220"/>
+<rect x="298" y="470" width="74" height="150"/><rect x="440" y="450" width="66" height="170"/>
+<rect x="514" y="395" width="58" height="225"/><rect x="580" y="465" width="82" height="155"/>
+<rect x="670" y="410" width="62" height="210"/><rect x="740" y="455" width="60" height="165"/>
+<polygon points="85,380 111,335 137,380"/><polygon points="521,395 550,345 579,395"/>
+</g>
+<g fill="#e8c96a">
+<rect x="92" y="410" width="10" height="13"/><rect x="112" y="440" width="10" height="13" opacity=".7"/><rect x="246" y="435" width="10" height="13"/><rect x="266" y="470" width="10" height="13" opacity=".6"/>
+<rect x="530" y="430" width="10" height="13"/><rect x="550" y="465" width="10" height="13" opacity=".8"/><rect x="686" y="445" width="10" height="13"/>
+<rect x="30" y="470" width="10" height="13" opacity=".7"/><rect x="456" y="485" width="10" height="13" opacity=".6"/>
+</g>
+<!-- THE BRIDGE: two towers, deck, suspension cables -->
+<g>
+<path d="M0,330 Q200,540 330,540 M800,330 Q600,540 470,540 M330,540 Q400,560 470,540" fill="none" stroke="#aebcc9" stroke-width="5" opacity=".95"/>
+<path d="M0,620 L800,620" stroke="#8b98a5" stroke-width="5" opacity=".9"/>
+<g fill="#05080a">
+<rect x="318" y="300" width="26" height="340"/><rect x="456" y="300" width="26" height="340"/>
+</g>
+<g stroke="#8b98a5" stroke-width="2">
+<line x1="318" y1="340" x2="344" y2="340"/><line x1="318" y1="400" x2="344" y2="400"/><line x1="318" y1="460" x2="344" y2="460"/><line x1="318" y1="520" x2="344" y2="520"/>
+<line x1="456" y1="340" x2="482" y2="340"/><line x1="456" y1="400" x2="482" y2="400"/><line x1="456" y1="460" x2="482" y2="460"/><line x1="456" y1="520" x2="482" y2="520"/>
+</g>
+<g stroke="#5b6a78" stroke-width="2.2">
+<line x1="180" y1="620" x2="180" y2="520"/><line x1="250" y1="620" x2="250" y2="555"/><line x1="550" y1="620" x2="550" y2="555"/><line x1="620" y1="620" x2="620" y2="520"/>
+</g>
+<rect x="0" y="620" width="800" height="20" fill="#05080a"/>
+<rect x="0" y="620" width="800" height="4" fill="#8b98a5" opacity=".8"/>
+<!-- deck lamps -->
+<g fill="#e8c96a"><circle cx="120" cy="606" r="4.4"/><circle cx="400" cy="606" r="4.4"/><circle cx="680" cy="606" r="4.4"/></g>
+</g>
+<!-- the power broker: lone silhouette standing at the deck centre, rim-lit -->
+<circle cx="400" cy="562" r="58" fill="#e8ddc0" opacity=".14"/>
+<g fill="#050403" stroke="#cfe2ef" stroke-width="1.4">
+<path d="M390,620 L390,566 L410,566 L410,620 Z"/>
+<circle cx="400" cy="554" r="11"/>
+<path d="M408,576 Q428,590 434,606" stroke="#050403" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+<!-- water band under the bridge -->
+<path d="M0,700 Q160,672 320,698 T640,696 T800,692 L800,780 L0,780 Z" fill="#0a1620"/>
+<line x1="0" y1="640" x2="800" y2="640" stroke="#33404d" stroke-width="2"/>
+<g stroke="#5b7a99" stroke-width="2.6" opacity=".7"><path d="M60,725 Q140,708 220,725 T380,725"/><path d="M470,730 Q550,714 630,730 T780,728"/></g>
+<!-- highway interchange loops in the foreground -->
+<g fill="none">
+<path d="M-10,880 C220,800 380,940 560,860 C660,815 730,850 810,900" stroke="#232e38" stroke-width="34"/>
+<path d="M-10,880 C220,800 380,940 560,860 C660,815 730,850 810,900" stroke="#5b6a78" stroke-width="3" stroke-dasharray="18 14"/>
+<path d="M120,1000 C260,900 420,980 560,900 C640,855 720,880 800,930" stroke="#1c262f" stroke-width="30"/>
+<path d="M120,1000 C260,900 420,980 560,900 C640,855 720,880 800,930" stroke="#475569" stroke-width="2.6" stroke-dasharray="16 13"/>
+</g>
+<g fill="#e8c96a"><circle cx="300" cy="888" r="4"/><circle cx="520" cy="878" r="4"/><circle cx="660" cy="908" r="4"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#475569" stroke-width="3" opacity=".8"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>

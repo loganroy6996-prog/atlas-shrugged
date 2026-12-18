@@ -1,7 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for portrait of the artist">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#b39a69" stop-opacity=".13"/><stop offset="1" stop-color="#101611" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#b39a69" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#101611"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#b39a69" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#b39a69" stroke-width="2" opacity=".24"/>
-<path d="M170 840V360Q170 170 400 130Q630 170 630 360V840" fill="#1d231e" stroke="#c0a875" stroke-width="8"/><path d="M220 840V370Q220 230 400 195Q580 230 580 370V840" fill="none" stroke="#78664a" stroke-width="5"/><path d="M260 840V420Q260 300 400 260Q540 300 540 420V840" fill="#101512" stroke="#c0a875" stroke-width="4"/><path d="M400 270V610M265 455h270" stroke="#c0a875" stroke-width="5"/><path d="M268 310L395 270V450L268 455z" fill="#6e3328" opacity=".75"/><path d="M405 270L532 310V455L405 450z" fill="#254b48" opacity=".78"/><path d="M268 463L395 458V620L268 700z" fill="#9a6b34" opacity=".55"/><path d="M405 458L532 463V700L405 620z" fill="#39386a" opacity=".7"/><path d="M368 840V735Q400 680 432 735V840" fill="#d9b65a"/><path d="M400 710c-42 52-34 82 0 100 34-18 42-48 0-100z" fill="#efc758"/><g fill="none" stroke="#c0a875" stroke-width="3" opacity=".7"><path d="M115 850h90M595 850h90M140 890h520"/><circle cx="400" cy="885" r="32"/></g>
-<g fill="#b39a69" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">A Portrait of the Artist as a Young Man — a young figure on a shore rock before a rising sun, a gull soaring over the sea</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Dawn ground #171208 -->
+<rect width="800" height="1000" fill="#171208"/>
+<!-- the great rising sun at the horizon -->
+<circle cx="400" cy="545" r="185" fill="#e8c96a"/>
+<circle cx="400" cy="545" r="185" fill="none" stroke="#f2e3b8" stroke-width="3.4" opacity=".8"/>
+<circle cx="400" cy="545" r="150" fill="none" stroke="#b8893d" stroke-width="2.2" opacity=".65"/>
+<!-- fading stars above the dawn -->
+<g fill="#ece0d2" opacity=".7"><circle cx="120" cy="130" r="3"/><circle cx="300" cy="100" r="2.5"/><circle cx="520" cy="120" r="2.8"/><circle cx="680" cy="180" r="2.5"/><circle cx="180" cy="250" r="2.4"/><circle cx="640" cy="300" r="2.4"/></g>
+<!-- sea bands below the horizon -->
+<path d="M0,545 L800,545 L800,650 L0,650 Z" fill="#2a2114"/>
+<path d="M0,650 Q160,620 320,650 T640,650 T800,645 L800,780 L0,780 Z" fill="#1c160c"/>
+<path d="M0,780 Q200,750 400,780 T800,775 L800,1000 L0,1000 Z" fill="#120d07"/>
+<g fill="none" stroke="#e8c96a" stroke-width="2.6" opacity=".55">
+<path d="M0,590 Q120,572 240,590 T480,590 T720,588"/>
+<path d="M0,700 Q140,680 280,700 T560,700 T800,698"/>
+</g>
+<!-- sun glitter path on the water -->
+<g stroke="#e8c96a" stroke-width="3" opacity=".7">
+<line x1="340" y1="575" x2="460" y2="575"/><line x1="356" y1="605" x2="444" y2="605"/><line x1="368" y1="638" x2="432" y2="638"/><line x1="350" y1="672" x2="450" y2="672"/><line x1="372" y1="706" x2="428" y2="706"/>
+</g>
+<!-- distant sail on the left water -->
+<g fill="#0d0906"><polygon points="150,612 150,572 176,604"/><rect x="146" y="604" width="36" height="9"/><path d="M150,612 Q166,620 182,612 L178,622 L154,622 Z"/></g>
+<!-- the shore promontory rock, foreground centre -->
+<path d="M210,1000 L270,790 L340,720 L470,720 L545,800 L600,1000 Z" fill="#070503"/>
+<path d="M270,790 L340,720 L470,720 L545,800" fill="none" stroke="#a08968" stroke-width="2.6" opacity=".7"/>
+<g fill="#1c1409"><polygon points="120,930 210,880 300,930 260,975 150,970"/><polygon points="540,950 620,910 700,950 660,990 570,985"/></g>
+<!-- THE YOUNG ARTIST: back-view figure on the rock, arm raised to the sun -->
+<g fill="#050403">
+<path d="M388,560 Q380,640 388,726 L424,726 Q432,640 424,562 Q406,546 388,560 Z"/>
+<circle cx="406" cy="534" r="20"/>
+<path d="M424,574 Q462,548 484,512" stroke="#050403" stroke-width="13" fill="none" stroke-linecap="round"/>
+<circle cx="488" cy="506" r="8"/>
+<path d="M388,580 Q366,620 364,664" stroke="#050403" stroke-width="12" fill="none" stroke-linecap="round"/>
+</g>
+<!-- soaring gull, upper right -->
+<g fill="#e9ddc4">
+<path d="M560,300 Q590,272 622,292 Q592,300 578,318 Q566,308 560,300 Z"/>
+<path d="M622,292 Q652,268 686,284 Q656,296 636,308 Q628,300 622,292 Z"/>
+<polygon points="566,306 548,318 566,322"/>
+</g>
+<!-- smaller distant birds -->
+<g stroke="#e9ddc4" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".85">
+<path d="M180,330 q11,-9 22,0 q11,-9 22,0"/>
+<path d="M250,285 q9,-8 18,0 q9,-8 18,0"/>
+</g>
+<!-- foam ticks at the rock foot -->
+<g stroke="#e8e0cc" stroke-width="2.6" opacity=".65">
+<path d="M230,820 q18,-8 36,0"/><path d="M540,840 q18,-8 36,0"/><path d="M300,890 q18,-8 36,0"/>
+</g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#a08968" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>

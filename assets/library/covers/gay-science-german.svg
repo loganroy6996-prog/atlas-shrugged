@@ -1,6 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for Die fröhliche Wissenschaft">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#55c6b0" stop-opacity=".20"/><stop offset="1" stop-color="#55c6b0" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#55c6b0" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#55c6b0" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#55c6b0" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#55c6b0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M160 418q120-150 240 0t240 0"/><circle cx="400" cy="330" r="170"/><path d="M400 160v340m-170-170h340"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#55c6b0" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#55c6b0" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#55c6b0" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Die fröhliche Wissenschaft — a prism scattering one beam into a spectrum fan over sea waves, a dancer with tambourine on the crest</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Deep-teal ground #0A1A18 -->
+<rect width="800" height="1000" fill="#0a1a18"/>
+<!-- small fixed sun, upper left -->
+<circle cx="132" cy="145" r="42" fill="#f5b301"/>
+<circle cx="132" cy="145" r="42" fill="none" stroke="#ffedbe" stroke-width="3"/>
+<!-- sparklers in the sky -->
+<g fill="#ffedbe"><circle cx="320" cy="120" r="3"/><circle cx="520" cy="100" r="2.6"/><circle cx="660" cy="170" r="3"/><circle cx="430" cy="220" r="2.4"/><circle cx="250" cy="260" r="2.6"/></g>
+<g stroke="#55c6b0" stroke-width="3" stroke-linecap="round" opacity=".9">
+<path d="M352,112 l14,14 M366,112 l-14,14"/><path d="M552,92 l12,12 M564,92 l-12,12"/><path d="M692,162 l12,12 M704,162 l-12,12"/>
+</g>
+<!-- the incoming white beam -->
+<polygon points="70,420 300,448 300,472 70,452" fill="#f7efcf" opacity=".85"/>
+<!-- THE PRISM: glass triangle with facets -->
+<g>
+<polygon points="300,340 430,560 255,560" fill="#bfe6da" opacity=".22" stroke="#e9f4ee" stroke-width="4"/>
+<polygon points="300,340 430,560 350,560" fill="#e9f4ee" opacity=".18"/>
+<line x1="300" y1="340" x2="368" y2="560" stroke="#e9f4ee" stroke-width="2.4" opacity=".7"/>
+<line x1="352" y1="448" x2="368" y2="560" stroke="#e9f4ee" stroke-width="2" opacity=".5"/>
+<circle cx="300" cy="340" r="6" fill="#f7efcf"/><circle cx="430" cy="560" r="6" fill="#e9f4ee"/><circle cx="255" cy="560" r="6" fill="#e9f4ee"/>
+</g>
+<!-- spectrum fan bursting from the prism's right face -->
+<g>
+<polygon points="408,455 752,300 752,352" fill="#55c6b0" opacity=".9"/>
+<polygon points="418,478 752,365 752,425" fill="#7fc97a" opacity=".9"/>
+<polygon points="428,500 752,440 752,505" fill="#f5b301" opacity=".9"/>
+<polygon points="438,520 752,520 752,585" fill="#e4572e" opacity=".9"/>
+<polygon points="448,538 752,600 752,660" fill="#c23b4e" opacity=".85"/>
+</g>
+<!-- sea bands at the foot -->
+<path d="M0,700 Q120,665 240,700 T480,700 T720,700 L800,712 L800,1000 L0,1000 Z" fill="#0e2a26"/>
+<path d="M0,790 Q140,750 280,790 T560,790 T800,780 L800,1000 L0,1000 Z" fill="#081b18"/>
+<g fill="none" stroke="#55c6b0" stroke-width="3.4" opacity=".75">
+<path d="M0,730 Q100,705 200,730 T400,730 T600,730 T800,725"/>
+<path d="M0,820 Q120,795 240,820 T480,820 T720,815"/>
+</g>
+<!-- THE DANCER with tambourine on the wave crest, right of centre -->
+<g transform="translate(500 655) scale(1.55) translate(-500 -655)">
+<path d="M492,700 Q470,660 478,628" stroke="#e9f4ee" stroke-width="11" fill="none" stroke-linecap="round"/>
+<circle cx="518" cy="578" r="26" fill="none" stroke="#f5b301" stroke-width="8"/>
+<g fill="#f5b301"><circle cx="518" cy="552" r="4"/><circle cx="540" cy="568" r="4"/><circle cx="540" cy="590" r="4"/><circle cx="518" cy="604" r="4"/><circle cx="496" cy="590" r="4"/><circle cx="496" cy="568" r="4"/></g>
+<path d="M492,700 Q510,655 502,622" stroke="#e9f4ee" stroke-width="11" fill="none" stroke-linecap="round"/>
+<path d="M484,612 Q530,640 540,700 L500,700 Z" fill="#e4572e"/>
+<polygon points="476,700 516,700 508,648 484,648" fill="#e9f4ee"/>
+<circle cx="496" cy="596" r="16" fill="#e9f4ee"/>
+<circle cx="496" cy="578" r="8" fill="#0a1a18"/>
+<path d="M508,700 L548,726" stroke="#e9f4ee" stroke-width="10" stroke-linecap="round"/>
+</g>
+<!-- birds over the fan -->
+<g stroke="#e9f4ee" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M610,230 q13,-11 26,0 q13,-11 26,0"/>
+<path d="M665,275 q11,-9 22,0 q11,-9 22,0"/>
+</g>
+<!-- foam flecks -->
+<g fill="#bfe6da" opacity=".8"><ellipse cx="180" cy="760" rx="20" ry="6" transform="rotate(-8 180 760)"/><ellipse cx="340" cy="850" rx="24" ry="7" transform="rotate(6 340 850)"/><ellipse cx="620" cy="880" rx="22" ry="6" transform="rotate(-6 620 880)"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#55c6b0" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
+</svg>

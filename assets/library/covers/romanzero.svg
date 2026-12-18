@@ -1,6 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for Romanzero">
-<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#252522"/><stop offset="1" stop-color="#101110"/></linearGradient><radialGradient id="glow"><stop stop-color="#be8eaf" stop-opacity=".20"/><stop offset="1" stop-color="#be8eaf" stop-opacity="0"/></radialGradient><pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H32" stroke="#be8eaf" stroke-opacity=".045"/></pattern></defs>
-<rect width="800" height="1000" fill="url(#paper)"/><rect width="800" height="1000" fill="url(#glow)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#be8eaf" stroke-width="2" opacity=".52"/><path d="M62 172H738M62 832H738" stroke="#be8eaf" stroke-width="2" opacity=".28"/>
-<g fill="none" stroke="#be8eaf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity=".92"><path d="M400 110c-115 0-190 82-190 192 0 130 110 220 190 280 80-60 190-150 190-280 0-110-75-192-190-192z"/><path d="M320 304q80-72 160 0m-140 70q60 40 120 0"/></g><circle cx="400" cy="330" r="280" fill="none" stroke="#be8eaf" stroke-opacity=".13" stroke-width="2"/><circle cx="400" cy="330" r="245" fill="none" stroke="#be8eaf" stroke-opacity=".08" stroke-width="2"/>
-<g fill="#be8eaf" opacity=".74"><circle cx="86" cy="88" r="4"/><circle cx="714" cy="88" r="4"/><circle cx="86" cy="912" r="4"/><circle cx="714" cy="912" r="4"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Romanzero — three poem arches in plum-black stone: candle, layered rose over an open book, long quill, petals falling onto manuscript lines</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Plum-black ground #17131A -->
+<rect width="800" height="1000" fill="#17131a"/>
+<!-- pale moon disc behind the arches -->
+<circle cx="400" cy="350" r="262" fill="#d9c2d4" opacity=".15"/>
+<circle cx="400" cy="350" r="262" fill="none" stroke="#be8eaf" stroke-width="2" opacity=".3"/>
+<!-- sparse stars -->
+<g fill="#e6d3df" opacity=".75"><circle cx="80" cy="105" r="3"/><circle cx="712" cy="92" r="2.5"/><circle cx="655" cy="165" r="3"/><circle cx="140" cy="185" r="2.4"/><circle cx="728" cy="305" r="2.6"/><circle cx="70" cy="345" r="2.4"/><circle cx="400" cy="70" r="2.6"/></g>
+<!-- the three poem arches, stone pillars to the foot -->
+<g>
+<path d="M138,800 L138,415 Q138,232 204,224 Q270,232 270,415 L270,800 Z" fill="#21171f" stroke="#be8eaf" stroke-width="3"/>
+<path d="M530,800 L530,415 Q530,232 596,224 Q662,232 662,415 L662,800 Z" fill="#21171f" stroke="#be8eaf" stroke-width="3"/>
+<path d="M288,800 L288,322 Q288,148 400,140 Q512,148 512,322 L512,800 Z" fill="#261b24" stroke="#be8eaf" stroke-width="3.4"/>
+<g fill="none" stroke="#be8eaf" stroke-width="1.6" opacity=".5">
+<path d="M153,800 L153,418 Q153,248 204,240 Q255,248 255,418 L255,800"/>
+<path d="M545,800 L545,418 Q545,248 596,240 Q647,248 647,418 L647,800"/>
+<path d="M305,800 L305,326 Q305,166 400,158 Q495,166 495,326 L495,800"/>
+</g>
+<!-- pillar capitals -->
+<g fill="#17131a" stroke="#be8eaf" stroke-width="2">
+<rect x="128" y="398" width="152" height="16"/><rect x="520" y="398" width="152" height="16"/><rect x="278" y="306" width="244" height="18"/>
+</g>
+</g>
+<!-- centre arch: layered rose over an open book on a stone lectern -->
+<g>
+<g fill="#8a5f83" stroke="#5d3d59" stroke-width="2">
+<ellipse cx="400" cy="352" rx="24" ry="42"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(45 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(90 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(135 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(180 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(225 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(270 400 394)"/>
+<ellipse cx="400" cy="352" rx="24" ry="42" transform="rotate(315 400 394)"/>
+</g>
+<g fill="#a97a9c">
+<ellipse cx="400" cy="370" rx="17" ry="30"/>
+<ellipse cx="400" cy="370" rx="17" ry="30" transform="rotate(60 400 400)"/>
+<ellipse cx="400" cy="370" rx="17" ry="30" transform="rotate(120 400 400)"/>
+<ellipse cx="400" cy="370" rx="17" ry="30" transform="rotate(180 400 400)"/>
+<ellipse cx="400" cy="370" rx="17" ry="30" transform="rotate(240 400 400)"/>
+<ellipse cx="400" cy="370" rx="17" ry="30" transform="rotate(300 400 400)"/>
+</g>
+<path d="M382,388 a18,18 0 1 1 18,24 a11,11 0 1 0 -11,-15 a6,6 0 1 1 6,7" fill="none" stroke="#e3cddd" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="400" cy="400" r="5" fill="#d7a95c"/>
+<!-- stone lectern -->
+<polygon points="330,800 470,800 452,668 348,668" fill="#1c1219" stroke="#be8eaf" stroke-width="2.4"/>
+<rect x="340" y="648" width="120" height="20" fill="#1c1219" stroke="#be8eaf" stroke-width="2.4"/>
+<!-- open book resting on the lectern cap -->
+<polygon points="318,552 400,532 400,628 318,644" fill="#ece0d2"/>
+<polygon points="400,532 482,552 482,644 400,628" fill="#dfd0bd"/>
+<line x1="400" y1="532" x2="400" y2="628" stroke="#8a7a68" stroke-width="3"/>
+<g stroke="#7d6a58" stroke-width="2.4" opacity=".85">
+<line x1="332" y1="570" x2="386" y2="560"/><line x1="332" y1="588" x2="386" y2="578"/><line x1="332" y1="606" x2="386" y2="596"/>
+<line x1="414" y1="560" x2="468" y2="570"/><line x1="414" y1="578" x2="468" y2="588"/><line x1="414" y1="596" x2="468" y2="606"/>
+</g>
+<polygon points="392,628 408,632 404,682 396,680" fill="#a63a2e"/>
+</g>
+<!-- left arch: vigil candles -->
+<g>
+<circle cx="204" cy="462" r="52" fill="#d7a95c" opacity=".13"/>
+<rect x="188" y="492" width="32" height="104" fill="#ece0d2"/>
+<path d="M190,520 q-4,14 2,24 M220,514 q5,12 0,22" stroke="#ece0d2" stroke-width="4" fill="none" opacity=".9"/>
+<path d="M204,432 C218,456 220,470 204,486 C188,470 190,456 204,432 Z" fill="#e3a82b"/>
+<path d="M204,456 C211,468 212,476 204,483 C196,476 197,468 204,456 Z" fill="#fff3d0"/>
+<rect x="236" y="530" width="22" height="66" fill="#cbb9a8"/>
+<polygon points="172,596 268,596 254,622 186,622" fill="#3a2c33" stroke="#be8eaf" stroke-width="2"/>
+<rect x="198" y="622" width="12" height="86" fill="#3a2c33"/>
+<line x1="186" y1="622" x2="224" y2="622" stroke="#be8eaf" stroke-width="2"/>
+</g>
+<!-- right arch: long quill and inkpot -->
+<g>
+<path d="M578,300 C640,386 652,478 636,574 C600,512 578,438 574,368 C573,338 574,316 578,300 Z" fill="#e6d3df" opacity=".92"/>
+<path d="M578,300 C606,404 624,492 636,574" stroke="#8a6d84" stroke-width="3" fill="none"/>
+<g stroke="#8a6d84" stroke-width="1.8" fill="none" opacity=".85">
+<path d="M592,372 q22,10 34,28 M600,424 q22,8 34,26 M610,478 q18,6 28,22"/>
+<path d="M586,356 q-14,16 -16,36 M594,410 q-16,14 -20,34 M604,466 q-16,10 -22,30"/>
+</g>
+<rect x="562" y="622" width="60" height="50" fill="#2c2129" stroke="#be8eaf" stroke-width="2.4"/>
+<rect x="574" y="608" width="36" height="16" fill="#17131a" stroke="#be8eaf" stroke-width="2"/>
+<ellipse cx="592" cy="616" rx="13" ry="3.6" fill="#0d0a10"/>
+</g>
+<!-- falling petals -->
+<g fill="#c99bbd">
+<ellipse cx="318" cy="270" rx="15" ry="6.5" transform="rotate(-24 318 270)" opacity=".85"/>
+<ellipse cx="495" cy="300" rx="14" ry="6" transform="rotate(30 495 300)" opacity=".8"/>
+<ellipse cx="345" cy="480" rx="13" ry="5.5" transform="rotate(18 345 480)" opacity=".7"/>
+<ellipse cx="478" cy="512" rx="14" ry="6" transform="rotate(-30 478 512)" opacity=".75"/>
+<ellipse cx="300" cy="596" rx="12" ry="5" transform="rotate(42 300 596)" opacity=".6"/>
+</g>
+<!-- foot: plinth band, then manuscript lines continuing below -->
+<rect x="104" y="800" width="592" height="20" fill="#100c12" stroke="#be8eaf" stroke-width="2"/>
+<g stroke="#be8eaf" stroke-width="2" opacity=".32">
+<line x1="110" y1="848" x2="330" y2="848"/><line x1="420" y1="848" x2="690" y2="848"/>
+<line x1="110" y1="874" x2="260" y2="874"/><line x1="350" y1="874" x2="690" y2="874"/>
+<line x1="110" y1="900" x2="480" y2="900"/><line x1="570" y1="900" x2="690" y2="900"/>
+<line x1="180" y1="926" x2="690" y2="926"/>
+</g>
+<g fill="#c99bbd">
+<ellipse cx="208" cy="842" rx="19" ry="8" transform="rotate(-10 208 842)" opacity=".85"/>
+<ellipse cx="400" cy="856" rx="23" ry="9" transform="rotate(6 400 856)" opacity=".9"/>
+<ellipse cx="598" cy="840" rx="18" ry="8" transform="rotate(14 598 840)" opacity=".85"/>
+<ellipse cx="292" cy="892" rx="14" ry="6" transform="rotate(28 292 892)" opacity=".6"/>
+<ellipse cx="516" cy="906" rx="14" ry="6" transform="rotate(-22 516 906)" opacity=".6"/>
+</g>
+<!-- margin tally ticks -->
+<g stroke="#be8eaf" stroke-width="3" opacity=".7">
+<line x1="62" y1="460" x2="98" y2="460"/><line x1="62" y1="478" x2="86" y2="478"/>
+<line x1="702" y1="460" x2="738" y2="460"/><line x1="714" y1="478" x2="738" y2="478"/>
+</g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#be8eaf" stroke-width="3" opacity=".8"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
+</svg>

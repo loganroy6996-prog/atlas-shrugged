@@ -1,7 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for ulysses">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#4c9ab2" stop-opacity=".13"/><stop offset="1" stop-color="#0b1721" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#4c9ab2" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#0b1721"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#4c9ab2" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#4c9ab2" stroke-width="2" opacity=".24"/>
-<path d="M0 610 Q100 570 200 610T400 610T600 610T800 610V1000H0z" fill="#102531"/><path d="M0 680 Q100 645 200 680T400 680T600 680T800 680M0 760Q100 725 200 760T400 760T600 760T800 760" fill="none" stroke="#4297ad" stroke-width="5" opacity=".65"/><g fill="none" stroke="#a6c1c1" stroke-width="3" opacity=".48"><path d="M100 100V470L250 600M250 100V350L400 480M400 80V250L540 390M560 100V320L710 500"/><path d="M45 180H755M50 300H750M65 420H735M90 530H710"/></g><path d="M400 130c-140 0-240 105-240 238 0 120 95 208 218 208 105 0 180-70 180-160 0-75-59-129-133-129-58 0-98 38-98 88 0 37 28 64 63 64" fill="none" stroke="#e2b869" stroke-width="12" stroke-linecap="round"/><circle cx="400" cy="130" r="18" fill="#e2b869"/><g fill="#d7e4dd"><circle cx="175" cy="345" r="7"/><circle cx="550" cy="266" r="7"/><circle cx="650" cy="520" r="7"/></g><path d="M675 160l34 86-34-18-34 18z" fill="#d7e4dd" opacity=".8"/>
-<g fill="#4c9ab2" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Ulysses — one Dublin day: a clock dial over the skyline, a dotted wandering route, a boat crossing the waves</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Marine ground #0B1721 -->
+<rect width="800" height="1000" fill="#0b1721"/>
+<!-- day clock dial, top centre -->
+<g>
+<circle cx="400" cy="235" r="105" fill="#102531" stroke="#e2b869" stroke-width="4"/>
+<circle cx="400" cy="235" r="84" fill="none" stroke="#a6c1c1" stroke-width="2" opacity=".7"/>
+<g stroke="#e2b869" stroke-width="4">
+<line x1="400" y1="148" x2="400" y2="164"/><line x1="400" y1="306" x2="400" y2="322"/><line x1="313" y1="235" x2="329" y2="235"/><line x1="471" y1="235" x2="487" y2="235"/>
+<line x1="339" y1="174" x2="350" y2="185"/><line x1="450" y1="285" x2="461" y2="296"/><line x1="461" y1="174" x2="450" y2="185"/><line x1="350" y1="285" x2="339" y2="296"/>
+</g>
+<line x1="400" y1="235" x2="400" y2="172" stroke="#e2b869" stroke-width="6" stroke-linecap="round"/>
+<line x1="400" y1="235" x2="448" y2="258" stroke="#d7e4dd" stroke-width="6" stroke-linecap="round"/>
+<circle cx="400" cy="235" r="10" fill="#e2b869"/>
+</g>
+<!-- sparse morning stars -->
+<g fill="#d7e4dd" opacity=".75"><circle cx="110" cy="130" r="3"/><circle cx="690" cy="120" r="2.6"/><circle cx="150" cy="280" r="2.5"/><circle cx="665" cy="300" r="2.8"/></g>
+<!-- the dotted wandering route across the sky -->
+<path d="M105,430 C220,340 300,430 400,380 C500,330 560,420 695,360" fill="none" stroke="#e2b869" stroke-width="5" stroke-dasharray="1 16" stroke-linecap="round"/>
+<g fill="#e2b869"><circle cx="105" cy="430" r="7"/><circle cx="400" cy="380" r="7"/><circle cx="695" cy="360" r="7"/></g>
+<!-- Dublin skyline silhouette band -->
+<path d="M0,640 L0,520 L55,520 L55,480 L85,480 L85,540 L130,540 L130,470 L145,445 L160,470 L160,545 L210,545 L210,495 L260,495 L260,550 L300,550 L300,505 L340,505 L340,560 L420,560 L420,495 L430,465 L440,495 L440,560 L500,560 L500,500 L545,500 L545,550 L600,550 L600,485 L615,460 L630,485 L630,545 L690,545 L690,505 L800,505 L800,640 Z" fill="#060d13"/>
+<g fill="#e8c96a">
+<rect x="96" y="565" width="12" height="16"/><rect x="222" y="575" width="12" height="16" opacity=".8"/><rect x="318" y="585" width="12" height="16"/><rect x="462" y="585" width="12" height="16" opacity=".8"/><rect x="612" y="575" width="12" height="16"/><rect x="706" y="535" width="12" height="16" opacity=".7"/>
+</g>
+<line x1="0" y1="640" x2="800" y2="640" stroke="#4297ad" stroke-width="3" opacity=".8"/>
+<!-- sea wave bands in the foreground -->
+<path d="M0,700 Q100,665 200,700 T400,700 T600,700 T800,700 L800,1000 L0,1000 Z" fill="#102531"/>
+<path d="M0,790 Q110,752 220,790 T440,790 T660,790 T800,785 L800,1000 L0,1000 Z" fill="#0a1a24"/>
+<g fill="none" stroke="#4297ad" stroke-width="3.2" opacity=".8">
+<path d="M0,745 Q100,720 200,745 T400,745 T600,745 T800,743"/>
+<path d="M0,840 Q120,812 240,840 T480,840 T720,838"/>
+</g>
+<!-- a small boat crossing the foreground waves -->
+<g>
+<path d="M300,812 L470,812 L438,852 L332,852 Z" fill="#05090d"/>
+<rect x="378" y="742" width="8" height="72" fill="#05090d"/>
+<polygon points="386,748 386,800 430,800" fill="#e9ddc4" opacity=".92"/>
+<polygon points="378,754 378,800 344,800" fill="#cbbfa4" opacity=".9"/>
+<line x1="382" y1="742" x2="382" y2="848" stroke="#05090d" stroke-width="2"/>
+<g stroke="#a6c1c1" stroke-width="2.6" opacity=".8"><path d="M280,830 q18,-8 36,0"/><path d="M480,840 q18,-8 36,0"/></g>
+</g>
+<!-- foam flecks -->
+<g fill="#a6c1c1" opacity=".75"><ellipse cx="180" cy="910" rx="20" ry="6" transform="rotate(-6 180 910)"/><ellipse cx="560" cy="925" rx="22" ry="6" transform="rotate(5 560 925)"/><ellipse cx="390" cy="955" rx="18" ry="5"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#6b8cae" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>

@@ -1,7 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated cover for napoleon">
-<defs><radialGradient id="wash"><stop offset="0" stop-color="#d0a149" stop-opacity=".13"/><stop offset="1" stop-color="#17202a" stop-opacity="0"/></radialGradient><pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H28" stroke="#d0a149" stroke-opacity=".04"/></pattern></defs>
-<rect width="800" height="1000" fill="#17202a"/><rect width="800" height="1000" fill="url(#wash)"/><rect width="800" height="1000" fill="url(#grain)"/>
-<rect x="32" y="32" width="736" height="936" fill="none" stroke="#d0a149" stroke-width="2" opacity=".58"/><path d="M54 170H746M54 824H746" stroke="#d0a149" stroke-width="2" opacity=".24"/>
-<g fill="none" stroke="#d0b16c" opacity=".6"><circle cx="400" cy="470" r="310" stroke-width="3"/><circle cx="400" cy="470" r="250" stroke-width="2"/><path d="M400 120V820M50 470H750M153 223L647 717M647 223L153 717" stroke-width="3"/><path d="M400 145L430 430 400 470 370 430zM725 470L440 500 400 470 440 440zM400 795L370 510 400 470 430 510zM75 470L360 440 400 470 360 500z" fill="#d0a149" opacity=".75"/></g><path d="M245 425Q260 315 370 275L430 275Q540 315 555 425L520 460Q485 415 400 410Q315 415 280 460z" fill="#24313d" stroke="#e6d8bd" stroke-width="8"/><path d="M245 425Q400 470 555 425" fill="none" stroke="#d0a149" stroke-width="12"/><path d="M400 285V490" stroke="#d0a149" stroke-width="7"/><path d="M170 710Q400 625 630 710" fill="none" stroke="#8ca1af" stroke-width="5"/><path d="M160 740L230 700 300 720 370 660 455 675 525 615 650 640" fill="none" stroke="#e6d8bd" stroke-width="5" opacity=".75"/>
-<g fill="#d0a149" opacity=".8"><circle cx="95" cy="95" r="4"/><circle cx="705" cy="95" r="4"/><circle cx="95" cy="905" r="4"/><circle cx="705" cy="905" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t">
+<title id="t">Napoleon — a uniformed bust in a great bicorne with tricolour cockade, campaign-map contours, cannon and tent below</title>
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0"/></filter>
+</defs>
+<!-- Campaign-brown ground #120E08 -->
+<rect width="800" height="1000" fill="#120e08"/>
+<!-- faint campaign map contours across the sky -->
+<g fill="none" stroke="#6b5a33" stroke-width="2" opacity=".45">
+<path d="M-10,220 Q180,150 360,210 Q560,275 810,195"/>
+<path d="M-10,285 Q200,208 390,272 Q590,338 810,258"/>
+<path d="M-10,355 Q220,282 420,342 Q620,404 810,328"/>
+</g>
+<g fill="#e8c96a" opacity=".8"><circle cx="115" cy="110" r="3"/><circle cx="685" cy="98" r="2.6"/><circle cx="600" cy="170" r="2.8"/><circle cx="205" cy="160" r="2.4"/><circle cx="400" cy="80" r="2.6"/></g>
+<!-- THE BUST: shoulders and coat carry the bicorne so the hat reads as worn -->
+<g>
+<!-- coat and shoulders -->
+<path d="M248,760 Q260,600 340,560 L460,560 Q540,600 552,760 L552,800 L248,800 Z" fill="#0d0d10"/>
+<path d="M248,760 Q260,600 340,560 L460,560 Q540,600 552,760" fill="none" stroke="#c9a86a" stroke-width="2.6" opacity=".85"/>
+<!-- gold epaulettes -->
+<polygon points="262,612 322,584 336,606 276,636" fill="#c9a86a"/>
+<polygon points="538,612 478,584 464,606 524,636" fill="#c9a86a"/>
+<g stroke="#7a5f14" stroke-width="1.8"><line x1="284" y1="632" x2="306" y2="650"/><line x1="500" y1="632" x2="478" y2="650"/></g>
+<!-- coat lapels and medal row -->
+<path d="M352,572 L384,660 L366,760 M448,572 L416,660 L434,760" fill="none" stroke="#3d3d44" stroke-width="3"/>
+<g fill="#e3b93d"><circle cx="386" cy="700" r="6"/><circle cx="392" cy="722" r="6"/><circle cx="398" cy="744" r="6"/></g>
+<path d="M424,692 L424,760" stroke="#a63a2e" stroke-width="7"/>
+<!-- neck and shadowed head under the brim, hand tucked in the coat -->
+<rect x="380" y="528" width="40" height="40" fill="#241a16"/>
+<ellipse cx="400" cy="534" rx="50" ry="54" fill="#3d2b21"/>
+<path d="M400,486 L400,580" stroke="#171008" stroke-width="2" opacity=".6"/>
+<ellipse cx="400" cy="540" rx="28" ry="9" fill="#171008" opacity=".55"/>
+<path d="M384,580 L416,580 L408,668 L392,668 Z" fill="#171008"/>
+<ellipse cx="400" cy="664" rx="15" ry="11" fill="#c9a186" transform="rotate(-18 400 664)"/>
+<!-- THE BICORNE worn fore-and-aft, taller crown -->
+<path d="M168,468 Q240,288 400,272 Q560,288 632,468 Q540,532 400,536 Q260,532 168,468 Z" fill="#08080a" stroke="#c9a86a" stroke-width="3.6"/>
+<path d="M210,458 Q290,322 400,310 Q510,322 590,458 Q500,504 400,508 Q300,504 210,458 Z" fill="none" stroke="#45454e" stroke-width="2.4" opacity=".85"/>
+<!-- gold braid arcs on the crown -->
+<path d="M280,380 Q400,330 520,380" fill="none" stroke="#c9a86a" stroke-width="2.6" opacity=".8"/>
+<path d="M168,468 Q400,424 632,468" fill="none" stroke="#c9a86a" stroke-width="2.6" opacity=".75"/>
+<!-- plume nodding from the left wing -->
+<path d="M210,400 Q172,340 190,286 Q232,330 238,392 Z" fill="#a63a2e" opacity=".92"/>
+<!-- tricolour cockade with ribbon tails, front-left of the crown -->
+<circle cx="300" cy="428" r="34" fill="#3a4a7a" stroke="#c9a86a" stroke-width="2.8"/>
+<path d="M300,394 A34,34 0 0 1 300,462 Z" fill="#e9ddc4"/>
+<path d="M300,394 A34,34 0 0 0 300,462 Z" fill="#a63a2e"/>
+<circle cx="300" cy="428" r="9" fill="#c9a86a"/>
+<path d="M288,458 L276,502 L292,494 L300,508 L306,492 L320,500 L310,458" fill="#3a4a7a" stroke="#c9a86a" stroke-width="1.8"/>
+</g>
+<!-- campaign ground with distant flags -->
+<path d="M0,800 L800,800 L800,1000 L0,1000 Z" fill="#0a0705"/>
+<line x1="0" y1="800" x2="800" y2="800" stroke="#a16207" stroke-width="2.6" opacity=".6"/>
+<g fill="#050403"><rect x="120" y="762" width="7" height="38"/><polygon points="127,762 152,769 127,777"/><rect x="672" y="766" width="7" height="34"/><polygon points="672,766 648,773 672,780"/></g>
+<!-- cannon silhouette, left foreground -->
+<g>
+<polygon points="96,880 226,862 230,880 108,900" fill="#050403"/>
+<circle cx="142" cy="916" r="32" fill="none" stroke="#050403" stroke-width="9"/>
+<circle cx="142" cy="916" r="32" fill="none" stroke="#a16207" stroke-width="2" opacity=".7"/>
+<g stroke="#050403" stroke-width="5"><line x1="142" y1="884" x2="142" y2="948"/><line x1="110" y1="916" x2="174" y2="916"/><line x1="120" y1="894" x2="164" y2="938"/><line x1="164" y1="894" x2="120" y2="938"/></g>
+<circle cx="142" cy="916" r="9" fill="#050403"/>
+</g>
+<!-- campaign tent, right foreground -->
+<g>
+<polygon points="576,942 660,838 744,942" fill="#0d0906" stroke="#a16207" stroke-width="2.4"/>
+<line x1="660" y1="838" x2="660" y2="942" stroke="#a16207" stroke-width="2.2" opacity=".7"/>
+<path d="M636,942 L660,886 L684,942" fill="#050403"/>
+<line x1="660" y1="838" x2="660" y2="812" stroke="#a16207" stroke-width="3"/>
+<polygon points="660,812 692,820 660,830" fill="#a63a2e"/>
+</g>
+<!-- cannonball stack, centre foot -->
+<g fill="#050403"><circle cx="368" cy="956" r="16"/><circle cx="400" cy="956" r="16"/><circle cx="384" cy="930" r="16"/></g>
+<rect x="14" y="14" width="772" height="972" fill="none" stroke="#a16207" stroke-width="3" opacity=".75"/>
+<rect width="800" height="1000" filter="url(#grain)" opacity=".06"/>
 </svg>
